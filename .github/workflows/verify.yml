@@ -38,4 +38,5 @@ jobs:
       - name: Compare
         run: |
           sha256sum published/*.apk
+          for f in published/*.apk SymptomDiary/app/build/outputs/apk/release/app-release-unsigned.apk; do echo "$(unzip -p "$f" classes.dex | sha256sum) $f"; done
           python3 .github/verify_apk.py published/*.apk SymptomDiary/app/build/outputs/apk/release/app-release-unsigned.apk
