@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="label_diary">日记</string>
+    <string name="label_journal">日志</string>
+    <string name="label_notes">笔记</string>
+    <string name="label_wellbeing">身心健康</string>
+    <string name="label_daily">每日</string>
+    <string name="widget_log">记录</string>
+    <string name="widget_good">状态好</string>
+    <string name="widget_about">用波浪显示最近两周,并带有记录按钮。绝不显示症状名称。</string>
+</resources>

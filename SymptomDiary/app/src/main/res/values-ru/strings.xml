@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="label_diary">Дневник</string>
+    <string name="label_journal">Журнал</string>
+    <string name="label_notes">Заметки</string>
+    <string name="label_wellbeing">Самочувствие</string>
+    <string name="label_daily">Ежедневник</string>
+    <string name="widget_log">Записать</string>
+    <string name="widget_good">Хороший день</string>
+    <string name="widget_about">Последние две недели в виде волны и кнопка для записи. Названий симптомов нет.</string>
+</resources>

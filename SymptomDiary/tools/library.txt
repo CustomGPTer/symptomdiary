@@ -1,0 +1,887 @@
+# Category : kind   then   Name ; everyday words, more words ; body parts
+## Head and face : head
+Headache ; sore head, head pain, head hurts ; forehead temple scalp
+Migraine ; one-sided headache, sick headache ; temple forehead
+Migraine aura ; zigzag lines, flashing lights before headache ; eye
+Tension headache ; tight band round head, stress headache ; forehead temple
+Cluster headache ; pain round one eye, stabbing eye headache ; eye temple
+Sinus headache ; face pressure, blocked sinuses headache ; forehead cheek
+Morning headache ; wake up with headache ; forehead
+Headache when lying down ; headache worse lying flat ; scalp
+Headache when standing up ; headache better lying down ; scalp
+Headache after exercise ; exertion headache ; scalp
+Headache when coughing ; headache when sneezing, bending down ; scalp
+Sudden severe headache ; thunderclap headache, worst headache ever ; scalp
+Pressure in the head ; heavy head, full head, tight head ; forehead scalp
+Throbbing in the head ; pounding head ; temple
+Stabbing head pains ; ice pick headache, sharp head pains ; temple scalp
+Tender scalp ; sore scalp, hurts to brush hair ; scalp
+Head feels heavy ; can't hold head up ; scalp
+Brain zaps ; electric shocks in head, head zaps ; scalp
+Facial pain ; sore face, face ache ; cheek jaw
+Facial numbness ; numb face, dead face ; cheek
+Facial tingling ; pins and needles in face ; cheek
+Facial swelling ; puffy face, swollen face ; cheek
+Facial flushing ; red face, hot face, blushing ; cheek
+Facial twitching ; face tic, cheek twitch ; cheek
+Drooping on one side of the face ; face droop, lopsided smile ; cheek mouth
+Jaw pain ; sore jaw, jaw ache ; jaw
+Jaw clenching ; clenched teeth, tight jaw ; jaw
+Jaw clicking ; popping jaw, TMJ ; jaw
+Jaw stiffness ; can't open mouth wide, lockjaw ; jaw
+Pain when chewing ; jaw tired when eating ; jaw
+Sinus pressure ; pressure behind eyes, blocked sinuses ; forehead cheek
+Lump on the head ; bump on head ; scalp
+Head sweating ; sweaty head ; scalp forehead
+Head tremor ; shaky head, nodding head ; scalp
+Headache behind the eyes ; pain behind eye ; eye forehead
+Headache at the back of the head ; base of skull pain ; scalp neck
+Headache on one side ; half my head hurts ; temple
+Headache after painkillers ; rebound headache, medication overuse ; scalp
+Headache from screens ; computer headache ; forehead eye
+Hunger headache ; headache when not eaten ; forehead
+Weather headache ; headache before a storm ; forehead
+Dehydration headache ; headache from not drinking ; forehead
+Head pressure when bending down ; head throbs bending ; forehead
+Tender temples ; sore temples ; temple
+## Eyes : eye
+Eye pain ; sore eye, eye hurts ; eye
+Dry eyes ; gritty eyes, scratchy eyes ; eye
+Watery eyes ; streaming eyes, runny eyes ; eye
+Itchy eyes ; rubbing eyes ; eye
+Red eyes ; bloodshot eyes, pink eye ; eye
+Swollen eyelids ; puffy eyes ; eye
+Eyelid twitching ; eye twitch, flickering eyelid ; eye
+Drooping eyelid ; heavy eyelid ; eye
+Sticky eyes ; eye discharge, crusty eyes, gunky eyes ; eye
+Stye ; lump on eyelid ; eye
+Burning eyes ; stinging eyes ; eye
+Tired eyes ; eye strain, aching eyes ; eye
+Blurred vision ; fuzzy sight, can't focus ; eye
+Double vision ; seeing two of things ; eye
+Sensitivity to light ; bright light hurts, photophobia ; eye
+Flashes of light ; sparks in vision ; eye
+Floaters ; spots in vision, black dots ; eye
+Sudden loss of vision ; sudden blindness, sight gone ; eye
+Loss of side vision ; tunnel vision ; eye
+Poor night vision ; can't see in the dark ; eye
+Halos around lights ; rings round lights ; eye
+Zigzag lines in vision ; shimmering, aura ; eye
+Blind spot ; patch missing in vision ; eye
+Visual snow ; static in vision, grainy sight ; eye
+Trouble focusing the eyes ; eyes won't focus ; eye
+Pressure behind the eyes ; eyes feel tight ; eye
+Something in the eye feeling ; foreign body feeling ; eye
+Dark circles under the eyes ; bags under eyes ; eye
+Yellowing of the eyes ; yellow eyes, jaundice ; eye
+Pain when moving the eyes ; sore eye movement ; eye
+Colours look faded ; washed-out colours ; eye
+Pupils different sizes ; uneven pupils ; eye
+Blinking more than usual ; can't stop blinking ; eye
+Eyelid eczema {skin} ; dry flaky eyelids ; eye
+Crusty eyelashes ; blepharitis ; eye
+Squinting ; screwing up eyes ; eye
+Eyes jumping or shaking ; nystagmus, wobbly eyes ; eye
+Lazy or turning eye ; squint, eye drifts ; eye
+Bulging eyes ; eyes sticking out ; eye
+Burst blood vessel in the eye {bleed} ; red patch on white of eye ; eye
+Contact lens discomfort ; lenses hurt ; eye
+## Ears and hearing : ear
+Earache ; ear pain, sore ear ; ear
+Ringing in the ears ; tinnitus, buzzing ears, hissing ; ear
+Pulsing sound in the ear ; whooshing, heartbeat in ear ; ear
+Blocked ear ; full ear, plugged ear ; ear
+Hearing loss ; going deaf, can't hear well ; ear
+Sudden hearing loss ; suddenly deaf ; ear
+Muffled hearing ; underwater hearing ; ear
+Sensitivity to sound ; noise hurts, hyperacusis ; ear
+Itchy ears ; itching inside ear ; ear
+Ear discharge ; runny ear, fluid from ear ; ear
+Bleeding from the ear ; blood in ear {bleed} ; ear
+Popping ears ; clicking ears ; ear
+Pressure in the ears ; ear pressure ; ear
+Trouble hearing in noisy places ; can't follow conversation ; ear
+Hot ears ; burning ears, red ears ; ear
+Swollen ear ; puffy ear ; ear
+Too much earwax ; waxy ears ; ear
+Ear fluttering ; clicking inside ear, spasm in ear ; ear
+Ear pain when flying ; ears hurt on plane ; ear
+Hearing your own voice loudly ; echo in head ; ear
+Sore outer ear ; ear hurts to lie on ; ear
+## Nose and throat : nose
+Blocked nose ; stuffy nose, bunged up, congested ; nose
+Runny nose ; streaming nose ; nose
+Sneezing ; can't stop sneezing ; nose
+Itchy nose ; tickly nose ; nose
+Nosebleed ; bleeding nose {bleed} ; nose
+Dry nose ; crusty nose ; nose
+Post-nasal drip ; mucus down throat, phlegm at back of throat ; nose throat
+Thick or coloured mucus ; green snot, yellow snot ; nose
+Loss of smell ; can't smell ; nose
+Smell changes ; things smell wrong, phantom smells ; nose
+Sensitivity to smells ; smells make me sick ; nose
+Snoring ; loud breathing at night ; nose throat
+Sore throat {throat} ; throat hurts, scratchy throat ; throat
+Dry throat {throat} ; parched throat ; throat
+Itchy throat {throat} ; tickly throat ; throat
+Burning throat {throat} ; acid in throat ; throat
+Swollen throat {throat} ; throat closing, tight throat ; throat
+Lump in the throat feeling {throat} ; something stuck in throat, globus ; throat
+Difficulty swallowing {throat} ; food sticks, can't swallow ; throat
+Painful swallowing {throat} ; hurts to swallow ; throat
+Choking on food or drink {throat} ; goes down the wrong way ; throat
+Hoarse voice {throat} ; lost voice, croaky, husky ; throat
+Voice changes {throat} ; voice sounds different ; throat
+Clearing the throat a lot {throat} ; ahem, throat clearing ; throat
+Swollen tonsils {throat} ; big tonsils, tonsillitis ; throat
+White spots on the tonsils {throat} ; pus on tonsils, tonsil stones ; throat
+Swollen glands in the neck {throat} ; lumps in neck, lymph nodes ; neck throat
+Hiccups {throat} ; hiccoughs ; throat chest
+Crusts in the nose ; scabs in nose ; nose
+Sinus pain ; sore sinuses ; cheek forehead
+Tonsil stones {throat} ; white lumps from tonsils ; throat
+Voice tires easily {throat} ; voice gives out ; throat
+Tight feeling in the throat {throat} ; throat tightness ; throat
+Food coming back up {throat} ; food returns, regurgitating ; throat
+## Mouth and teeth : mouth
+Toothache ; sore tooth, tooth pain ; mouth jaw
+Sensitive teeth ; teeth hurt with cold ; mouth
+Bleeding gums {bleed} ; blood when brushing teeth ; mouth
+Sore gums ; swollen gums, gum pain ; mouth
+Gum abscess ; pus in gum, swollen lump on gum ; mouth
+Loose tooth ; wobbly tooth ; mouth
+Teeth grinding ; bruxism ; mouth jaw
+Mouth ulcers ; sore spots in mouth, canker sores ; mouth
+Dry mouth ; cotton mouth, no spit ; mouth
+Too much saliva ; dribbling, drooling ; mouth
+Burning mouth ; scalded tongue feeling ; mouth
+Sore tongue ; tongue hurts ; mouth
+Swollen tongue ; thick tongue ; mouth
+Coated tongue ; white tongue ; mouth
+Tingling lips or mouth ; lips tingle ; mouth
+Numb lips or mouth ; numb tongue ; mouth
+Swollen lips ; fat lip, puffy lips ; mouth
+Cracked lips ; dry lips, chapped lips ; mouth
+Sore corners of the mouth ; cracked mouth corners ; mouth
+Cold sore ; fever blister ; mouth
+White patches in the mouth ; oral thrush ; mouth
+Bad breath ; smelly breath, halitosis ; mouth
+Metallic taste ; taste of metal, taste of blood ; mouth
+Loss of taste ; can't taste ; mouth
+Taste changes ; food tastes wrong ; mouth
+Lump in the mouth ; lump on tongue ; mouth
+Broken or chipped tooth ; cracked tooth ; mouth
+Pain after dental work ; sore after dentist ; mouth jaw
+Denture soreness ; dentures rub ; mouth
+Braces pain ; sore from braces ; mouth
+Receding gums ; gums shrinking ; mouth
+Swollen salivary gland {swell} ; lump under jaw when eating ; jaw
+Biting the cheek or tongue ; keep biting tongue ; mouth
+## Chest and breathing : breath
+Shortness of breath ; breathless, out of breath, can't breathe ; chest
+Breathless when lying down ; need extra pillows ; chest
+Breathless with activity ; puffed out on stairs ; chest
+Waking up breathless ; gasping at night ; chest
+Severe difficulty breathing ; can't get words out, gasping, fighting for breath ; chest
+Wheezing ; whistling chest, wheezy ; chest
+Fast breathing ; breathing quickly, hyperventilating ; chest
+Shallow breathing ; can't take a deep breath ; chest
+Air hunger ; can't get enough air ; chest
+Noisy breathing ; rattly breathing, stridor ; chest throat
+Pauses in breathing during sleep ; sleep apnoea, stop breathing at night ; chest throat
+Frequent sighing ; sighing a lot ; chest
+Frequent yawning ; yawning a lot ; mouth
+Dry cough {cough} ; tickly cough, hacking cough ; chest throat
+Chesty cough {cough} ; wet cough, productive cough ; chest
+Coughing up phlegm {cough} ; bringing up mucus, sputum ; chest
+Coughing up blood {cough} ; blood in phlegm ; chest
+Cough at night {cough} ; night cough ; chest throat
+Coughing fits {cough} ; can't stop coughing ; chest throat
+Cough after eating {cough} ; cough after meals ; chest throat
+Barking cough {cough} ; croup, seal cough ; chest throat
+Chest tightness ; tight chest, band round chest ; chest
+Chest pain {pain} ; sore chest, pain in chest ; chest
+Chest pain when breathing in {pain} ; sharp chest pain, pleurisy ; chest
+Chest pain with exercise {pain} ; angina, chest pain walking ; chest
+Rib pain {pain} ; sore ribs ; chest side
+Chest congestion ; mucus on chest ; chest
+Chest wall tenderness {pain} ; chest sore to touch ; chest
+Breast pain {pain} ; sore breasts, tender boobs ; chest
+Breast lump {swell} ; lump in breast ; chest
+Nipple discharge ; leaking nipple ; chest
+Nipple pain {pain} ; sore nipples ; chest
+Breast skin changes {skin} ; dimpled breast skin ; chest
+Breast swelling {swell} ; swollen breasts ; chest
+Breathless when talking ; run out of breath talking ; chest
+Breathless when bending ; can't bend for breath ; chest
+Chest rattling ; crackly chest ; chest
+Cough with cold air {cough} ; cold air makes me cough ; chest throat
+Cough after a cold {cough} ; lingering cough ; chest throat
+Cough with exercise {cough} ; cough after running ; chest
+## Heart and circulation : heart
+Palpitations ; heart fluttering, pounding heart, racing heart ; chest
+Fast heartbeat ; heart racing ; chest
+Slow heartbeat ; slow pulse ; chest
+Irregular heartbeat ; heart skips, uneven pulse ; chest
+Skipped heartbeats ; missed beats, extra beats ; chest
+Heart racing when standing up ; POTS, standing makes heart race ; chest
+Feeling your heartbeat in your ears ; thumping in ears ; ear
+High blood pressure symptoms ; blood pressure up ; whole
+Low blood pressure symptoms ; blood pressure drop ; whole
+Fainting {dizzy} ; passing out, blacking out, collapse ; whole
+Feeling faint {dizzy} ; about to pass out, going to faint ; whole
+Cold hands ; freezing hands ; hand
+Cold feet ; freezing feet ; foot
+Fingers changing colour ; white fingers, blue fingers, Raynaud's ; hand
+Toes changing colour ; white toes, blue toes ; foot
+Blue or grey lips ; blue lips, cyanosis ; mouth
+Swollen ankles {swell} ; puffy ankles, fluid ; ankle
+Varicose veins ; bulging veins ; calf thigh
+Leg pain when walking {pain} ; calf pain walking, claudication ; calf
+Swelling and pain in one leg {swell} ; one swollen leg, clot worry ; calf thigh
+Heavy legs ; tired legs, leaden legs ; thigh calf
+Pale skin {skin} ; washed out, white as a sheet ; whole
+Blood pooling in the legs ; purple legs, legs go red standing ; calf foot
+## Stomach and digestion : stomach
+Stomach ache ; tummy ache, belly pain, sore stomach ; belly upperbelly
+Stomach cramps ; gripes, cramping belly ; belly lowerbelly
+Pain high in the stomach ; pain under breastbone ; upperbelly
+Pain low in the stomach ; low tummy pain ; lowerbelly
+Pain on the right side of the stomach ; right side tummy pain ; belly lowerbelly
+Pain on the left side of the stomach ; left side tummy pain ; belly lowerbelly
+Severe stomach pain ; doubled over, worst tummy pain ; belly
+Stomach pain after eating ; pain after meals ; upperbelly
+Nausea ; feeling sick, queasy ; upperbelly
+Vomiting ; being sick, throwing up, puking ; upperbelly
+Vomiting blood {bleed} ; blood in sick, coffee ground vomit ; upperbelly
+Retching ; dry heaving, gagging ; upperbelly throat
+Can't stop being sick ; vomiting everything, can't keep fluids down ; upperbelly
+Morning sickness ; pregnancy sickness ; upperbelly
+Travel sickness ; car sick, motion sickness ; upperbelly
+Heartburn ; acid reflux, burning chest ; chest upperbelly
+Indigestion ; dyspepsia, upset stomach ; upperbelly
+Acid coming up ; reflux, sour taste, regurgitation ; throat chest
+Bloating ; bloated, swollen belly ; belly
+Trapped wind ; gas pain ; belly
+Passing wind a lot ; farting, gassy, flatulence ; belly
+Burping ; belching ; upperbelly
+Stomach rumbling ; gurgling belly, noisy stomach ; belly
+Feeling full quickly ; full after a few bites ; upperbelly
+Feeling full for hours ; food sits in stomach ; upperbelly
+Loss of appetite ; not hungry, off food ; upperbelly
+Increased appetite ; always hungry ; upperbelly
+Cravings ; craving food, craving sugar ; upperbelly
+Excessive thirst ; always thirsty ; mouth
+Food intolerance reaction ; food upset me ; belly
+Reaction to dairy ; milk upset me, lactose ; belly
+Reaction to gluten ; wheat upset me ; belly
+Hard or swollen stomach ; stomach hard, distended ; belly
+Tender stomach ; belly sore to touch ; belly
+Stomach burning ; burning in stomach ; upperbelly
+Butterflies in the stomach ; nervous tummy ; upperbelly
+Bulge in the stomach or groin {swell} ; hernia, lump in groin ; belly groin
+Pain under the right ribs ; gallbladder pain ; upperbelly side
+Undigested food in poo {bowel} ; seeing food in poo ; belly
+Stomach pain when hungry ; empty stomach pain ; upperbelly
+Nausea after eating ; sick after meals ; upperbelly
+Nausea in the morning ; queasy on waking ; upperbelly
+Nausea from pain ; pain makes me feel sick ; upperbelly
+Trouble with fatty food ; greasy food upsets me ; upperbelly
+Trouble with spicy food ; spicy food upsets me ; upperbelly
+Bile taste ; bitter yellow sick ; mouth upperbelly
+Stomach flutters ; twitching in belly ; belly
+Stitch when exercising ; pain in side running ; side
+## Bowels : bowel
+Diarrhoea ; the runs, loose poo, watery poo ; lowerbelly
+Constipation ; can't poo, bunged up, blocked up ; lowerbelly
+Loose stools ; soft poo ; lowerbelly
+Hard stools ; pebbles, lumpy poo ; lowerbelly
+Going more often than usual ; pooing a lot ; lowerbelly
+Bowel urgency ; have to go now, rushing to toilet ; lowerbelly
+Bowel accidents ; soiling, can't control poo, incontinence ; buttock
+Not emptying fully ; still need to go ; lowerbelly
+Straining on the toilet ; pushing hard ; buttock
+Blood in poo {bleed} ; bleeding when pooing, red poo ; buttock
+Black or tarry poo {bleed} ; black stool ; buttock
+Bleeding from the bottom {bleed} ; rectal bleeding, blood on toilet paper ; buttock
+Mucus in poo ; slimy poo ; buttock
+Pale poo ; clay-coloured poo ; buttock
+Greasy or floating poo ; fatty poo ; buttock
+Painful bowel movements ; hurts to poo ; buttock
+Pain in the bottom {pain} ; sore bum, rectal pain ; buttock
+Itchy bottom {skin} ; itchy bum ; buttock
+Piles ; haemorrhoids, lump at bottom ; buttock
+Change in bowel habit ; toilet habits changed ; lowerbelly
+Alternating diarrhoea and constipation ; up and down bowels, IBS ; lowerbelly
+Waking up to poo ; night-time diarrhoea ; lowerbelly
+Bowel cramps ; cramp before going ; lowerbelly
+Dumping after meals ; rushing to toilet after eating ; lowerbelly
+Stoma problems ; bag leaks, sore stoma ; belly
+Yellow poo ; yellow stool ; buttock
+Green poo ; green stool ; buttock
+Narrow poo ; pencil thin stool ; buttock
+Tear in the bottom ; anal fissure, sharp pain pooing ; buttock
+Prolapse feeling in the bottom ; something coming down ; buttock
+Laxative cramps ; cramps after laxatives ; lowerbelly
+## Bladder and kidneys : urine
+Needing to pee often ; peeing a lot, frequent urination ; lowerbelly
+Needing to pee at night ; up in the night to pee, nocturia ; lowerbelly
+Bladder urgency ; desperate to pee ; lowerbelly
+Burning when peeing ; stinging pee, cystitis ; genitals
+Pain when peeing ; hurts to pee ; genitals
+Blood in pee {bleed} ; red pee, pink urine ; genitals
+Cloudy pee ; murky urine ; genitals
+Dark pee ; brown urine ; genitals
+Strong-smelling pee ; smelly urine ; genitals
+Foamy pee ; bubbly urine ; genitals
+Leaking pee ; wetting, incontinence ; genitals
+Leaking when coughing or laughing ; stress incontinence ; genitals
+Trouble starting to pee ; hesitancy, can't go ; genitals
+Weak stream ; slow pee, dribbling ; genitals
+Can't pee ; unable to pass urine, retention ; lowerbelly
+Bladder not emptying ; still full after peeing ; lowerbelly
+Bladder pain {pain} ; sore bladder ; lowerbelly
+Bladder pressure ; pressure low down ; lowerbelly
+Bladder spasms ; bladder cramps ; lowerbelly
+Bedwetting ; wet the bed ; genitals
+Peeing less than usual ; hardly peeing ; lowerbelly
+Kidney pain {pain} ; pain in side and back, loin pain ; side lowerback
+Catheter problems ; catheter blocked, catheter sore ; genitals
+## Joints and muscles : pain
+Joint pain ; achy joints, sore joints ; whole
+Pain moving from joint to joint ; pain that moves around ; whole
+Muscle aches ; achy muscles, sore all over ; whole
+Muscle soreness after activity ; DOMS, stiff after exercise ; whole
+Widespread pain ; pain all over, hurts everywhere ; whole
+Aching bones ; bone pain ; whole
+Morning stiffness {move} ; stiff when I wake ; whole
+Stiffness after sitting {move} ; seizing up ; whole
+Muscle tension {move} ; tight muscles, tense ; whole
+Muscle knots ; trigger points ; upperback shoulder
+Muscle weakness {weak} ; weak all over, no strength ; whole
+Muscle wasting {weak} ; muscles shrinking ; whole
+Muscle twitching {move} ; twitches, fasciculations ; whole
+Muscle spasms {move} ; muscle jumps ; whole
+Joint clicking ; cracking joints, popping ; whole
+Joint locking {move} ; joint gets stuck ; knee finger
+Joint giving way {weak} ; knee buckles ; knee ankle
+Joint dislocation ; popped out, subluxation ; shoulder knee
+Joint feels hot ; warm joint ; knee ankle wrist
+Red joints ; joint gone red ; knee toe finger
+Loose or bendy joints ; hypermobile ; whole
+Growing pains ; child's leg pains ; thigh calf
+Sharp pain down the leg {nerve} ; sciatica, shooting leg pain ; buttock thigh calf
+Pain worse at night ; pain wakes me ; whole
+Tender points ; sore when pressed ; whole
+Pain after an injury ; sprain, strain ; whole
+Pain at a surgery scar ; scar pain, wound pain ; whole
+Tight hamstrings {move} ; tight back of legs ; thigh
+Gout attack ; big toe pain, hot swollen toe ; toe
+Frozen shoulder {move} ; can't lift arm ; shoulder
+Tennis elbow ; sore outer elbow ; elbow
+Trigger finger {move} ; finger catches ; finger
+Weak grip {weak} ; dropping things, can't open jars ; hand
+Swollen joints {swell} ; puffy joints ; knee ankle finger
+Flat feet pain ; fallen arches ; foot
+Bunion pain ; big toe joint ; toe
+Sore muscles between the ribs ; intercostal pain ; chest side
+Pain in both shoulders and hips ; polymyalgia, can't raise arms ; shoulder hip
+Hand pain when gripping ; hurts to hold ; hand
+Base of thumb pain ; sore thumb joint ; hand
+Rotator cuff pain ; shoulder hurts reaching ; shoulder
+Golfer's elbow ; sore inner elbow ; elbow
+Outer hip pain ; sore lying on side, bursitis ; hip
+Kneecap pain ; sore front of knee, stairs hurt ; knee
+Rolled ankle ; twisted ankle ; ankle
+Repetitive strain ; RSI, typing pain ; wrist forearm
+Joint pain in cold weather ; cold makes joints ache ; whole
+Pain after sitting still ; pain when I first move ; whole
+## Back and neck : pain
+Stiff neck with fever ; stiff neck and temperature ; neck
+Neck cramp ; crick in neck ; neck
+Neck cracking ; crunchy neck ; neck
+Whiplash pain ; neck after car crash ; neck
+Pain between the shoulder blades ; upper back knot ; upperback
+Back spasm {move} ; back has gone ; lowerback
+Back stiffness {move} ; stiff back ; lowerback upperback
+Tailbone pain ; coccyx pain, sore sitting ; buttock lowerback
+Pain when bending ; hurts to bend ; lowerback
+Pain when sitting ; hurts to sit ; lowerback buttock
+Pain when standing for long ; hurts to stand ; lowerback
+Numbness around the genitals or bottom {nerve} ; saddle numbness, numb between the legs ; genitals buttock
+Back pain with leg weakness {weak} ; weak legs and back pain ; lowerback thigh
+## Nerves and senses : nerve
+Pins and needles ; tingling, prickling ; hand foot
+Numbness ; no feeling, gone dead ; hand foot
+Burning feeling ; burning skin, nerve burning ; foot hand
+Electric shock feelings ; zaps, shooting nerve pain ; whole
+Shooting pain ; nerve pain, stabbing nerve ; whole
+Skin sensitive to touch ; clothes hurt, allodynia ; whole
+Crawling feeling on the skin ; formication, bugs on skin ; whole
+Buzzing or vibrating feeling ; internal vibration ; whole
+Restless legs ; can't keep legs still ; calf thigh
+Loss of feeling in the feet ; can't feel feet ; foot
+Hot or cold feelings that aren't real ; skin feels wet ; whole
+Tight band feeling round the body ; MS hug ; chest upperbelly
+Pain in a missing limb ; phantom pain ; whole
+Sensory overload ; too much noise and light, overstimulated ; whole
+Numbness on one side of the body ; one side numb ; whole
+Reduced sense of touch ; can't feel textures ; hand
+Heat sensitivity ; heat makes me worse ; whole
+Cold sensitivity ; cold makes me worse ; whole
+Itch without a rash ; nerve itch ; whole
+Pressure or squeezing feeling ; being squeezed ; whole
+Wet or trickling feeling ; water running down leg ; shin
+Pain when you bend your neck ; shock down spine, Lhermitte's ; neck
+Tingling round the mouth and fingers ; tingly when panicking ; mouth finger
+Numb patch of skin ; numb area ; thigh
+Trouble telling hot from cold ; can't feel temperature ; hand foot
+## Movement and balance : move
+Dizziness {dizzy} ; dizzy, woozy ; whole
+Spinning feeling {dizzy} ; vertigo, room spinning ; whole
+Light-headed {dizzy} ; floaty head ; whole
+Dizzy when standing up {dizzy} ; head rush ; whole
+Dizzy when turning the head {dizzy} ; dizzy rolling over ; whole
+Unsteady on your feet {dizzy} ; off balance, wobbly ; foot
+Falling over {dizzy} ; falls, tripped ; whole
+Tremor ; shaking, shaky hands ; hand
+Shakiness inside ; internal tremor ; whole
+Clumsiness ; dropping things, bumping into things ; hand
+Poor coordination ; uncoordinated ; whole
+Slow movements ; everything is slow ; whole
+Freezing when walking ; feet stuck to floor ; foot
+Trouble walking ; limping, walking hard ; foot
+Weak legs {weak} ; legs like jelly ; thigh calf
+Sudden weakness on one side {weak} ; one side gone weak, can't lift arm ; whole
+Weakness in one arm {weak} ; weak arm ; upperarm
+Tics ; can't stop blinking, involuntary movements ; whole
+Jerking movements ; sudden jerks, myoclonus ; whole
+Seizure ; fit, convulsion ; whole
+Absence seizure ; blank spells, zoning out ; whole
+Aura before a seizure ; warning feeling ; whole
+Recovery after a seizure ; postictal, groggy after fit ; whole
+Muscle stiffness or spasticity ; tight rigid muscles ; whole
+Sudden collapse without fainting ; drop attack, cataplexy ; whole
+Restlessness ; can't sit still, fidgety ; whole
+Paralysis ; can't move part of body ; whole
+Changes in handwriting ; writing got smaller ; hand
+Trouble with stairs ; stairs are hard ; thigh knee
+Difficulty getting out of a chair {weak} ; hard to stand up ; thigh
+Swaying feeling {dizzy} ; on a boat feeling ; whole
+Bumping into door frames ; misjudge doorways ; whole
+Shuffling steps ; small steps, dragging feet ; foot
+Shaky legs ; legs tremble ; thigh calf
+Slow reactions ; slow to respond ; whole
+## Skin : skin
+Rash ; red spots, skin rash ; whole
+Rash that doesn't fade under a glass ; meningitis rash, purple spots ; whole
+Itching ; itchy skin, scratching ; whole
+Hives ; welts, nettle rash, urticaria ; whole
+Dry skin ; flaky skin, tight skin ; whole
+Eczema flare ; dermatitis, sore itchy patches ; whole
+Psoriasis flare ; scaly patches, plaques ; elbow knee scalp
+Spots ; acne, pimples, zits ; cheek upperback
+Painful spots under the skin ; cystic acne ; jaw cheek
+Boils ; abscess, pus lump ; whole
+Blisters ; fluid bumps ; hand foot
+Butterfly rash on the face ; lupus rash, red cheeks and nose ; cheek nose
+Rosacea flare ; red cheeks, burning face ; cheek nose
+Ring-shaped rash ; ringworm, bullseye rash ; whole
+Heat rash ; prickly heat ; whole
+Sunburn ; burnt by sun ; whole
+Sun-sensitive skin ; sun brings me out in a rash ; whole
+Peeling skin ; skin coming off ; hand foot
+Cracked skin ; split skin, fissures ; hand heel
+Weeping or oozing skin ; wet rash ; whole
+Crusty skin ; scabs, impetigo ; whole
+Bruising easily {bleed} ; bruises, black and blue ; whole
+Unexplained bruises {bleed} ; bruises from nowhere ; whole
+Tiny red or purple dots {bleed} ; petechiae ; whole
+Slow-healing cuts ; wound won't heal ; whole
+Wound or sore ; open sore, ulcer ; whole
+Leg ulcer ; sore on leg ; shin ankle
+Pressure sore ; bedsore ; buttock heel
+Infected wound ; pus, hot red skin ; whole
+Hot, red, spreading skin ; cellulitis ; shin
+Yellow skin ; jaundice ; whole
+Blue or grey skin ; bluish skin ; whole
+Blotchy skin ; mottled skin, marbled ; whole
+Darker patches of skin ; hyperpigmentation, melasma ; cheek neck
+Lighter patches of skin ; vitiligo, white patches ; whole
+New or changing mole ; mole looks different ; whole
+Skin lump ; lump under skin, cyst ; whole
+Skin tags ; little flaps of skin ; neck
+Warts ; verruca ; hand foot
+Athlete's foot ; itchy between toes ; foot toe
+Fungal rash ; sweat rash, thrush on skin ; groin
+Shingles ; painful blister band ; chest side
+Insect bites ; bitten, stings ; whole
+Tight or thickened skin ; hard skin, scleroderma ; hand
+Oily skin ; greasy face ; forehead nose
+Flushing ; hot red skin, going red ; cheek chest
+Skin burning or stinging ; sore skin ; whole
+Sweating a lot {temp} ; sweaty, hyperhidrosis ; armpit whole
+Body odour ; BO, smell ; armpit
+Stretch marks ; lines on skin ; belly thigh
+Goosebumps ; hairs on end ; whole
+Swelling under the skin {swell} ; angioedema, puffy patches ; whole
+Lumps in the armpit {swell} ; swollen glands armpit, hidradenitis ; armpit
+Ingrown hair ; razor bumps ; groin
+Nappy rash ; sore bottom baby ; buttock
+Razor burn ; sore after shaving ; whole
+Chafing ; thighs rub, rubbed skin ; thigh groin
+Calluses or corns ; hard skin on feet ; foot toe
+Blackheads ; clogged pores ; nose cheek
+Milia ; tiny white bumps ; cheek eye
+Red bumps on the arms ; chicken skin, keratosis pilaris ; upperarm
+Contact allergy rash ; reaction to nickel, reaction to cream ; whole
+Skin picking ; can't stop picking ; whole
+## Hair and nails : skin
+Hair loss ; thinning hair, bald patches ; scalp
+Hair falling out in clumps ; hair in shower ; scalp
+Brittle hair ; hair snapping ; scalp
+Dry or coarse hair ; frizzy, rough hair ; scalp
+Unwanted hair growth ; facial hair, hirsutism ; cheek
+Dandruff ; flaky scalp ; scalp
+Itchy scalp ; scratching head ; scalp
+Greasy hair ; oily hair ; scalp
+Brittle nails ; splitting nails ; finger toe
+Ridged nails ; lines in nails ; finger
+Pitted nails ; dents in nails ; finger
+Discoloured nails ; yellow nails, white nails ; finger toe
+Ingrown toenail ; sore toenail ; toe
+Nail lifting ; nail coming off ; finger toe
+Sore around the nail ; nail infection, whitlow ; finger toe
+Loss of eyebrow hair ; thin eyebrows ; forehead
+## Energy and whole body : energy
+Fatigue ; exhausted, wiped out, no energy ; whole
+Tiredness ; sleepy, worn out ; whole
+Crash after activity ; post-exertional malaise, payback ; whole
+Low stamina ; run out of energy fast ; whole
+Afternoon slump ; tired after lunch ; whole
+Tired after eating ; food coma ; whole
+Tired but wired ; exhausted but can't settle ; whole
+Feeling generally unwell ; under the weather, malaise, rough ; whole
+Fever {temp} ; high temperature, burning up ; whole
+Low-grade fever {temp} ; slightly high temperature ; whole
+Chills {temp} ; shivering, cold inside ; whole
+Shivering {temp} ; shaking with cold, rigors ; whole
+Night sweats {temp} ; soaked sheets, sweating at night ; whole
+Cold sweats {temp} ; clammy ; whole
+Hot flushes {temp} ; hot flashes ; whole
+Feeling cold all the time {temp} ; always cold ; whole
+Feeling too hot {temp} ; overheating ; whole
+Trouble controlling temperature {temp} ; hot then cold ; whole
+Flu-like feeling ; achy and shivery ; whole
+Weight loss without trying ; losing weight ; whole
+Weight gain ; putting on weight ; whole
+Fluid retention {swell} ; water weight, puffy, bloated all over ; ankle hand
+Swollen glands {swell} ; swollen lymph nodes ; neck armpit groin
+Dehydration ; dried out, not drinking enough ; whole
+Low blood sugar symptoms ; hypo, shaky and hungry ; whole
+High blood sugar symptoms ; hyper, thirsty and tired ; whole
+Hangover ; after drinking ; whole
+Withdrawal symptoms ; coming off a medicine ; whole
+Weakness all over {weak} ; no strength ; whole
+Feeling heavy ; lead weights, limbs heavy ; whole
+Slow recovery from illness ; can't shake it off ; whole
+Getting ill often ; always catching colds, infections ; whole
+Allergic reaction ; allergy attack ; whole
+Severe allergic reaction ; anaphylaxis, throat closing ; throat whole
+Hay fever ; pollen allergy ; nose eye
+Reaction to a medicine ; side effect, drug reaction ; whole
+Side effects after a vaccine ; jab reaction, sore arm ; upperarm
+Chemical sensitivity ; perfume makes me ill ; whole
+Symptoms after eating ; reaction to food ; belly
+Feeling worse in the heat ; heat intolerance ; whole
+Feeling worse in the cold ; cold intolerance ; whole
+Sensitive to weather changes ; pressure changes set me off ; whole
+Unusual bleeding {bleed} ; bleeding a lot ; whole
+Heavy bleeding that won't stop {bleed} ; can't stop bleeding ; whole
+Bleeding for longer than usual {bleed} ; slow to clot ; whole
+Flare-up ; everything at once, bad day ; whole
+Shaky when hungry ; hangry, weak without food ; whole
+Tired after being with people ; social tiredness ; whole
+Tired after thinking hard ; mental effort wipes me out ; whole
+Waking up with aches ; stiff and sore on waking ; whole
+Puffy on waking {swell} ; swollen in morning ; cheek hand
+## Sleep : sleep
+Trouble falling asleep ; insomnia, can't get to sleep ; whole
+Waking in the night ; broken sleep ; whole
+Waking too early ; up at 4am ; whole
+Unrefreshing sleep ; wake up tired ; whole
+Sleeping too much ; oversleeping, hypersomnia ; whole
+Daytime sleepiness ; dozing off, nodding off ; whole
+Sudden sleep attacks ; narcolepsy ; whole
+Nightmares ; bad dreams ; whole
+Vivid dreams ; intense dreams ; whole
+Night terrors ; screaming in sleep ; whole
+Sleep paralysis ; awake but can't move ; whole
+Sleepwalking ; walking in sleep ; whole
+Sleep talking ; talking in sleep ; whole
+Acting out dreams ; kicking in sleep ; whole
+Restless sleep ; tossing and turning ; whole
+Jerking awake ; hypnic jerk ; whole
+Pain keeping you awake ; can't sleep for pain ; whole
+Mind racing at bedtime ; thoughts at night ; whole
+Trouble getting up ; can't wake up, sleep inertia ; whole
+Body clock out of sync ; awake all night, jet lag ; whole
+Light sleep ; wake at every noise ; whole
+Hallucinations when falling asleep ; seeing things at night ; whole
+## Mood and feelings : mood
+Low mood ; sad, down, depressed ; whole
+Anxiety ; anxious, on edge, nervous ; whole
+Panic attack ; panicking, sudden terror ; chest
+Worry ; worrying, can't stop worrying ; whole
+Irritability ; short fuse, snappy, grumpy ; whole
+Anger ; rage, furious ; whole
+Mood swings ; up and down ; whole
+Tearfulness ; crying, weepy ; whole
+Feeling numb ; empty, no feelings ; whole
+Hopelessness ; no hope ; whole
+Feeling worthless ; not good enough ; whole
+Guilt ; feeling guilty ; whole
+Loss of interest ; can't enjoy things, anhedonia ; whole
+Low motivation ; can't be bothered, can't start ; whole
+Stress ; stressed, under pressure ; whole
+Overwhelm ; too much, can't cope ; whole
+Burnout ; burnt out ; whole
+Loneliness ; lonely, isolated ; whole
+Grief ; missing someone, bereaved ; whole
+Feeling on edge ; tense, jumpy ; whole
+Startling easily ; jumpy, hypervigilant ; whole
+Flashbacks ; reliving things ; whole
+Intrusive thoughts ; unwanted thoughts ; whole
+Compulsions ; checking, rituals, OCD ; whole
+Racing thoughts ; mind won't stop ; whole
+Unusually high mood ; hyper, elated, manic ; whole
+Unusually high energy ; buzzing, wired ; whole
+Impulsive behaviour ; acting without thinking ; whole
+Feeling unreal ; detached, depersonalisation ; whole
+World feels unreal ; dreamlike, derealisation ; whole
+Paranoia ; suspicious, people against me ; whole
+Hearing voices ; hearing things others don't ; whole
+Seeing things others don't ; hallucinations ; whole
+Social anxiety ; scared of people, shy ; whole
+Health anxiety ; worried I'm ill ; whole
+Phobia ; fear of something ; whole
+Avoiding people ; withdrawing, isolating ; whole
+Low confidence ; insecure ; whole
+Emotional outbursts ; meltdown ; whole
+Shutdown ; going quiet, can't speak ; whole
+Rejection sensitivity ; hurt by criticism ; whole
+Worry about food or weight ; body image ; whole
+Urge to drink ; alcohol craving ; whole
+Urge to smoke or vape ; nicotine craving ; whole
+Urge to use drugs ; drug craving ; whole
+Urge to hurt myself ; self-harm urge ; whole
+Thoughts of suicide ; suicidal, don't want to be here ; whole
+Premenstrual mood changes ; PMS, PMDD ; whole
+Low mood after having a baby ; postnatal depression, baby blues ; whole
+Feeling flat ; blah, meh ; whole
+Dread ; sense of doom ; whole
+Frustration ; fed up ; whole
+Feeling restless inside ; agitated ; whole
+Shame ; ashamed, embarrassed ; whole
+Boredom ; under-stimulated ; whole
+Jealousy ; envious ; whole
+Homesickness ; missing home ; whole
+## Thinking and memory : think
+Brain fog ; foggy, fuzzy head, can't think ; whole
+Trouble concentrating ; can't focus, distracted ; whole
+Forgetfulness ; memory loss, forgetting things ; whole
+Trouble finding words ; word on tip of tongue ; whole
+Slurred speech ; mumbling, sounding drunk ; mouth
+Sudden trouble speaking ; can't get words out, can't talk ; mouth
+Stammering ; stuttering ; mouth
+Slow thinking ; slowed down ; whole
+Confusion ; muddled, disorientated ; whole
+Sudden confusion ; suddenly not making sense ; whole
+Losing track of time ; time blindness ; whole
+Trouble making decisions ; indecisive ; whole
+Trouble following conversations ; can't keep up ; whole
+Trouble reading ; words swim, can't read ; eye
+Trouble with numbers ; can't add up ; whole
+Getting lost ; losing my way ; whole
+Zoning out ; daydreaming, blank ; whole
+Hyperfocus ; can't stop a task ; whole
+Trouble starting tasks ; executive dysfunction, stuck ; whole
+Mental exhaustion ; brain tired ; whole
+Mixing up words ; saying wrong word ; whole
+Trouble recognising faces ; don't know people ; whole
+Sensitive to screens ; screen tired, scrolling makes me ill ; eye
+## Periods and hormones : period
+Period pain ; cramps, menstrual cramps ; lowerbelly
+Heavy periods {bleed} ; flooding, clots ; lowerbelly
+Light periods ; barely bleeding ; lowerbelly
+Irregular periods ; period late, unpredictable ; lowerbelly
+Missed period ; no period ; lowerbelly
+Long periods {bleed} ; period won't stop ; lowerbelly
+Bleeding between periods {bleed} ; spotting ; lowerbelly
+Bleeding after sex {bleed} ; spotting after sex ; genitals
+Bleeding after the menopause {bleed} ; postmenopausal bleeding ; genitals
+Period clots {bleed} ; blood clots ; lowerbelly
+Ovulation pain ; mid-cycle pain ; lowerbelly
+PMS ; premenstrual, before period ; whole
+Tender breasts before a period ; sore boobs before period ; chest
+Pelvic pain {pain} ; pain down below ; lowerbelly groin
+Pelvic pressure ; heavy feeling below, prolapse ; groin
+Endometriosis flare ; endo pain ; lowerbelly
+Ovary pain ; cyst pain ; lowerbelly
+Period-related headache {head} ; hormonal migraine ; temple
+Perimenopause symptoms ; the change ; whole
+Menopause symptoms ; the change, change of life ; whole
+Vaginal dryness ; dry down below ; genitals
+Hormonal acne {skin} ; period spots ; jaw
+Hormone treatment side effects ; HRT side effects, patch reaction ; whole
+Contraception side effects ; pill side effects, coil pain ; whole
+Low hormone symptoms ; hormone crash ; whole
+Thyroid symptoms ; thyroid playing up ; neck
+Lump or swelling in the neck {swell} ; goitre ; neck
+Breast growth in men {swell} ; man boobs, gynaecomastia ; chest
+## Sexual health : sexual
+Pain during sex ; sex hurts ; genitals
+Pain after sex ; sore after sex ; genitals
+Low sex drive ; low libido, not interested in sex ; whole
+High sex drive ; high libido ; whole
+Trouble getting an erection ; erectile dysfunction, ED ; genitals
+Trouble keeping an erection ; lose erection ; genitals
+Painful erection ; priapism, erection won't go ; genitals
+Finishing too quickly ; premature ejaculation ; genitals
+Trouble reaching orgasm ; can't climax ; genitals
+Blood in semen {bleed} ; pink semen ; genitals
+Penis pain ; sore penis ; genitals
+Discharge from the penis ; dripping, penis discharge ; genitals
+Tight foreskin ; phimosis ; genitals
+Testicle pain {pain} ; sore balls, sore testicle ; genitals
+Sudden severe testicle pain {pain} ; twisted testicle, torsion ; genitals
+Testicle lump {swell} ; lump on ball ; genitals
+Testicle swelling {swell} ; swollen balls ; genitals
+Vaginal discharge ; unusual discharge ; genitals
+Vaginal itching ; itchy vagina, thrush ; genitals
+Vaginal odour ; fishy smell, BV ; genitals
+Vaginal soreness ; sore vagina ; genitals
+Vulva pain ; vulvodynia, burning vulva ; genitals
+Genital itching ; itchy down below ; genitals
+Genital sores ; blisters down below, herpes ; genitals
+Genital warts ; lumps down below ; genitals
+Genital rash {skin} ; rash down below ; genitals groin
+Prostate discomfort ; prostate pain, prostatitis ; genitals buttock
+## Pregnancy and after birth : preg
+Tiredness in pregnancy ; pregnant and exhausted ; whole
+Heartburn in pregnancy ; pregnancy reflux ; chest
+Bleeding in pregnancy {bleed} ; spotting while pregnant ; genitals
+Baby moving less than usual ; baby not moving, reduced movements ; belly
+Braxton Hicks ; practice contractions ; belly
+Contractions ; labour pains ; belly
+Pelvic girdle pain {pain} ; SPD, pelvis pain pregnant ; groin hip
+Round ligament pain {pain} ; stretching pain ; lowerbelly groin
+Leg cramps in pregnancy {pain} ; night cramps pregnant ; calf
+Itching in pregnancy {skin} ; itchy hands and feet pregnant ; hand foot
+Swelling in pregnancy {swell} ; swollen feet pregnant ; ankle foot
+Waters leaking ; waters broken, fluid leak ; genitals
+Bleeding after birth {bleed} ; lochia ; genitals
+Stitches pain {pain} ; episiotomy, sore stitches ; genitals
+C-section scar pain {pain} ; caesarean scar ; lowerbelly
+Breastfeeding pain {pain} ; sore nipples, latch pain ; chest
+Blocked milk duct ; lump when breastfeeding, mastitis ; chest
+Low milk supply ; not enough milk ; chest
+After pains ; cramps after birth ; lowerbelly
+Pelvic floor weakness {weak} ; weak pelvic floor ; genitals
+Tummy muscle gap ; diastasis recti ; belly
+## Babies and children : general
+Crying more than usual ; won't stop crying, colic ; whole
+Not feeding well ; refusing milk, off feeds ; whole
+Bringing up milk ; posseting, spit up, baby reflux ; whole
+Fewer wet nappies ; dry nappies ; whole
+Teething ; sore gums baby ; mouth
+Cradle cap ; scaly baby scalp ; scalp
+Clingy or unsettled ; whingy, grizzly ; whole
+Unusually sleepy child ; floppy, hard to wake ; whole
+Tantrums ; meltdowns ; whole
+Tummy ache in a child ; sore tummy ; belly
+Not wanting to go to school ; school refusal ; whole
+Fussy eating ; picky eater ; whole
+Pulling at the ears ; baby grabbing ear ; ear
+Toilet training setback ; accidents again ; whole
+Head banging ; hitting head ; scalp
+## Treatment and medicines : general
+Drowsy from medicine ; tablets make me sleepy ; whole
+Nausea from medicine {stomach} ; tablets make me feel sick ; upperbelly
+Upset stomach from medicine {stomach} ; antibiotics tummy ; belly
+Constipation from medicine {bowel} ; bunged up from painkillers ; lowerbelly
+Dizzy from medicine {dizzy} ; tablets make me dizzy ; whole
+Dry mouth from medicine {mouth} ; tablets dry my mouth ; mouth
+Rash from medicine {skin} ; drug rash ; whole
+Weight gain from medicine ; steroids weight ; whole
+Mood change from medicine {mood} ; tablets change my mood ; whole
+Medicine wearing off early ; wearing off, end of dose ; whole
+Missed dose symptoms ; forgot tablets, feel rough ; whole
+Dose change symptoms ; new dose, changing dose ; whole
+Reaction at an injection site {skin} ; jab site lump, sore injection ; upperarm thigh belly
+Infusion reaction ; drip reaction ; whole
+Cannula or port soreness {pain} ; line site sore ; forearm chest
+Steroid flare ; worse after steroid injection ; whole
+Fatigue from treatment {energy} ; chemo tired, radiotherapy tired ; whole
+Sickness from treatment {stomach} ; chemo sickness ; upperbelly
+Mouth sores from treatment {mouth} ; chemo mouth, mucositis ; mouth
+Taste changes from treatment {mouth} ; chemo taste ; mouth
+Skin soreness from radiotherapy {skin} ; radiotherapy burn ; whole
+Sore hands and feet from treatment {skin} ; hand-foot syndrome ; hand foot
+Tingling from treatment {nerve} ; chemo neuropathy ; hand foot
+Hair thinning from treatment {skin} ; chemo hair ; scalp
+Brain fog from treatment {think} ; chemo brain ; whole
+Lymphoedema {swell} ; swollen arm after surgery, fluid in limb ; upperarm calf
+Tired after dialysis {energy} ; dialysis washout ; whole
+Pain after a procedure {pain} ; sore after op ; whole
+Groggy after an anaesthetic ; after operation fuzzy ; whole
+Swelling after surgery {swell} ; puffy after op ; whole
+Wound leaking {skin} ; stitches weeping ; whole
+Tight scar {skin} ; scar pulling ; whole
+Itchy scar {skin} ; healing itch ; whole
+Hearing aid discomfort {ear} ; sore ear from aid ; ear
+Brace or splint discomfort {pain} ; splint rubs ; whole
+Sore from a prosthetic {pain} ; stump sore ; whole
+Mask or CPAP discomfort {breath} ; mask leaks, dry nose from CPAP ; nose
+Inhaler side effects {throat} ; shaky after inhaler, hoarse from inhaler ; throat
+## Long-term condition signs : general
+Asthma flare {breath} ; asthma attack, tight and wheezy ; chest
+COPD flare {breath} ; more breathless than usual ; chest
+Arthritis flare {pain} ; joints flaring ; whole
+Fibromyalgia flare {pain} ; fibro flare ; whole
+Lupus flare ; lupus acting up ; whole
+MS relapse signs {nerve} ; MS flare, new MS symptom ; whole
+Worsening of old symptoms in the heat {nerve} ; Uhthoff's ; whole
+Tremor returning before a dose {move} ; Parkinson's off time ; hand
+Extra movements after a dose {move} ; dyskinesia ; whole
+Crohn's or colitis flare {bowel} ; IBD flare ; lowerbelly
+IBS flare {bowel} ; IBS acting up ; lowerbelly
+Coeliac reaction {bowel} ; glutened ; belly
+Diverticulitis flare {stomach} ; left tummy pain flare ; lowerbelly
+Gallbladder attack {stomach} ; gallstones pain ; upperbelly
+Kidney stone pain {pain} ; renal colic ; side
+Urine infection signs {urine} ; UTI, water infection ; genitals lowerbelly
+ME/CFS crash {energy} ; PEM, payback ; whole
+Long COVID flare {energy} ; long covid relapse ; whole
+POTS flare {heart} ; dysautonomia ; whole
+Mast cell reaction {skin} ; MCAS flare, flushing and hives ; whole
+Sickle cell crisis pain {pain} ; sickle pain ; whole
+Anaemia symptoms {energy} ; low iron, pale and tired ; whole
+Raynaud's attack {heart} ; numb white fingers ; hand toe
+Neuropathy pain {nerve} ; diabetic feet pain, nerve damage ; foot hand
+Trigeminal nerve pain {nerve} ; electric face pain ; cheek jaw
+Carpal tunnel symptoms {nerve} ; numb hand at night ; wrist hand
+Plantar heel pain {pain} ; plantar fasciitis, first steps hurt ; heel foot
+Slipped disc pain {pain} ; disc bulge ; lowerback
+Shin splints {pain} ; running shin pain ; shin
+Migraine hangover {head} ; postdrome, day after migraine ; scalp
+Warning signs before a migraine {head} ; prodrome, yawning and cravings ; scalp
+Vestibular migraine {dizzy} ; dizzy migraine ; whole
+Ménière's attack {dizzy} ; spinning with ringing ears ; ear
+Chilblains {skin} ; itchy red toes from cold ; toe finger
+Keloid or raised scar {skin} ; lumpy scar ; whole
+Dyspraxia clumsiness {move} ; clumsy day ; whole
+Sensory seeking ; need pressure, need movement ; whole
+Masking exhaustion {energy} ; tired from hiding it, autism burnout ; whole
+Time-of-day slump {energy} ; worst in morning, worst in evening ; whole
+Remission day ; hardly any symptoms ; whole

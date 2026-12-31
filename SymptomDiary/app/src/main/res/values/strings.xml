@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" translatable="false">Symptom Diary</string>
+    <string name="label_symptomdiary" translatable="false">Symptom Diary</string>
+    <string name="label_diary">Diary</string>
+    <string name="label_journal">Journal</string>
+    <string name="label_notes">Notes</string>
+    <string name="label_wellbeing">Wellbeing</string>
+    <string name="label_daily">Daily</string>
+    <string name="widget_log">Log</string>
+    <string name="widget_good">Good day</string>
+    <string name="widget_about">The last two weeks as a wave, with a button to log. It never names a symptom.</string>
+</resources>

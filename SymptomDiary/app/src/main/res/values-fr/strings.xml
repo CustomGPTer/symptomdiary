@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="label_diary">Journal</string>
+    <string name="label_journal">Carnet</string>
+    <string name="label_notes">Notes</string>
+    <string name="label_wellbeing">Bien-être</string>
+    <string name="label_daily">Quotidien</string>
+    <string name="widget_log">Noter</string>
+    <string name="widget_good">Bonne journée</string>
+    <string name="widget_about">Les deux dernières semaines en vague, avec un bouton pour noter. Aucun symptôme n’est jamais nommé.</string>
+</resources>

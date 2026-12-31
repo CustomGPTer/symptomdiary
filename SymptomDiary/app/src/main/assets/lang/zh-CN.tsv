@@ -1,0 +1,2744 @@
+Saved	已保存
+The PDF couldn't be saved. Check there's free space.	无法保存 PDF。请检查是否有可用空间。
+That folder can't be used. Choose another.	无法使用该文件夹。请另选一个。
+There's no app here to save files with.	这部手机上没有可用来保存文件的应用。
+There's no app here to open files with.	这部手机上没有可用来打开文件的应用。
+The PDF couldn't be made. Check there's free space.	无法生成 PDF。请检查是否有可用空间。
+Printing isn't available on this phone.	这部手机无法打印。
+Unlock	解锁
+Use PIN	使用 PIN
+Daily moment	每日片刻
+Something planned	有安排
+A moment for you. How was today?	给自己一点时间。今天过得怎么样？
+You have something planned soon. Tap to get ready.	你很快有个安排。点按做准备。
+Log	记录
+Log a symptom	记录症状
+Open	打开
+Good day	状态好
+No symptoms today: saved. Tap to undo.	今天无症状：已保存。点按撤销。
+Save that I've had no symptoms today	保存今天没有症状
+Today	今天
+Yesterday	昨天
+Just started	刚刚开始
+Going for %s	已持续%s
+just now	刚刚
+%d min	%d 分钟
+%d h %d min	%d 小时 %d 分钟
+%d day	%d 天
+%d days	%d 天
+Period	经期
+Period days	经期日
+Other days	其他日子
+Before a period	经期前
+5 days before	前 5 天
+Air pressure	气压
+Fell 6 or more	下降 6 或以上
+Steadier days	较平稳的日子
+Weekends	周末
+Weekdays	工作日
+(%d days)	（%d 天）
+Removed symptom	已移除的症状
+Removed medicine	已移除的药物
+Symptom summary	症状摘要
+Symptom summary for %s	%s 的症状摘要
+What I'd like help with	我希望得到帮助的问题
+days with symptoms	有症状的天数
+days with none	无症状的天数
+days not logged	未记录的天数
+worst rating, out of 10	最高评分（满分 10）
+Symptoms	症状
+Most often: %s	最常见：%s
+What was tried	尝试过的方法
+helped %d of %d times	%d/%d 次有帮助
+Latest readings	最近测量
+Questions to ask	想问的问题
+Day by day	逐日记录
+Ratings are out of 10, as the person gave them. Days that aren't listed weren't logged.	评分满分为 10，由本人给出。未列出的日子没有记录。
+still going when this was made	生成时仍在持续
+lasted %s	持续了%s
+later rated %s	后来评分 %s
+began %s	始于%s
+got in the way: %s	影响程度：%s
+Before it: %s	之前：%s
+Tried: %s	尝试了：%s
+didn't help	没有帮助
+helped a little	有点帮助
+helped a lot	很有帮助
+Took %s	服用了%s
+None	无
+Spotting	点滴出血
+Light	少量
+Medium	中等
+Heavy	量多
+The day	这一天
+No symptoms	无症状
+Photos	照片
+From the person's own diary, kept in Symptom Diary. Made %s.	来自本人在 Symptom Diary 中的日记。生成于%s。
+Page %d of %d	第 %d 页，共 %d 页
+Worst rating each day	每天的最高评分
+Ring: a day with no symptoms. Gap: not logged.	圆圈：无症状。空白：未记录。
+and %d other symptom	以及另外 %d 个症状
+and %d other symptoms	以及另外 %d 个症状
+and %d more	另有 %d 项
+Choose the day	选择日期
+Choose the time	选择时间
+Medicines	药物
+What do you take?	你在用什么药？
+Add a tablet, cream, inhaler or anything else. Then log it in two taps and note whether it helped.	添加药片、药膏、吸入器等。之后两下即可记录，并注明是否有帮助。
+Tap one when you take it.	服用时点按一下。
+Not logged yet	尚未记录
+Last taken %s	上次服用：%s
+Remove %s	移除 %s
+Lately	最近
+The app keeps a record of what you took. It never suggests a dose: follow the label, your doctor or your pharmacist.	应用只记录你用了什么，从不建议剂量：请遵照标签、医生或药师的说明。
+Add a medicine	添加药物
+Remove %s?	移除 %s？
+It leaves your list. What you've already logged stays in your diary.	它会从列表中消失。已记录的内容仍留在日记里。
+Remove	移除
+Didn't help	没有帮助
+Helped a little	有点帮助
+Helped a lot	很有帮助
+Name	名称
+As you'd say it	用你自己的叫法
+What you usually take	通常的用量
+Optional, such as 2 tablets	可选，例如 2 片
+Copy this from your label or prescription. It's filled in for you each time, and you can change it.	请照标签或处方填写。以后会自动填入，你也可以修改。
+Add	添加
+When did you take it?	什么时候服用的？
+How much?	用了多少？
+Did it help?	有帮助吗？
+Too early to say? Leave it. Today will ask you later.	还说不准？先放着，"今天"页稍后会再问你。
+Delete	删除
+Save	保存
+Readings	测量
+Show these	显示这些
+Hiding one keeps what you've already logged.	隐藏某项不会删除已记录的内容。
+The app keeps your readings. It doesn't judge them. If one worries you, or you feel unwell, get medical advice.	应用只保存测量值，不作判断。如果某个数值让你担心或你感到不适，请咨询医生。
+Keep air pressure	记录气压
+Read by your phone, with no internet	由手机读取，无需联网
+About the same as this time yesterday	与昨天此时大致相同
+Up %d since this time yesterday	比昨天此时上升 %d
+Down %d since this time yesterday	比昨天此时下降 %d
+Some people feel that the weather affects their headaches or joints. This is read when you open the app, so there will be gaps. Going up a hill or taking a flight changes it too.	有些人觉得天气会影响头痛或关节。气压只在打开应用时读取，所以会有空缺。上山或坐飞机也会改变它。
+Type the number first.	请先输入数值。
+Blood pressure needs both numbers.	血压需要两个数值。
+That doesn't look right. Please check it.	这个数值好像不对，请检查。
+The first number should be the higher one.	第一个数值应该更高。
+Pounds should be under 14.	磅数应小于 14。
+Higher number	高压
+Lower number	低压
+Stones	英石
+Pounds	磅
+Your reading	你的测量值
+So far	目前为止
+Logged	已记录
+Delete this reading?	删除这条测量？
+Keep it	保留
+How was the day?	这一天过得怎么样？
+Overall	总体
+From very hard to very good	从非常艰难到非常好
+No symptoms that day	那天无症状
+I've had no symptoms today	我今天没有症状
+I had no symptoms yesterday	我昨天没有症状
+What the day held	这一天的情况
+Anything to remember?	有什么想记住的吗？
+Your own words	用你自己的话
+Choose what this asks	选择要问的内容
+Evening check-in	晚间小结
+Offer it on Today	在"今天"显示
+From 5 in the evening, until it's done	傍晚 5 点起，直到完成
+Ask me about	问我这些
+Fewer questions are easier to keep up. Pick only what you think matters.	问题少一些更容易坚持。只选你觉得重要的。
+Cycle	周期
+Track your cycle	记录你的周期
+Mark the days you bleed and see which day of your cycle you're on, beside everything else you log.	标记出血的日子，与其他记录一起查看处于周期第几天。
+Turn on	开启
+Day %d	第 %d 天
+No period marked yet	尚未标记经期
+Mark the first day of your last period below.	请在下方标记上次经期的第一天。
+Your cycles are usually about %d days	你的周期通常约 %d 天
+Your usual length will show after three cycles.	三个周期后会显示你的通常长度。
+Month before	上个月
+Month after	下个月
+Last cycles	最近的周期
+This looks back only. It doesn't predict fertile days or your next period, and it isn't contraception.	这里只回顾过去，不预测易孕期或下次经期，也不能用于避孕。
+Turn off cycle tracking	关闭周期记录
+Me	我
+No name	未命名
+Everything kept for them will be deleted from this phone: entries, photos, medicines and readings. This can't be undone.	将从这部手机删除为此人保存的所有内容：记录、照片、药物和测量。此操作无法撤销。
+People	人员
+Keep a separate diary for a child, a parent or anyone you look after.	为孩子、父母或你照顾的任何人单独记日记。
+On screen now	当前显示
+Change %s	更改 %s
+Anyone who can open the app can see every diary in it.	能打开此应用的人都能看到里面所有的日记。
+Add someone	添加人员
+Change	更改
+Colour %d	颜色 %d
+Chosen	已选择
+Remove from this phone	从这部手机移除
+The last one didn't work	上次备份未成功
+Last backup: %s	上次备份：%s
+None yet	还没有
+Backup saved	备份已保存
+The backup couldn't be saved. Check there's free space, or choose somewhere else.	无法保存备份。请检查可用空间，或换个位置。
+Backup	备份
+The folder may have been moved, or there may be no space. Choose it again, or save a backup somewhere else.	文件夹可能已被移动，或空间不足。请重新选择，或把备份存到别处。
+Your password is set. Now save your first backup.	密码已设好。现在保存第一份备份吧。
+Locked with your password.	已用你的密码锁定。
+Saving…	正在保存…
+Save a backup	保存备份
+Pick somewhere that isn't only on this phone, such as Google Drive or a memory card. A copy that's only here is lost if the phone is.	请选一个不只在这部手机上的位置，例如 Google Drive 或存储卡。只留在手机里的副本会随手机一起丢失。
+Automatic	自动
+Back up by itself	自动备份
+Once a day at most, and only when something has changed. The last 7 are kept.	每天最多一次，且仅在有改动时。保留最近 7 份。
+Folder	文件夹
+Back up to the folder now	立即备份到文件夹
+Your copy	你的副本
+Restore a backup	恢复备份
+Replaces what's in the app now	会替换应用中的现有内容
+Change the password	更改密码
+Backups you've already made keep the old one	已有的备份仍使用旧密码
+Stop using backups	停用备份
+Forgets the password and the folder. Files you've made stay where they are.	会忘记密码和文件夹。已生成的文件保留在原处。
+Stop using backups?	停用备份？
+The app forgets your password and the folder. Backups you've made aren't deleted, and still open with their password.	应用会忘记你的密码和文件夹。已有备份不会删除，仍可用原密码打开。
+Stop	停止
+Choose a backup password	选择备份密码
+Your backup is locked with this before it leaves the app, so only you can open it. Use at least 8 characters. A few words together work well.	备份离开应用前会用它锁定，只有你能打开。至少 8 个字符，几个词连在一起就很好。
+Password	密码
+The same again	再输一次
+Hide what I type	隐藏输入内容
+Show what I type	显示输入内容
+Those two don't match yet.	两次输入还不一致。
+Write it down somewhere safe	请写下来并妥善保管
+If you forget it, the backup can't be opened by anyone. There's no way to reset it.	如果忘记密码，谁也打不开备份，也无法重置。
+I already have a backup to restore	我已有备份要恢复
+One moment…	请稍候…
+Set the password	设置密码
+The backup's password	备份的密码
+This is the one you chose when the backup was made. Nothing changes until you've seen what's inside.	就是生成备份时你选的密码。看到内容之前不会有任何改动。
+The backup is complete	备份完整
+Made on %s.	生成于%s。
+This replaces your diary	这会替换你的日记
+Everything in the app now is swapped for what's in the backup. Your lock, app name and icon stay as they are.	应用中现有内容会换成备份里的内容。你的锁、应用名称和图标保持不变。
+Opening and checking…	正在打开并检查…
+Restoring…	正在恢复…
+Open it	打开
+That password doesn't open this backup.	这个密码打不开此备份。
+This isn't a backup made by this app.	这不是此应用生成的备份。
+This backup is damaged or only partly copied, so it can't be opened.	备份已损坏或只复制了一部分，无法打开。
+The file couldn't be read. Try copying it to this phone first.	无法读取该文件。请先把它复制到这部手机再试。
+Restore it	恢复
+Replace my diary	替换我的日记
+Your diary is back	你的日记回来了
+It couldn't be restored, and your diary hasn't been changed. Check there's free space.	无法恢复，你的日记没有改动。请检查可用空间。
+%d entry	%d 条记录
+%d entries	%d 条记录
+%d photo	%d 张照片
+%d photos	%d 张照片
+Body picture.	身体图。
+Nothing chosen yet.	尚未选择。
+Chosen: %s	已选：%s
+Back	返回
+Slow breathing	慢呼吸
+That's it. Take your time.	好了。慢慢来。
+Again	再来一次
+Begin	开始
+Stop if you feel dizzy, and breathe the way that's easy for you. If breathing is hard or hurts, don't use this. Get help instead.	如果头晕就停下，按你舒服的方式呼吸。如果呼吸困难或疼痛，不要使用，请寻求帮助。
+When to get help now	何时应立即求助
+Reminders	提醒
+Both are off unless you turn them on. The words never mention symptoms or health, so they stay private on a lock screen.	两项默认都关闭。文字从不提及症状或健康，在锁屏上也保持私密。
+Notifications are turned off for this app	此应用的通知已关闭
+Your phone won't show reminders until you allow them.	允许之前，手机不会显示提醒。
+Open phone settings	打开手机设置
+Skipped on days you've already logged	已记录的日子会跳过
+Time	时间
+Before appointments	预约前
+The evening before, so there's time to get ready	前一天晚上，留出准备时间
+What it will say	提醒内容
+It may arrive a few minutes late, because the app doesn't ask to wake your phone at an exact time.	可能会晚几分钟，因为应用不会要求在精确时间唤醒手机。
+OK	好
+Cancel	取消
+Language	语言
+Same as the phone	与手机相同
+Anything you wrote yourself stays as you wrote it. The helplines stay the ones for your country.	你自己写的内容保持原样。求助热线仍按你所在的国家/地区显示。
+Help numbers	求助电话
+Sets which emergency number and helplines you see. If yours isn't here, choose the first option and the app will point you to a worldwide list.	决定你看到哪个急救电话和求助热线。如果没有你的国家/地区，请选第一项，应用会指向全球列表。
+Worked out from the phone	由手机判断
+Everything	全部
+What goes together	哪些会一起出现
+Your days, set beside each other. A gap is only shown when it's bigger than chance would often give.	把你的日子并排比较。只有差距大于偶然常见的程度时才会显示。
+Not enough days yet	天数还不够
+This needs at least five days of each kind. Evening check-ins help most, and marking days with no symptoms.	每类至少需要五天。晚间小结和标记无症状日最有帮助。
+A clear gap	差距明显
+No clear gap	无明显差距
+Needs more days	需要更多天数
+%s: %d of %d	%s：%d/%d
+This shows what happened on the same days. It can't show what caused what, and a gap can still be chance. Days you didn't log are left out.	这里显示同一天发生的事，不能说明因果，差距也可能只是偶然。未记录的日子不计入。
+Year in colour	彩色的一年
+Before	之前
+After	之后
+Nothing logged.	没有记录。
+not logged	未记录
+no symptoms	无症状
+worst %d	最高 %d
+Mild	轻度
+Severe	重度
+Not logged	未记录
+Flare-ups	发作期
+No flare-ups found	没有发现发作期
+That means three days or more in a row rated %d or higher.	指连续三天或以上评分达到 %d 或更高。
+In a flare-up now	正处于发作期
+Count a day when it reaches	达到多少才算
+Each one	每次发作
+Noted just before	发作前的记录
+One day you didn't log won't break a flare-up. What came before it isn't always what caused it.	漏记一天不会中断发作期。之前发生的事不一定是原因。
+Photos over time	照片变化
+No photos yet	还没有照片
+Add a photo when you log a symptom, such as a rash or swelling, and you can set two dates side by side here.	记录皮疹或肿胀等症状时可加照片，之后在这里并排比较两个日期。
+Open the photo	打开照片
+Choose this side	选择这一侧
+Rated %d	评分 %d
+Taken on the same day	同一天拍摄
+Tap a side, then a photo below to change it.	先点一侧，再点下方照片来更换。
+average worst rating over %d day	%d 天的平均最高评分
+average worst rating over %d days	%d 天的平均最高评分
+%d day logged	已记录 %d 天
+%d days logged	已记录 %d 天
+%d day with symptoms	有症状 %d 天
+%d days with symptoms	有症状 %d 天
+%d day with none	无症状 %d 天
+%d days with none	无症状 %d 天
+%d day so far	至今 %d 天
+%d days so far	至今 %d 天
+%d day since your last one	距上次 %d 天
+%d days since your last one	距上次 %d 天
+%d flare-up in your diary	日记中有 %d 次发作
+%d flare-ups in your diary	日记中有 %d 次发作
+%d day apart	相隔 %d 天
+%d days apart	相隔 %d 天
+Overall: %s	总体：%s
+Check-in	小结
+%s's diary	%s 的日记
+Diary	日记
+Close search	关闭搜索
+Search	搜索
+Symptoms, places and notes	症状、部位和备注
+All	全部
+Your diary is ready	你的日记已准备好
+Everything you log will be kept here, day by day.	你记录的一切都会按天保存在这里。
+Nothing matches	没有匹配结果
+Try another word or symptom.	换个词或症状试试。
+Change entry	修改记录
+Started	开始
+Still going	仍在持续
+Lasted	持续时间
+%s, until %s	%s，至 %s
+Last time before this	此前最近一次
+This was the first	这是第一次
+It's over	已结束
+How it went	变化过程
+Where	部位
+What it was like	感觉如何
+In your words	你的描述
+Before and after	前后情况
+What might have set it off?	可能是什么引起的？
+What did you try?	你试了什么？
+Conditions that can include this	可能包含此症状的疾病
+A to Z, for reference	按字母顺序，仅供参考
+Log again	再次记录
+Delete this entry?	删除这条记录？
+It will be removed from your diary for good.	将从日记中永久移除。
+It will be removed from your diary for good, with its photos.	将连同照片从日记中永久移除。
+Patterns	规律
+7 days	7 天
+30 days	30 天
+90 days	90 天
+Your pattern starts here	你的规律从这里开始
+Log for a few days and simple pictures of your symptoms will build up here.	记录几天后，这里会出现简单的症状图表。
+Your days	你的日子
+Days with symptoms	有症状的天数
+Days with none	无症状的天数
+Days not logged	未记录的天数
+Days you didn't log aren't counted as good or bad.	未记录的日子不算好也不算坏。
+Look closer	深入查看
+Logged most	记录最多
+Usually %s, worst %d	通常 %s，最高 %d
+Often came before	常在之前出现
+Coming before a symptom doesn't mean it caused it.	出现在症状之前，不代表是它引起的。
+What you tried	你试过的方法
+Helped %d of %d	有帮助 %d/%d
+Darker is a lot, lighter is a little. Only times you said are counted.	深色表示很有帮助，浅色表示有点帮助。只统计你评价过的次数。
+Where it's felt	感觉的部位
+When it starts	开始的时间
+Usually lasts	通常持续
+%d of %d	%d/%d
+%d time	%d 次
+%d times	%d 次
+Forgotten your PIN?	忘记 PIN 了？
+To keep your entries private, there's no way round the PIN, not even for the developer. If you can't remember it, you can clear this app's storage in your phone's Settings, under Apps. That deletes everything in it.	为保护隐私，没有任何办法绕过 PIN，开发者也不行。如果想不起来，可以在手机设置的"应用"中清除此应用的存储空间，但会删除其中所有内容。
+Too many tries. Try again in %d seconds.	尝试次数过多。请在 %d 秒后再试。
+Enter your PIN	输入 PIN
+Use fingerprint	使用指纹
+Conditions A to Z	疾病一览
+A reference list, always in A to Z order. It can't tell you which of these you have, if any. Most symptoms have many possible causes, and some everyday ones aren't listed. No doctor has checked this list, so read the NHS page for the full picture.	参考列表，始终按字母顺序排列。它不能告诉你是否患有其中某种疾病。多数症状有很多可能的原因，有些日常原因未列出。没有医生审核过此列表，请阅读 NHS 页面（英文）了解完整情况。
+Can include	可能包括
+Find a condition	查找疾病
+Nothing in the list includes %s.	列表中没有包含 %s 的条目。
+Can include: %s	可能包括：%s
+Try another word, or untick a symptom.	换个词，或取消勾选某个症状。
+A tick is something in your diary. Many conditions share the same symptoms, so ticks don't mean you have this one.	打勾表示你日记里有的内容。很多疾病有相同症状，打勾不代表你患有此病。
+Read about it on nhs.uk	在 nhs.uk 阅读（英文）
+Added to your questions	已加入你的问题
+Add to my questions	加入我的问题
+Could this be %s?	这会不会是%s？
+Opens in your browser. Your symptoms aren't sent.	在浏览器中打开。不会发送你的症状。
+%d condition, A to Z	%d 种疾病，按字母顺序
+%d conditions, A to Z	%d 种疾病，按字母顺序
+More	更多
+Your symptoms	你的症状
+Quick list	快捷列表
+Empty	空
+Your own symptoms	你自己的症状
+Add anything that isn't in the list	添加列表中没有的症状
+For appointments	就诊相关
+Appointments	预约
+What to say and what to ask	说什么、问什么
+PDF for a doctor	给医生的 PDF
+One page, with the detail behind	一页摘要，附详细内容
+A reference list, with links to nhs.uk	参考列表，附 nhs.uk 链接（英文）
+Also kept here	也保存在这里
+What you take, and whether it helps	你用的药，以及是否有效
+Temperature, blood pressure and more	体温、血压等
+On	开
+Off	关
+Keep a diary for someone else too	也为别人记日记
+Safety	安全
+Signs that shouldn't wait	不能拖延的征兆
+Someone to talk to	找人聊聊
+Support when things feel too much	情绪难以承受时的支持
+A quiet minute or two	安静的一两分钟
+The app	应用
+Settings	设置
+Look, lock, language and reminders	外观、锁、语言和提醒
+Keep a locked copy somewhere safe	把加锁的副本存到安全的地方
+How your diary is protected	你的日记如何受保护
+No internet, encrypted, no account	不联网、加密、无需账号
+These show on Today, in this order.	它们会按此顺序显示在“今天”。
+Nothing here yet	还没有内容
+Add the symptoms you get most.	添加你最常有的症状。
+Move %s up	上移 %s
+Move %s down	下移 %s
+Take %s off	移除 %s
+Add symptoms	添加症状
+If something you feel isn't in the list, add it in your own words.	如果列表中没有你的感受，可用自己的话添加。
+Add your own	自行添加
+It leaves your list. Entries you've already made with it stay in your diary.	它会从列表中移除。已有的记录仍保留在日记中。
+General advice for everyone, based on NHS guidance. The app never checks your entries for you, so trust how you feel.	给所有人的一般建议，依据 NHS 指南。应用不会替你检查记录，请相信自己的感受。
+Chest pain	胸痛
+Signs of a stroke	中风的征兆
+Sudden, severe headache	突发剧烈头痛
+Trouble breathing	呼吸困难
+Coughing up blood	咳血
+Severe allergic reaction	严重过敏反应
+Vomiting blood	吐血
+Severe stomach pain	剧烈腹痛
+Heavy bleeding	大量出血
+Seizure	癫痫发作或抽搐
+Sudden loss of vision	突然失明
+Numbness around the genitals or bottom	生殖器或臀部周围麻木
+Rash that doesn't fade, or a stiff neck with fever	不褪色的皮疹，或颈部僵硬伴发烧
+Sudden severe testicle pain	突发剧烈睾丸疼痛
+Painful erection	疼痛的持续勃起
+Swelling and pain in one leg	一条腿肿痛
+Fainting	晕倒
+Can't pee	无法排尿
+Unusually sleepy child	孩子异常嗜睡
+Baby moving less than usual	胎动比平时少
+Bleeding in pregnancy	孕期出血
+Ring straight away if:	出现以下情况请立即致电：
+Call %s now if:	出现以下情况请立即拨打 %s：
+Call your local emergency number now if:	出现以下情况请立即拨打当地急救电话：
+This is general advice, not a judgement about you. If you're worried, get help.	这是一般性建议，不是对你个人的判断。如果担心，请寻求帮助。
+Call %s	拨打 %s
+Carry on logging	继续记录
+You don't have to carry this alone	你不必独自承受
+If you're thinking about ending your life or hurting yourself, please reach out to someone now. Talking helps, and there are people there for exactly this.	如果你在考虑结束生命或伤害自己，请现在就联系别人。倾诉会有帮助，有人正是为此而在。
+Your diary will be right here when you come back to it.	等你回来时，日记就在这里。
+Back to my diary	返回我的日记
+In immediate danger	正处于危险中
+Call your local emergency number now.	请立即拨打当地急救电话。
+Find a free helpline	查找免费求助热线
+findahelpline.com lists crisis lines in your country. It opens in your browser.	findahelpline.com 列有你所在国家/地区的危机热线。会在浏览器中打开。
+Living with symptoms can wear anyone down. These people are there to listen.	长期与症状相处会让任何人疲惫。这些人愿意倾听。
+Numbers for another country	其他国家/地区的电话
+Licences	许可证
+%d symptom, one tap away	%d 个症状，一点即达
+%d symptoms, one tap away	%d 个症状，一点即达
+%d added by you	你添加了 %d 个
+Your symptoms, all in one calm place	所有症状，都在一个平静的地方
+Log how you feel in a few seconds. Over time you'll see what comes, when, and how bad it gets, and you'll have something clear to show a doctor.	几秒钟就能记录感受。久而久之，你会看到什么会出现、何时出现、有多严重，也能给医生看清楚的内容。
+How it works	使用方法
+Tap what you feel	点选你的感受
+From your own quick list, by pointing at a body, or by searching over 1,000 symptoms in everyday words.	可从快捷列表选、在身体图上指，或用日常用语搜索 1,000 多种症状。
+Slide how bad it is	滑动选择严重程度
+That's enough. Add where, when and what it's like only if you want to.	这就够了。部位、时间和感觉想加再加。
+Good days count too	好日子也算数
+One tap says you had no symptoms, so your diary shows the good as well as the bad.	点一下即可记下没有症状，让日记有坏也有好。
+See the pattern	看见规律
+Your entries become simple pictures of how often, how bad, where and when.	你的记录会变成简单图表：多频繁、多严重、在哪里、何时。
+Private by design	隐私为先
+No internet	不联网
+The app doesn't have permission to go online, so nothing can be sent anywhere.	应用没有联网权限，因此什么都不会发送出去。
+Encrypted	加密
+Your diary is locked with a key kept inside this phone.	日记用保存在这部手机里的密钥锁定。
+No account	无需账号
+No sign-up, no adverts, no tracking. It's yours alone.	无注册、无广告、无跟踪。它只属于你。
+Lock and disguise	上锁与伪装
+Add a PIN or fingerprint, or change the app's name and icon, in Settings.	可在设置中添加 PIN 或指纹，或更改应用名称和图标。
+Want a head start?	想快速开始吗？
+Choose anything that fits and we'll fill your quick list. You can change it at any time, or skip this.	选择符合的项目，我们会填好快捷列表。随时可改，也可跳过。
+Your quick list	你的快捷列表
+These will be one tap away on Today. Take off any you don't need.	这些会在“今天”一点即达。不需要的可以去掉。
+One honest thing	一句实话
+Symptom Diary is a record, not a doctor. It can't diagnose you or tell you if something is serious.	Symptom Diary 是记录，不是医生。它不能为你诊断，也不能判断病情是否严重。
+In an emergency	紧急情况
+Call %s if a life could be at risk. For urgent advice, call %s.	如可能危及生命，请拨打 %s。需要紧急建议请拨打 %s。
+Call %s if a life could be at risk.	如可能危及生命，请拨打 %s。
+Call your local emergency number if a life could be at risk.	如可能危及生命，请拨打当地急救电话。
+What should we call you?	怎么称呼你？
+Optional	可选
+I have a backup	我有备份
+Get started	开始使用
+Open my diary	打开我的日记
+Skip	跳过
+Next	下一步
+Photo	照片
+This photo can't be opened	无法打开这张照片
+Add photo	添加照片
+Close	关闭
+Delete photo	删除照片
+Delete this photo?	删除这张照片？
+It's only kept in this app, so it can't be brought back.	它只保存在此应用中，删除后无法恢复。
+Flash on	打开闪光灯
+Flash off	关闭闪光灯
+The camera couldn't be opened. Another app may be using it.	无法打开相机。可能有其他应用在使用。
+Kept in your diary only, never in your gallery	只保存在日记中，不会进入相册
+Take the photo	拍照
+Switch camera	切换相机
+Clear	透明
+Add to your quick list	加入快捷列表
+What are you feeling?	你感觉到什么？
+Search, or say it your way	搜索，或用自己的话说
+Yours	我的
+Body	身体
+Add “%s”	添加“%s”
+As your own symptom	作为你自己的症状
+What you log most will gather here. For now, search, point at the body, or look through the whole list.	你记录最多的会汇集在这里。现在可以搜索、在身体图上指，或浏览完整列表。
+Logged lately	最近记录
+Your own	你自己的
+Add to quick list	加入快捷列表
+Also called: %s	也叫：%s
+Tap where you feel it. Tap again to take it off.	点按感觉不适的部位。再点一次取消。
+Whole body	全身
+Show the front	显示正面
+Show the back	显示背面
+Look closer: %s	放大查看：%s
+Your own symptom	你自己的症状
+What do you call it?	你怎么称呼它？
+What kind of thing is it?	它属于哪一类？
+This decides which questions you're offered when you log it.	这决定记录时会问哪些问题。
+Rate %d symptom	为 %d 个症状评分
+Rate %d symptoms	为 %d 个症状评分
+How bad is it?	有多严重？
+The camera is off for this app. You can allow it in your phone's Settings.	此应用的相机权限已关闭。可在手机设置中允许。
+When did it start?	什么时候开始的？
+Is it still going?	还在持续吗？
+It will stay on Today with a timer. Rate it again or end it from there.	它会留在“今天”并计时，可在那里重新评分或结束。
+How long did it last?	持续了多久？
+From %s to %s	%s 至 %s
+The photo couldn't be saved. Check there's free space.	无法保存照片。请检查可用空间。
+Leave without saving?	不保存就离开？
+What you've filled in here will be lost.	这里填写的内容会丢失。
+Leave	离开
+Keep editing	继续编辑
+Someone to talk to, right now	现在就找人聊聊
+Hide detail	隐藏详情
+Add detail	添加详情
+Where is it?	在哪里？
+Point at the body	在身体图上指出
+Choose anything that came before	选择之前发生的事
+Something else	其他
+And did it help?	有帮助吗？
+Anything else?	还有别的吗？
+%d symptoms saved	已保存 %d 个症状
+Your last change couldn't be saved to the phone. Check there's free space; it will be tried again with your next change.	上次改动未能保存到手机。请检查可用空间，下次改动时会再次尝试。
+Your diary couldn't be opened just now	暂时无法打开你的日记
+Your entries are still on this phone and nothing has been changed. This can happen for a moment after the phone restarts or an update. Try again in a little while.	你的记录仍在手机上，没有任何改动。手机重启或更新后可能会短暂出现这种情况。请稍后再试。
+It still couldn't be opened. If this keeps happening, you can start again below.	仍然无法打开。如果一直这样，可在下方重新开始。
+Try again	重试
+Start a new diary	开始新日记
+Start a new diary?	开始新日记？
+The diary that couldn't be opened stays on the phone as a separate file; it isn't deleted. The new diary starts empty.	打不开的日记会作为单独文件留在手机上，不会删除。新日记从空白开始。
+Start new	重新开始
+%s rated again	%s 已重新评分
+%s saved	%s 已保存
+Keep it simple	简单就好
+What did you take?	你用了什么药？
+Dim the screen	调暗屏幕
+Brighten the screen	调亮屏幕
+Log a symptom once, or make a quick list, and it will be here as a big button.	记录过一次症状或做好快捷列表后，这里会出现大按钮。
+I took something	我用了药
+They're all over	都结束了
+Marked as over	已标为结束
+Breathe slowly	慢慢呼吸
+Undo	撤销
+Back to the full app	返回完整应用
+You	你
+Logging	记录
+Simple scale	简易评分
+Mild, moderate or severe instead of 0 to 10	用轻、中、重代替 0 到 10
+Rough-day mode	难受日模式
+A dim screen with a few big buttons	昏暗的屏幕，只有几个大按钮
+Reminders and language	提醒与语言
+Every day at %s	每天 %s
+Appearance	外观
+Theme	主题
+System	系统
+Dark	深色
+Accent colour	强调色
+Reduce motion	减少动态效果
+Keeps animations to a minimum	尽量减少动画
+App name and icon	应用名称和图标
+%s icon, named %s	%s图标，名称为 %s
+Dusk	暮色
+Privacy	隐私
+App lock	应用锁
+On, with PIN or fingerprint	已开启，PIN 或指纹
+On, with PIN	已开启，PIN
+Screen privacy	屏幕隐私
+Hides the app in recent apps and blocks screenshots	在最近使用的应用中隐藏，并阻止截屏
+Your data	你的数据
+Delete everything	全部删除
+Removes every entry, photo, medicine and reading, for everyone kept here. This can't be undone.	移除此处所有人的全部记录、照片、药物和测量。无法撤销。
+About	关于
+Version %s	版本 %s
+A private record of how you feel. It isn't a medical device, a diagnosis or a replacement for professional care.	私人的感受记录。它不是医疗器械，不作诊断，也不能替代专业护理。
+Developed by Jonathan Jackson	由 Jonathan Jackson 开发
+Symptom Diary by Jonathan Jackson – torusapps.com. Free software under GPL-3.0.	Symptom Diary，作者 Jonathan Jackson – torusapps.com。GPL-3.0 自由软件。
+More apps	更多应用
+Privacy policy	隐私政策
+Email	电子邮件
+Delete everything?	全部删除？
+Are you sure?	确定吗？
+Every entry, photo, medicine, reading and person you added will be deleted from this phone. Your settings stay.	你添加的所有记录、照片、药物、测量和人员都会从手机删除。设置会保留。
+This really can't be undone.	这真的无法撤销。
+Continue	继续
+Keep my diary	保留我的日记
+Name and icon	名称和图标
+How it will look on your home screen	主屏幕上的样子
+Icon	图标
+Home-screen name	主屏幕名称
+A neutral name such as Journal or Notes keeps things private if someone glances at your phone.	用“日志”或“笔记”这类普通名称，别人瞥见手机时也能保持私密。
+Name inside the app	应用内显示的名称
+Shown on the opening screen and the lock screen.	显示在开场画面和锁屏页。
+Change your home-screen icon?	更改主屏幕图标？
+Your phone will swap the icon now. It may disappear from your home screen for a moment; you'll find it in your app list, and you may need to drag it back.	手机现在会更换图标。它可能暂时从主屏幕消失，你可在应用列表中找到，也许需要重新拖回。
+Change it	更改
+Choose a 4 to 6 digit PIN	选择 4 到 6 位 PIN
+Enter it again to confirm	再次输入以确认
+You'll need it to open the app. If you forget it, the only way back in is to clear the app's data.	打开应用时需要它。如果忘记，唯一的办法是清除应用数据。
+Also unlock with fingerprint or face	也可用指纹或面容解锁
+Turn on lock	开启锁
+Those didn't match. Let's start again.	两次不一致，重新开始吧。
+Good morning	早上好
+Good afternoon	下午好
+Good evening	晚上好
+No symptoms today. That's worth remembering.	今天没有症状，值得记住。
+Nothing logged yet today.	今天还没有记录。
+Change person	切换人员
+No symptoms today	今天没有症状
+Tap again to undo. Logging a symptom later will clear it.	再点一次撤销。之后记录症状会取消它。
+Open it in large print	以大字打开
+Get ready	做准备
+Did %s help?	%s 有帮助吗？
+your medicine	你的药
+Taken at %s	%s 服用
+A quick look back, under a minute	快速回顾，不到一分钟
+One tap	一点即可
+Edit	编辑
+Make your quick list	制作快捷列表
+The symptoms you get most, one tap away	最常有的症状，一点即达
+Also log	也可记录
+Medicine	药物
+Reading	测量
+Last 14 days	最近 14 天
+%d days ago	%d 天前
+Rate again	重新评分
+Lasted %s	持续了%s
+Each day you log becomes a point on this wave.	你记录的每一天都会成为这条波浪上的一点。
+nothing logged	无记录
+The worst rating each day. A ring is a day with no symptoms, a tick is a day with nothing logged.	每天的最高评分。圆圈为无症状，短线为无记录。
+%d symptom still going.	%d 个症状仍在持续。
+%d symptoms still going.	%d 个症状仍在持续。
+%d symptom logged today.	今天已记录 %d 个症状。
+%d symptoms logged today.	今天已记录 %d 个症状。
+Appointment	预约
+Tomorrow	明天
+No date yet	尚未定日期
+Get the most from ten minutes	让十分钟发挥最大作用
+Write down what you want to get across and ask. On the day, open it in large print with your symptoms summed up.	写下想说的和想问的。当天以大字打开，症状已总结好。
+For a doctor or nurse	给医生或护士
+Make a PDF of your symptoms	生成症状 PDF
+One page that sums it up, with the detail behind	一页概括，附详细内容
+Add an appointment	添加预约
+Who with?	见谁？
+Such as GP or physio	例如全科医生或理疗师
+When?	什么时候？
+The one thing you most want to get across	你最想说清楚的一件事
+Your own question	你自己的问题
+Often useful	常用问题
+What was said	对方说了什么
+Advice, results and what happens next	建议、结果和下一步
+Make a PDF for them	为他们生成 PDF
+Delete this appointment	删除此预约
+Open for the appointment	就诊时打开
+Delete this appointment?	删除此预约？
+Your questions and notes for it will go too.	相关的问题和备注也会删除。
+The last four weeks	最近四周
+worst %d out of 10	最高 %d（满分 10）
+Nothing to show yet	还没有可显示的内容
+Log a few symptoms first, then come back to make a PDF.	先记录几个症状，再回来生成 PDF。
+2 weeks	2 周
+Getting it ready…	正在准备…
+What goes in	包含的内容
+Untick anything you'd rather keep to yourself.	不想分享的内容可取消勾选。
+The PDF isn't locked. Anyone who gets it can read it.	PDF 没有加锁，拿到的人都能看。
+Share	分享
+Print	打印
+%d question	%d 个问题
+%d questions	%d 个问题
+%d not logged	%d 天未记录
+See the pattern.	看见规律。
+Moderate	中度
+Worst imaginable	难以想象的严重
+Not there at all	完全没有
+There, but easy to ignore	有，但容易忽略
+Noticeable, and I can carry on	能察觉，但不影响做事
+Hard to ignore	难以忽略
+Gets in the way of what I'm doing	影响正在做的事
+Stops me doing most things	大多数事情都做不了
+I can't do anything else	别的什么都做不了
+As bad as I can imagine	我能想象的最糟
+Rose	玫瑰
+Apricot	杏色
+Sage	鼠尾草绿
+Slate	石板灰
+Night	夜色
+Journal	日志
+Notes	笔记
+Wellbeing	身心健康
+Daily	每日
+Breathe in	吸气
+Hold	屏住
+Breathe out	呼气
+Rest	休息
+Long out-breath	长呼气
+In for 4, out for 6. A gentle one to start with.	吸 4 秒，呼 6 秒。适合从这里开始。
+Slow and even	慢而均匀
+In for 5, out for 5. Steady, like a slow tide.	吸 5 秒，呼 5 秒。平稳，如缓缓的潮水。
+Box	方形呼吸
+In, hold, out and rest for 4 each.	吸气、屏住、呼气、停顿，各 4 秒。
+Now	现在
+15 min ago	15 分钟前
+1 hour ago	1 小时前
+3 hours ago	3 小时前
+Not for a symptom	不是为了症状
+Front	正面
+Morning	早上
+Afternoon	下午
+Evening	晚上
+The app doesn't have permission to go online. Links, such as our website, open in your browser instead.	应用没有联网权限。网站等链接会在浏览器中打开。
+Encrypted on this phone	在这部手机上加密
+Your diary and your photos are encrypted with AES-256. The key is kept in your phone's secure key store and can't be copied out.	日记和照片使用 AES-256 加密。密钥保存在手机的安全密钥库中，无法复制出来。
+Photos stay here	照片留在这里
+The camera is only asked for when you add a photo. What it takes goes into your diary, never into your gallery.	只有添加照片时才请求相机权限。拍摄内容进入日记，不会进入相册。
+You choose what leaves	由你决定分享什么
+A PDF is only made when you ask for one, and only goes where you send it. Once it's out of the app it isn't encrypted.	只有你要求时才生成 PDF，也只发送到你指定的地方。离开应用后它不再加密。
+No account, no tracking	无账号、无跟踪
+There's no sign-up, no adverts and nothing that counts what you do.	没有注册、没有广告，也不会统计你的行为。
+Backups only you can open	只有你能打开的备份
+A backup is made only if you ask for one. It's locked with your password before it leaves the app, and nobody can open it without that, including us.	只有你要求时才会生成备份。离开应用前已用你的密码锁定，没有密码谁也打不开，包括我们。
+Left out of phone backups	不包含在手机备份中
+Your diary isn't included in Google's automatic backups. If you lose the phone or remove the app, it goes too, unless you've made a backup of your own.	你的日记不包含在 Google 的自动备份中。如果丢失手机或卸载应用，日记也会消失，除非你自己做过备份。
+Hidden from view	不被旁人看到
+Screenshots and the recent-apps picture are blocked unless you turn that off in Settings.	默认阻止截屏和最近应用画面，除非你在设置中关闭。
+Your own lock	你自己的锁
+An optional PIN or fingerprint keeps other people out of the app on an unlocked phone.	可选的 PIN 或指纹，可防止他人在已解锁的手机上打开应用。
+Skin	皮肤
+Stomach	腹部
+Breathing	呼吸
+Tingling or numbness	刺痛或麻木
+Energy	精力
+Mood	情绪
+Movement	活动
+Head and face	头面部
+Eyes	眼睛
+Ears and hearing	耳朵与听力
+Nose and throat	鼻与咽喉
+Mouth and teeth	口腔与牙齿
+Chest and breathing	胸部与呼吸
+Heart and circulation	心脏与循环
+Stomach and digestion	肠胃与消化
+Bowels	排便
+Bladder and kidneys	膀胱与肾脏
+Joints and muscles	关节与肌肉
+Back and neck	背部与颈部
+Nerves and senses	神经与感觉
+Movement and balance	运动与平衡
+Hair and nails	头发与指甲
+Energy and whole body	精力与全身
+Mood and feelings	情绪与感受
+Thinking and memory	思维与记忆
+Periods and hormones	月经与激素
+Sexual health	性健康
+Pregnancy and after birth	孕期与产后
+Babies and children	婴幼儿与儿童
+Treatment and medicines	治疗与药物
+Plum	梅紫
+Coming up	即将到来
+Been and gone	已过去
+What could be causing this?	这可能是什么原因？
+What tests might help?	哪些检查可能有帮助？
+What are my options?	我有哪些选择？
+Are there side effects to watch for?	需要留意哪些副作用？
+What should I do if it gets worse?	如果加重该怎么办？
+When should I come back?	什么时候复诊？
+My notes	我的备注
+Check-ins	小结
+Symptom	症状
+Times	次数
+Usual	通常
+Worst	最高
+Lasts	持续
+Long-term condition signs	长期疾病的征象
+Chest pain can be serious	胸痛可能很严重
+The pain started suddenly and isn't going away	疼痛突然开始且不消失
+It spreads to an arm, your neck, jaw, stomach or back	疼痛扩散到手臂、颈部、下巴、腹部或背部
+You're also sweating, sick, light-headed or breathless	同时出汗、恶心、头晕或气促
+If it comes and goes, or passes quickly but worries you, talk to your GP.	如果时有时无，或很快消失但让你担心，请咨询医生。
+Check for signs of a stroke	检查有无中风征兆
+One side of the face has dropped, or smiling is difficult	一侧脸部下垂，或难以微笑
+One arm is weak or numb and won't stay up	一只手臂无力或麻木，无法抬住
+Speech is slurred or muddled	说话含糊或混乱
+Any of these happened in the last 24 hours, even if they've stopped	过去 24 小时内出现过任何一项，即使已停止
+A sudden, extreme headache needs checking	突发的极度头痛需要检查
+It came on suddenly and is extremely painful	突然发作且极其疼痛
+There's also a fit, weakness, numbness, confusion, or trouble seeing or speaking	同时有抽搐、无力、麻木、意识混乱，或视物、说话困难
+There's a stiff neck, a very high temperature, or a rash that doesn't fade under a glass	颈部僵硬、高烧，或玻璃杯按压不褪色的皮疹
+It follows a head injury in the last 3 months	过去 3 个月内头部受过伤
+Struggling to breathe is an emergency	呼吸困难属于紧急情况
+You're gasping, choking or can't get words out	你在喘息、窒息或说不出话
+Your chest feels tight or heavy	胸部发紧或沉重
+Lips or skin look very pale, blue or grey	嘴唇或皮肤非常苍白、发青或发灰
+There's sudden confusion	突然意识混乱
+If you're more breathless than usual but none of these apply, get urgent advice today.	如果比平时更气促但没有以上情况，请今天就寻求紧急建议。
+Coughing up blood needs checking	咳血需要检查
+There's more than a few spots or streaks	血量多于几个小点或血丝
+You're also breathless, your heart is racing, or your chest or upper back hurts	同时气促、心跳很快，或胸部、上背部疼痛
+For a few small spots or streaks, get an urgent GP appointment or urgent advice today.	如果只有少量小点或血丝，请今天紧急约医生或寻求紧急建议。
+This could be a severe allergic reaction	这可能是严重的过敏反应
+Lips, mouth, tongue or throat suddenly swell	嘴唇、口腔、舌头或喉咙突然肿胀
+Breathing is fast or difficult, or swallowing is hard	呼吸急促或困难，或吞咽困难
+Skin, lips or tongue turn blue, grey or pale	皮肤、嘴唇或舌头发青、发灰或苍白
+Someone becomes very confused, drowsy or dizzy, or faints	有人变得非常混乱、昏昏欲睡、头晕或晕倒
+If you have an adrenaline pen, use it straight away, then call.	如果有肾上腺素笔，请立即使用，然后拨打电话。
+Vomiting blood needs checking	吐血需要检查
+You also feel unwell, confused, faint or dizzy	同时感到不适、混乱、虚弱或头晕
+Your skin is cold, clammy and pale, or breathing is fast and shallow	皮肤湿冷苍白，或呼吸又快又浅
+You have tummy pain or black poo	腹痛或大便发黑
+If it has stopped and nothing else is wrong, get an urgent GP appointment or urgent advice today.	如果已停止且没有其他不适，请今天紧急约医生或寻求紧急建议。
+Sudden, severe stomach pain needs checking	突发剧烈腹痛需要检查
+It started suddenly and is severe	突然开始且很剧烈
+You're vomiting blood, or your vomit is green or like ground coffee	呕吐物带血、呈绿色或像咖啡渣
+Your poo is black and sticky, or there's a lot of blood	大便黑而黏，或有大量血
+You can't pee, poo or pass wind at all	完全无法排尿、排便或排气
+If you're pregnant or it suddenly gets worse, get urgent advice today.	如果怀孕或突然加重，请今天寻求紧急建议。
+Heavy bleeding needs help now	大量出血需立即救助
+The bleeding won't stop	出血止不住
+There's a lot of blood, or large clots	血量很大，或有大血块
+Poo is black and sticky	大便黑而黏
+For a small amount that keeps coming back, talk to your GP.	如果少量出血反复出现，请咨询医生。
+When a seizure needs an ambulance	抽搐何时需要叫救护车
+It's a first seizure	首次发作
+It lasts longer than usual for that person, or more than 5 minutes	持续时间比此人平时长，或超过 5 分钟
+They don't fully come round, or have several in a row	没有完全清醒，或接连多次发作
+They're badly hurt or have trouble breathing afterwards	严重受伤，或之后呼吸困难
+Sudden loss of sight needs help now	突然失明需立即救助
+You suddenly can't see from one or both eyes	突然一只或两只眼睛看不见
+You suddenly have severe eye pain	突然眼睛剧痛
+For other changes in your sight, get urgent advice today.	视力有其他变化时，请今天寻求紧急建议。
+Numbness here can be an emergency	此处麻木可能是紧急情况
+You're numb around your genitals or bottom	生殖器或臀部周围麻木
+Peeing or pooing has changed: you can't start, can't stop, or can't feel it	排尿或排便改变：无法开始、无法停止或没有感觉
+Both legs are weak or numb, and it's severe or getting worse	双腿无力或麻木，且严重或加重
+This rash or stiff neck needs help now	这种皮疹或颈部僵硬需立即救助
+The rash doesn't fade when you roll a glass over it	用玻璃杯按压皮疹时不褪色
+Skin, lips or tongue look blue, grey, pale or blotchy	皮肤、嘴唇或舌头发青、发灰、苍白或有斑块
+There's confusion, slurred speech or very hard breathing	意识混乱、说话含糊或呼吸非常困难
+A stiff neck comes with a very high temperature, or light hurts	颈部僵硬伴有高烧，或怕光
+Sudden testicle pain is an emergency	突发睾丸疼痛属于紧急情况
+The pain is sudden and severe	疼痛突然且剧烈
+You're also sick or your tummy hurts	同时恶心或腹痛
+It has lasted more than an hour, or carries on when you rest	持续超过一小时，或休息时仍疼
+An erection that won't go needs help	持续不退的勃起需要救助
+It has lasted more than 3 hours	持续超过 3 小时
+You have sickle cell disease and it has lasted more than 1 hour	患有镰状细胞病且持续超过 1 小时
+Pain and swelling in one leg needs checking	单侧腿肿痛需要检查
+You're also short of breath	同时呼吸急促
+You also have chest pain	同时胸痛
+Without those, get an urgent GP appointment or urgent advice today.	如果没有这些情况，请今天紧急约医生或寻求紧急建议。
+When fainting needs an ambulance	晕倒何时需要叫救护车
+They can't be woken within a minute, or aren't breathing	一分钟内叫不醒，或没有呼吸
+They haven't fully recovered, or can't speak or move properly	没有完全恢复，或无法正常说话、活动
+There's chest pain or a pounding, fluttering heartbeat	胸痛，或心跳剧烈、颤动
+It happened during exercise or while lying down	发生在运动时或躺着时
+They're badly hurt or shaking	严重受伤或在抖动
+If you've fainted and recovered, see your GP.	如果晕倒后已恢复，请去看医生。
+Not being able to pee needs help today	无法排尿需今天就医
+You can't pee at all	完全无法排尿
+Your lower tummy is painful or swollen as well	下腹部同时疼痛或胀起
+A floppy or very sleepy child needs help now	孩子瘫软或非常嗜睡需立即救助
+They're limp, floppy or not responding as usual	瘫软无力，或反应不如平时
+They're struggling to breathe	呼吸困难
+Call your midwife or maternity unit now	请立即致电助产士或产科
+Your baby is moving less than usual	宝宝胎动比平时少
+You can't feel your baby moving	感觉不到胎动
+The usual pattern has changed	平时的规律有变化
+Don't wait until tomorrow. They're there day and night.	不要等到明天。他们日夜都在。
+You're bleeding while pregnant	怀孕期间出血
+Your waters may have broken	可能已破水
+If the bleeding is heavy or you're in severe pain, call an ambulance.	如果大量出血或剧烈疼痛，请叫救护车。
+Free, any time, day or night.	免费，昼夜随时。
+Any time, day or night.	昼夜随时。
+Free support by text, any time.	免费短信支持，随时可用。
+Free, any time, day or night. You can talk about anything.	免费，昼夜随时。什么都可以聊。
+NHS 111, option 2	NHS 111，选 2
+Urgent mental health help, 24 hours a day.	紧急心理健康帮助，24 小时。
+Free 24/7 text support. Text SHOUT.	24 小时免费短信支持。发送 SHOUT。
+Every day, 9 in the morning until midnight.	每天上午 9 点至午夜。
+A free crisis line.	免费危机热线。
+Free, any time. Call 119, then choose 8.	免费，随时。拨打 119，然后选 8。
+The national support line. Hours vary by area.	全国统一热线。各地服务时间不同。
+If you or someone else is in immediate danger.	如果你或他人正处于危险中。
+Poor sleep	睡眠不好
+Skipped a meal	没吃饭
+Not enough water	喝水不够
+Overdid it	过度劳累
+Sitting too long	久坐
+Exercise	运动
+Illness	生病
+Injury	受伤
+Missed medicine	漏服药物
+New medicine	新药
+Food and drink	饮食
+Alcohol	酒精
+Caffeine	咖啡因
+Dairy	乳制品
+Wheat or gluten	小麦或麸质
+Sugar	糖
+Spicy food	辛辣食物
+Fatty food	油腻食物
+Chocolate	巧克力
+Cheese	奶酪
+Big meal	吃太多
+Mind	心理
+Stress	压力
+Worry	担忧
+An argument	争吵
+Busy day	忙碌的一天
+Too much noise	太吵
+Screens	屏幕
+Around me	周围环境
+Heat	热
+Cold	冷
+Weather change	天气变化
+Bright light	强光
+Strong smells	浓烈气味
+Smoke	烟雾
+Dust	灰尘
+Pollen	花粉
+Pets	宠物
+Travel	旅行
+Sleep	睡眠
+Dark, quiet room	昏暗安静的房间
+Cold pack	冷敷
+Water	喝水
+Food	吃东西
+Gentle movement	轻柔活动
+Stretching	拉伸
+Massage	按摩
+Fresh air	新鲜空气
+Bath or shower	泡澡或淋浴
+Cream or lotion	药膏或乳液
+Distraction	分散注意力
+Talking to someone	与人交谈
+No	否
+A little	一点
+A lot	很多
+Last night's sleep	昨晚的睡眠
+Poor	差
+Good	好
+Low	低
+Some	一些
+High	高
+Activity	活动量
+Rested	休息
+Active	活跃
+Meals	三餐
+Missed some	漏了几顿
+Irregular	不规律
+Regular	规律
+Little	少
+Plenty	充足
+Screen time	屏幕时间
+Time outside	户外时间
+Time with people	与人相处的时间
+Work or chores	工作或家务
+Very hard	非常艰难
+Hard	艰难
+Up and down	时好时坏
+Very good	非常好
+Temperature	体温
+Blood pressure	血压
+Pulse	脉搏
+Oxygen level	血氧
+Blood glucose	血糖
+Peak flow	呼气峰流量
+Weight	体重
+Breaths a minute	每分钟呼吸次数
+What does it feel like?	是什么感觉？
+Dull ache	隐隐作痛
+Sharp	尖锐
+Throbbing	跳痛
+Burning	灼热
+Stabbing	刺痛
+Cramping	绞痛
+Shooting	放射痛
+Pressure	压迫感
+Sore to touch	一碰就痛
+Does it spread?	会扩散吗？
+Stays in one place	固定在一处
+Spreads	会扩散
+Moves around	位置不定
+How does it come?	怎样出现？
+Constant	持续不断
+Comes and goes	时有时无
+Only when I move	只在活动时
+In waves	一阵一阵
+How much blood?	多少血？
+Spots	小点
+How much did it get in the way?	对你影响多大？
+Not at all	没有影响
+It stopped me	让我停下来了
+Pressing	压痛
+Tight band	紧箍感
+Anything with it?	有伴随症状吗？
+Feeling sick	恶心
+Light hurts	怕光
+Sound hurts	怕声音
+Smells hurt	怕气味
+Zigzag lines	锯齿状光线
+Dizzy	头晕
+Neck pain	颈部疼痛
+Which eye?	哪只眼睛？
+Both	两边都有
+Redness	发红
+Watering	流泪
+Discharge	分泌物
+Blurred sight	视物模糊
+Itching	瘙痒
+Which ear?	哪只耳朵？
+Hearing less	听力下降
+Ringing	耳鸣
+Full feeling	闷胀感
+What is the mucus like?	鼻涕是什么样的？
+White	白色
+Yellow or green	黄或绿
+Bloody	带血
+Itchy eyes	眼睛痒
+Sneezing	打喷嚏
+Face pressure	面部压迫感
+Sore throat	喉咙痛
+Dry	干
+Scratchy	发痒刺激
+Tight	发紧
+Swollen	肿胀
+Something stuck	有异物感
+Hard to swallow	吞咽困难
+Hoarse voice	声音嘶哑
+Cough	咳嗽
+Swollen glands	淋巴结肿大
+Sore	疼痛
+Numb	麻木
+Tingling	刺麻
+What makes it worse?	什么会加重？
+Hot food	热的食物
+Cold food	冷的食物
+Sweet food	甜食
+Chewing	咀嚼
+Brushing	刷牙
+Nothing obvious	没有明显原因
+Dry or chesty?	干咳还是有痰？
+Chesty	有痰
+What colour is the phlegm?	痰是什么颜色？
+Brown	棕色
+Pink or red	粉或红
+When is it worse?	什么时候加重？
+At night	夜里
+In the morning	早晨
+After eating	饭后
+With exercise	运动时
+In cold air	在冷空气中
+All the time	一直
+When does it happen?	什么时候发生？
+Resting	休息时
+Walking	走路时
+On stairs	上楼梯时
+Lying down	躺下时
+How well can you talk?	说话情况如何？
+Normally	正常
+In short sentences	只能说短句
+A few words at a time	一次只能说几个字
+Racing	心跳快
+Pounding	心跳重
+Fluttering	颤动
+Skipping beats	漏跳
+Slow	慢
+Light-headed	头昏
+Breathless	气促
+Sweating	出汗
+What were you doing?	当时在做什么？
+Standing up	站起来
+Moving about	走动
+Exercising	锻炼
+Feeling stressed	感到压力
+After caffeine	喝咖啡后
+Before eating	饭前
+While eating	吃饭时
+Bloating	腹胀
+Burping	打嗝
+Wind	排气
+Heartburn	烧心
+No appetite	没胃口
+What was it like?	是什么样的？
+Hard lumps	硬块
+Normal	正常
+Soft	软
+Loose	稀
+Watery	水样
+How many times today?	今天几次？
+Once	一次
+2 to 3	2 到 3 次
+4 to 6	4 到 6 次
+7 or more	7 次以上
+Cramps	痉挛
+Urgency	急迫感
+Mucus	黏液
+Blood	血
+Straining	用力
+Cloudy	浑浊
+Strong smell	气味浓
+Back pain	背痛
+Fever	发烧
+How often today?	今天多频繁？
+Less than usual	比平时少
+As usual	和平时一样
+More than usual	比平时多
+Electric shocks	电击感
+Crawling	蚁走感
+How did it start?	怎样开始的？
+Suddenly	突然
+Over hours	几小时内
+Over days or longer	几天或更久
+What is it affecting?	影响了什么？
+Stairs	上下楼梯
+Gripping	抓握
+Lifting	提举
+Hot	发热
+Itchy	发痒
+Is it changing?	有变化吗？
+Staying the same	没变化
+Getting bigger	变大
+Getting smaller	变小
+Hands	双手
+Balance	平衡
+Writing	写字
+Eating	吃饭
+Sitting still	静坐
+What does it look like?	看起来怎样？
+Flat	平坦
+Raised	凸起
+Blistered	起水泡
+Scaly	脱屑
+Weeping	渗液
+Cracked	开裂
+Patchy	斑片状
+Nothing	没有
+Spreading	在扩散
+Fading	在消退
+What came before it?	之前发生了什么？
+Thinking hard	费脑思考
+Being with people	与人相处
+Does rest help?	休息有用吗？
+Yes	是
+In the day	白天
+Shivering	发抖
+Aching	酸痛
+Flushed skin	皮肤潮红
+Headache	头痛
+How long did you sleep?	睡了多久？
+Under 3 hours	少于 3 小时
+3 to 5 hours	3 到 5 小时
+5 to 7 hours	5 到 7 小时
+7 to 9 hours	7 到 9 小时
+Over 9 hours	超过 9 小时
+What kept you awake?	什么让你睡不着？
+Pain	疼痛
+Needing the toilet	要上厕所
+Noise	噪音
+Too hot or cold	太热或太冷
+Not sure	不确定
+Tearful	想哭
+Can't settle	静不下来
+Racing thoughts	思绪纷飞
+Not eating	不吃东西
+Eating more	吃得更多
+Tense body	身体紧绷
+How much of the day?	占一天多少？
+A short while	一小会儿
+Some of the day	部分时间
+Most of the day	大部分时间
+Work	工作
+Talking	说话
+Remembering	记忆
+Planning	计划
+Driving	开车
+How heavy is the bleeding?	出血量多大？
+Flooding	血流如注
+Low mood	情绪低落
+Tiredness	疲倦
+Tightening	发紧
+What colour is it?	是什么颜色？
+Bright red	鲜红
+Dark red	暗红
+Black	黑色
+Pink	粉色
+Spinning	天旋地转
+Unsteady	站不稳
+About to faint	快要晕倒
+Floating	飘浮感
+What set it off?	什么引起的？
+Turning my head	转头
+Rolling over	翻身
+Not diagnosed yet	尚未确诊
+Migraine and headaches	偏头痛与头痛
+IBS	肠易激综合征
+Crohn's and colitis	克罗恩病与结肠炎
+Acid reflux	胃酸反流
+Asthma	哮喘
+COPD	慢阻肺
+Arthritis	关节炎
+Back and neck pain	背部与颈部疼痛
+Fibromyalgia	纤维肌痛
+ME/CFS	慢性疲劳综合征
+Long COVID	长新冠
+POTS	体位性心动过速综合征
+Multiple sclerosis	多发性硬化
+Parkinson's	帕金森病
+Epilepsy	癫痫
+Diabetes	糖尿病
+Heart and blood pressure	心脏与血压
+Eczema and psoriasis	湿疹与银屑病
+Allergies and hay fever	过敏与花粉症
+Periods and endometriosis	经期与子宫内膜异位症
+Menopause	更年期
+Pregnancy	怀孕
+Anxiety and low mood	焦虑与情绪低落
+ADHD and autism	多动症与自闭症
+Sleep problems	睡眠问题
+Bladder problems	膀胱问题
+Cancer treatment	癌症治疗
+Cold or flu	感冒或流感
+Forehead	额头
+Face	脸
+Throat	喉咙
+Left shoulder	左肩
+Right shoulder	右肩
+Left upper arm	左上臂
+Right upper arm	右上臂
+Left elbow	左肘
+Right elbow	右肘
+Left forearm	左前臂
+Right forearm	右前臂
+Left wrist	左手腕
+Right wrist	右手腕
+Left hand	左手
+Right hand	右手
+Left side of the chest	胸部左侧
+Right side of the chest	胸部右侧
+Upper stomach	上腹部
+Middle of the stomach	腹部中间
+Lower stomach	下腹部
+Left side	左侧身体
+Right side	右侧身体
+Left hip	左髋
+Right hip	右髋
+Groin	腹股沟
+Left thigh	左大腿
+Right thigh	右大腿
+Left knee	左膝
+Right knee	右膝
+Left shin	左小腿前侧
+Right shin	右小腿前侧
+Left ankle	左脚踝
+Right ankle	右脚踝
+Left foot	左脚
+Right foot	右脚
+Back of the head	后脑勺
+Back of the neck	后颈
+Left upper back	左上背
+Right upper back	右上背
+Middle of the back	背部中间
+Lower back	下背部
+Left buttock	左臀
+Right buttock	右臀
+Left back of the thigh	左大腿后侧
+Right back of the thigh	右大腿后侧
+Left back of the knee	左膝后侧
+Right back of the knee	右膝后侧
+Left calf	左小腿肚
+Right calf	右小腿肚
+Left heel	左脚跟
+Right heel	右脚跟
+Top of the head	头顶
+Left temple	左太阳穴
+Right temple	右太阳穴
+Left eye	左眼
+Right eye	右眼
+Left ear	左耳
+Right ear	右耳
+Nose	鼻子
+Left cheek	左脸颊
+Right cheek	右脸颊
+Mouth	嘴
+Left side of the jaw	左侧下巴
+Right side of the jaw	右侧下巴
+Left upper stomach, under the ribs	左上腹，肋骨下方
+Right upper stomach, under the ribs	右上腹，肋骨下方
+Upper middle of the stomach	上腹中间
+Left side of the stomach	腹部左侧
+Right side of the stomach	腹部右侧
+Around the belly button	肚脐周围
+Left lower stomach	左下腹
+Right lower stomach	右下腹
+Lower middle of the stomach	下腹中间
+Left little finger	左手小指
+Left ring finger	左手无名指
+Left middle finger	左手中指
+Left index finger	左手食指
+Left thumb	左手拇指
+Left palm or back of the hand	左手掌或手背
+Right little finger	右手小指
+Right ring finger	右手无名指
+Right middle finger	右手中指
+Right index finger	右手食指
+Right thumb	右手拇指
+Right palm or back of the hand	右手掌或手背
+Left big toe	左脚大脚趾
+Left other toes	左脚其他脚趾
+Left ball of the foot	左脚前脚掌
+Left arch of the foot	左脚足弓
+Left under the heel	左脚跟底部
+Right big toe	右脚大脚趾
+Right other toes	右脚其他脚趾
+Right ball of the foot	右脚前脚掌
+Right arch of the foot	右脚足弓
+Right under the heel	右脚跟底部
+Acne	痤疮
+Spots caused by blocked and inflamed hair follicles	毛囊堵塞、发炎引起的痘痘
+Acute lymphoblastic leukaemia	急性淋巴细胞白血病
+A fast-growing cancer of the white blood cells	进展快的白细胞癌症
+Acute myeloid leukaemia	急性髓系白血病
+A fast-growing cancer of the blood that starts in the bone marrow	始于骨髓、进展快的血癌
+Acute pancreatitis	急性胰腺炎
+Sudden swelling of the pancreas	胰腺突然肿胀
+Addison's disease	艾迪生病
+The adrenal glands don't make enough hormones	肾上腺激素分泌不足
+ADHD in adults	成人多动症
+Differences in attention, energy and impulse control that start in childhood	始于童年的注意力、精力和冲动控制差异
+Age-related macular degeneration (AMD)	年龄相关性黄斑变性
+Wear that affects the middle part of your sight	影响视野中央的退化
+Alzheimer's disease	阿尔茨海默病
+The most common cause of dementia, affecting memory and thinking	痴呆最常见的原因，影响记忆和思维
+Anal fissure	肛裂
+A small tear in the lining of the bottom	肛门内膜的小裂口
+Anaphylaxis	过敏性休克
+A sudden, life-threatening allergic reaction	突发、危及生命的过敏反应
+Angina	心绞痛
+Chest pain from reduced blood flow to the heart	心脏供血减少引起的胸痛
+Ankylosing spondylitis	强直性脊柱炎
+Long-term inflammation of the spine	脊柱长期发炎
+Appendicitis	阑尾炎
+Swelling of the appendix	阑尾肿胀
+The airways swell and narrow from time to time	气道不时肿胀变窄
+A fungal infection of the feet	足部真菌感染
+Atopic eczema	特应性湿疹
+Skin that becomes itchy, dry and cracked	皮肤瘙痒、干燥、开裂
+Atrial fibrillation	心房颤动
+An irregular and often fast heartbeat	心跳不规则且常较快
+Autism	自闭症
+A lifelong difference in how someone experiences and interacts with the world	体验世界和与人互动方式的终身差异
+Bacterial vaginosis	细菌性阴道病
+A change in the natural balance of bacteria in the vagina	阴道内细菌的自然平衡改变
+Bell's palsy	贝尔麻痹
+Sudden weakness of one side of the face, usually temporary	一侧脸部突然无力，通常是暂时的
+Bipolar disorder	双相情感障碍
+Moods that swing from extremely low to extremely high	情绪在极低与极高之间摆动
+Bladder cancer	膀胱癌
+A growth in the lining of the bladder	膀胱内膜的肿物
+Bladder pain syndrome (interstitial cystitis)	膀胱疼痛综合征（间质性膀胱炎）
+Long-term pain in the bladder and pelvis	膀胱和盆腔长期疼痛
+Blepharitis	睑缘炎
+Swelling along the edges of the eyelids	眼睑边缘肿胀
+Bowel cancer	肠癌
+A growth in the large bowel	大肠内的肿物
+Brain tumour	脑肿瘤
+A growth of cells in the brain	脑内细胞异常增生
+Breast cancer in women	女性乳腺癌
+A growth of cells in the breast	乳房内细胞异常增生
+Bronchiectasis	支气管扩张
+The airways of the lungs are widened, so mucus builds up	肺部气道变宽，黏液积聚
+Bronchitis	支气管炎
+Inflammation of the main airways of the lungs	肺部主要气道发炎
+Bursitis	滑囊炎
+Swelling of the fluid-filled sacs that cushion joints	缓冲关节的液囊肿胀
+Carpal tunnel syndrome	腕管综合征
+Pressure on a nerve in the wrist	手腕神经受压
+Cataracts	白内障
+Cloudy patches in the lens of the eye	眼睛晶状体出现混浊
+Cellulitis	蜂窝织炎
+An infection of the deeper layers of skin	皮肤深层感染
+Cervical cancer	宫颈癌
+A growth in the neck of the womb	子宫颈的肿物
+Cervical spondylosis	颈椎病
+Age-related wear in the neck	随年龄出现的颈部退化
+Chickenpox	水痘
+A common infection that causes an itchy, spotty rash	引起瘙痒红疹的常见感染
+Small, itchy patches after being cold	受冻后出现的瘙痒小斑
+Chlamydia	衣原体感染
+A common sexually transmitted infection	常见的性传播感染
+Chronic kidney disease	慢性肾病
+The kidneys don't work as well as usual	肾脏功能不如平常
+Chronic obstructive pulmonary disease (COPD)	慢性阻塞性肺病（COPD）
+Long-term lung damage that makes breathing harder	长期肺损伤，使呼吸更困难
+Cirrhosis	肝硬化
+Scarring of the liver	肝脏瘢痕化
+Cluster headaches	丛集性头痛
+Bouts of severe pain around one eye	一侧眼周阵发剧痛
+Coeliac disease	乳糜泻
+The immune system reacts to gluten	免疫系统对麸质产生反应
+Cold sores	唇疱疹
+Blisters around the mouth caused by a virus	病毒引起的口周水疱
+Common cold	普通感冒
+A mild viral infection of the nose and throat	鼻和喉咙的轻度病毒感染
+Complex regional pain syndrome	复杂性区域疼痛综合征
+Severe, lasting pain, usually in one arm or leg	剧烈持久的疼痛，通常在一条手臂或腿
+Conjunctivitis	结膜炎
+An eye condition caused by infection or allergy	由感染或过敏引起的眼病
+Contact dermatitis	接触性皮炎
+Skin that reacts to something it has touched	皮肤对接触过的东西产生反应
+Costochondritis	肋软骨炎
+Swelling where the ribs join the breastbone	肋骨与胸骨连接处肿胀
+COVID-19	新冠肺炎（COVID-19）
+An infection caused by a coronavirus	由冠状病毒引起的感染
+Crohn's disease	克罗恩病
+Long-term inflammation of the digestive system	消化系统长期发炎
+Deep vein thrombosis (DVT)	深静脉血栓
+A blood clot in a vein, usually in the leg	静脉血块，通常在腿部
+The body loses more fluid than it takes in	身体流失的水分多于摄入
+Dementia	痴呆
+A group of conditions that affect memory, thinking and daily life	一组影响记忆、思维和日常生活的疾病
+Dental abscess	牙脓肿
+A build-up of pus in the teeth or gums	牙齿或牙龈内积脓
+Depression	抑郁症
+A low mood that lasts for weeks or months	持续数周或数月的情绪低落
+Detached retina	视网膜脱落
+The thin layer at the back of the eye comes loose	眼底薄层松脱
+Diabetes, type 1	1 型糖尿病
+Blood sugar is too high because the body can't make insulin	身体无法产生胰岛素，血糖过高
+Diabetes, type 2	2 型糖尿病
+Blood sugar is too high because insulin doesn't work properly	胰岛素作用不良，血糖过高
+Diverticular disease and diverticulitis	憩室病与憩室炎
+Small pouches in the bowel that can become swollen	肠道上可能肿胀的小囊袋
+Ear infection	耳部感染
+An infection inside the ear or ear canal	耳内或耳道感染
+Early or premature menopause	早发或过早绝经
+Periods stop before the age of 45	45 岁前月经停止
+Ectopic pregnancy	宫外孕
+A pregnancy growing outside the womb	在子宫外发育的妊娠
+Endometriosis	子宫内膜异位症
+Tissue like the lining of the womb grows elsewhere	类似子宫内膜的组织长在别处
+Enlarged prostate	前列腺增大
+The prostate grows and presses on the bladder	前列腺增大并压迫膀胱
+Epididymitis	附睾炎
+Swelling of a tube at the back of a testicle	睾丸后方管道肿胀
+A tendency to have seizures	容易反复发作的倾向
+Fibroids	子宫肌瘤
+Growths in or around the womb that aren't cancer	子宫内或周围的非癌性肿物
+Long-term pain across the body	全身长期疼痛
+Flu	流感
+A viral infection that comes on quickly	来势很快的病毒感染
+Food allergy	食物过敏
+The immune system reacts to a food	免疫系统对某种食物产生反应
+Food poisoning	食物中毒
+An illness from eating contaminated food	吃了受污染食物后生病
+A shoulder that becomes painful and stiff for months	肩部疼痛僵硬持续数月
+Gallstones	胆结石
+Small stones in the gallbladder	胆囊内的小石头
+Gastritis	胃炎
+The lining of the stomach becomes inflamed	胃内膜发炎
+Generalised anxiety disorder	广泛性焦虑症
+Feeling anxious about many things, most days	多数日子对很多事感到焦虑
+Genital herpes	生殖器疱疹
+A sexually transmitted infection that causes blisters	引起水疱的性传播感染
+Glandular fever	传染性单核细胞增多症
+An infection that mostly affects teenagers and young adults	多见于青少年和年轻成人的感染
+Glaucoma	青光眼
+Damage to the nerve that connects the eye to the brain	连接眼与脑的神经受损
+Gonorrhoea	淋病
+A sexually transmitted infection	性传播感染
+Gout	痛风
+Sudden, severe joint pain from crystals in the joint	关节内结晶引起的突发剧痛
+Guillain-Barré syndrome	吉兰-巴雷综合征
+A rare condition where the immune system attacks the nerves	免疫系统攻击神经的罕见病
+Gum disease	牙龈疾病
+Infection and swelling of the gums	牙龈感染和肿胀
+Haemochromatosis	血色素沉着病
+Iron slowly builds up in the body	铁在体内慢慢积聚
+An allergy to pollen	对花粉过敏
+Head injury and concussion	头部外伤与脑震荡
+A bump, blow or jolt to the head	头部受到碰撞或震动
+Heart attack	心脏病发作
+The blood supply to the heart is suddenly blocked	心脏供血突然受阻
+Heart failure	心力衰竭
+The heart can't pump blood around the body properly	心脏不能把血液正常泵送到全身
+Heartburn and acid reflux	烧心与胃酸反流
+Stomach acid comes up towards the throat	胃酸涌向喉咙
+Heat exhaustion and heatstroke	热衰竭与中暑
+The body gets too hot	身体过热
+Hepatitis	肝炎
+Swelling of the liver, often from a virus	肝脏肿胀，常由病毒引起
+Hernia	疝气
+Part of the inside of the body pushes through a weak spot	体内组织从薄弱处突出
+Hiatus hernia	食管裂孔疝
+Part of the stomach moves up into the chest	胃的一部分移入胸腔
+A raised, itchy rash that comes and goes	时起时消的凸起瘙痒皮疹
+Hodgkin lymphoma	霍奇金淋巴瘤
+A cancer of the lymphatic system	淋巴系统的癌症
+Hyperparathyroidism	甲状旁腺功能亢进
+The parathyroid glands make too much hormone	甲状旁腺激素分泌过多
+Idiopathic pulmonary fibrosis	特发性肺纤维化
+Scarring of the lungs	肺部瘢痕化
+Impetigo	脓疱疮
+A skin infection common in young children	幼儿常见的皮肤感染
+Discomfort in the upper stomach after eating or drinking	饮食后上腹不适
+Insomnia	失眠
+Regular trouble sleeping	经常睡不好
+Iron deficiency anaemia	缺铁性贫血
+Too little iron, so fewer red blood cells	铁太少，红细胞减少
+Irritable bowel syndrome (IBS)	肠易激综合征（IBS）
+A common condition of the digestive system	消化系统常见病
+Kidney infection	肾脏感染
+An infection that has reached the kidneys	感染已到达肾脏
+Kidney stones	肾结石
+Hard stones that form in the kidneys	肾内形成的硬石
+Labyrinthitis and vestibular neuritis	迷路炎与前庭神经炎
+An inner ear infection that affects balance	影响平衡的内耳感染
+Lactose intolerance	乳糖不耐受
+The body can't digest the sugar in milk	身体不能消化牛奶中的糖
+Laryngitis	喉炎
+Swelling of the voice box	声带所在的喉部肿胀
+Symptoms that last weeks or months after COVID-19	感染新冠后持续数周或数月的症状
+Low blood pressure	低血压
+Blood pressure lower than usual	血压低于平常
+Low blood sugar	低血糖
+The level of sugar in the blood falls too low	血液中糖分降得过低
+Lung cancer	肺癌
+A growth of cells in the lungs	肺内细胞异常增生
+Lupus	红斑狼疮
+The immune system affects joints, skin and organs	免疫系统影响关节、皮肤和器官
+Lyme disease	莱姆病
+An infection spread by some ticks	由某些蜱虫传播的感染
+Extreme tiredness that rest doesn't cure	休息无法消除的极度疲劳
+Melanoma skin cancer	黑色素瘤
+A skin cancer that often starts as a changing mole	常从变化的痣开始的皮肤癌
+Ménière's disease	梅尼埃病
+An inner ear condition that comes in attacks	阵发性内耳疾病
+Meningitis	脑膜炎
+An infection of the layers around the brain and spinal cord	脑和脊髓外膜的感染
+Menopause and perimenopause	绝经与围绝经期
+Periods change and then stop as hormone levels fall	激素下降，月经改变后停止
+Bad headaches that come in attacks, often with other symptoms	阵发性剧烈头痛，常伴其他症状
+Motor neurone disease	运动神经元病
+A rare condition that affects the nerves that control movement	影响控制运动的神经的罕见病
+The immune system affects the nerves of the brain and spinal cord	免疫系统影响脑和脊髓的神经
+Myasthenia gravis	重症肌无力
+A long-term condition that makes muscles tire quickly	使肌肉很快疲劳的长期疾病
+Myeloma	骨髓瘤
+A cancer of the bone marrow	骨髓的癌症
+Narcolepsy	发作性睡病
+The brain can't control sleeping and waking	大脑无法调控睡眠与清醒
+Nasal polyps	鼻息肉
+Soft growths inside the nose	鼻内的软组织赘生物
+Non-Hodgkin lymphoma	非霍奇金淋巴瘤
+Norovirus	诺如病毒
+A stomach bug that spreads easily	容易传播的肠胃病毒
+Obsessive compulsive disorder (OCD)	强迫症（OCD）
+Unwanted thoughts and repeated actions	不想要的念头和重复行为
+Oesophageal cancer	食管癌
+A growth in the food pipe	食管内的肿物
+Osteoarthritis	骨关节炎
+Joints become painful and stiff	关节变得疼痛僵硬
+Osteomyelitis	骨髓炎
+An infection in a bone	骨头内的感染
+Osteoporosis	骨质疏松症
+Bones become weaker and break more easily	骨头变弱、更易折断
+Ovarian cancer	卵巢癌
+A growth in or near the ovaries	卵巢内或附近的肿物
+Ovarian cyst	卵巢囊肿
+A fluid-filled sac on an ovary	卵巢上的液体囊
+Overactive thyroid	甲状腺功能亢进
+The thyroid makes too much hormone	甲状腺激素分泌过多
+Pancreatic cancer	胰腺癌
+A growth in the pancreas	胰腺内的肿物
+Panic disorder	惊恐障碍
+Regular, sudden attacks of panic	经常突然惊恐发作
+Parkinson's disease	帕金森病
+Parts of the brain become slowly damaged over years	脑的某些部分多年中慢慢受损
+Pelvic inflammatory disease	盆腔炎
+An infection of the womb, tubes or ovaries	子宫、输卵管或卵巢感染
+Pericarditis	心包炎
+Swelling of the lining around the heart	心脏外膜肿胀
+Peripheral arterial disease	外周动脉疾病
+Narrowed arteries reduce blood flow to the legs	动脉变窄，腿部血流减少
+Peripheral neuropathy	周围神经病变
+Damage to nerves in the hands, feet or arms	手、脚或手臂的神经受损
+Swollen blood vessels in and around the bottom	肛门内外肿胀的血管
+Plantar fasciitis	足底筋膜炎
+Pain on the bottom of the foot, around the heel and arch	脚底、脚跟和足弓处疼痛
+Pleurisy	胸膜炎
+Swelling of the lining between the lungs and ribs	肺与肋骨之间的膜肿胀
+PMOS (used to be called polycystic ovary syndrome, PCOS)	PMOS（原称多囊卵巢综合征，PCOS）
+A condition that affects hormones and the ovaries	影响激素和卵巢的疾病
+Pneumonia	肺炎
+Swelling of the lungs, usually from an infection	肺部肿胀，通常由感染引起
+Polymyalgia rheumatica	风湿性多肌痛
+Pain and stiffness in the shoulders, neck and hips	肩、颈和髋部疼痛僵硬
+Post-traumatic stress disorder (PTSD)	创伤后应激障碍（PTSD）
+Lasting effects of a frightening or distressing event	可怕或痛苦事件的持久影响
+Postnatal depression	产后抑郁
+Depression after having a baby	生育后的抑郁
+Postural tachycardia syndrome (PoTS)	体位性心动过速综合征（PoTS）
+The heart races after standing up	站起后心跳加速
+Pre-eclampsia	子痫前期
+High blood pressure in pregnancy or after birth	孕期或产后高血压
+Premenstrual syndrome (PMS)	经前期综合征（PMS）
+Symptoms in the weeks before a period	月经前几周的症状
+Prostate cancer	前列腺癌
+A growth in the prostate	前列腺内的肿物
+Prostatitis	前列腺炎
+Swelling of the prostate	前列腺肿胀
+Psoriasis	银屑病
+Flaky patches of skin that form scales	形成鳞屑的皮肤斑块
+Psoriatic arthritis	银屑病关节炎
+Joint inflammation linked to psoriasis	与银屑病相关的关节炎症
+Psychosis	精神病性障碍
+Losing some contact with what is real	与现实部分脱节
+Pulmonary embolism	肺栓塞
+A blood clot in the lungs	肺内血块
+Raynaud's	雷诺现象
+Blood stops flowing properly to the fingers and toes	手指脚趾血流不畅
+Reactive arthritis	反应性关节炎
+Joint pain that follows an infection	感染后的关节疼痛
+Restless legs syndrome	不宁腿综合征
+An overwhelming urge to move the legs	无法抗拒想动腿的冲动
+Rheumatoid arthritis	类风湿关节炎
+The immune system causes pain and swelling in joints	免疫系统导致关节疼痛肿胀
+Ringworm	体癣
+A fungal infection that causes a ring-shaped rash	引起环状皮疹的真菌感染
+Rosacea	玫瑰痤疮
+Redness and flushing of the face	面部发红潮热
+Sarcoidosis	结节病
+Small patches of swollen tissue develop in the organs	器官中出现小块肿胀组织
+Scabies	疥疮
+Tiny mites burrow into the skin	微小螨虫钻入皮肤
+Sciatica	坐骨神经痛
+Pain from irritation of the nerve that runs down the leg	沿腿部神经受刺激引起的疼痛
+Seasonal affective disorder (SAD)	季节性情感障碍（SAD）
+Depression that comes and goes with the seasons	随季节反复的抑郁
+Sepsis	脓毒症
+A life-threatening reaction to an infection	危及生命的感染反应
+Septic arthritis	化脓性关节炎
+An infection inside a joint	关节内感染
+An infection that causes a painful rash on one side	引起一侧疼痛皮疹的感染
+Sickle cell disease	镰状细胞病
+Inherited conditions that affect red blood cells	影响红细胞的遗传病
+Sinusitis	鼻窦炎
+Swelling of the spaces behind the cheeks and forehead	脸颊和额头后方的腔隙肿胀
+Sjögren's syndrome	干燥综合征
+The immune system affects parts that make fluid, such as tears	免疫系统影响产生泪液等的腺体
+Sleep apnoea	睡眠呼吸暂停
+Breathing stops and starts during sleep	睡眠中呼吸时停时续
+Slipped disc	椎间盘突出
+The soft cushion between the bones of the spine pushes out	脊椎骨之间的软垫突出
+Stomach cancer	胃癌
+A growth in the stomach	胃内的肿物
+Stomach ulcer	胃溃疡
+A sore on the lining of the stomach	胃内膜上的溃疡
+Stroke	中风
+The blood supply to part of the brain is cut off	脑部某处供血中断
+Subarachnoid haemorrhage	蛛网膜下腔出血
+Bleeding on the surface of the brain	脑表面出血
+Temporal arteritis (giant cell arteritis)	颞动脉炎（巨细胞动脉炎）
+Swelling of the arteries at the side of the head	头部两侧动脉肿胀
+Temporomandibular disorder (TMD)	颞下颌关节紊乱（TMD）
+A problem with the joint that moves the jaw	活动下颌的关节出现问题
+Tendonitis	肌腱炎
+Swelling of a tendon after overuse or injury	过度使用或受伤后肌腱肿胀
+Pain on the outside of the elbow after overuse	过度使用后手肘外侧疼痛
+Tension headaches	紧张性头痛
+A common headache on both sides of the head	头两侧的常见头痛
+Testicular cancer	睾丸癌
+A growth in a testicle	睾丸内的肿物
+Thrush	念珠菌感染
+A common yeast infection	常见的酵母菌感染
+Tinnitus	耳鸣
+Hearing sounds that don't come from outside	听到并非来自外界的声音
+Tonsillitis	扁桃体炎
+An infection of the tonsils	扁桃体感染
+Transient ischaemic attack (TIA)	短暂性脑缺血发作（TIA）
+A "mini stroke" with symptoms that pass	症状会消失的“小中风”
+Trichomoniasis	滴虫病
+A sexually transmitted infection caused by a tiny parasite	由微小寄生虫引起的性传播感染
+Trigeminal neuralgia	三叉神经痛
+Sudden, severe facial pain, like an electric shock	突发面部剧痛，如电击
+Tuberculosis (TB)	结核病（TB）
+A bacterial infection that mostly affects the lungs	主要影响肺部的细菌感染
+Ulcerative colitis	溃疡性结肠炎
+Long-term inflammation of the large bowel	大肠长期发炎
+Underactive thyroid	甲状腺功能减退
+The thyroid doesn't make enough hormone	甲状腺激素分泌不足
+Urinary tract infection (UTI, including cystitis)	尿路感染（UTI，含膀胱炎）
+An infection of the bladder, kidneys or tubes	膀胱、肾脏或管道感染
+Uveitis	葡萄膜炎
+Swelling inside the eye	眼内肿胀
+Vaginitis	阴道炎
+Soreness and swelling in and around the vagina	阴道内外疼痛肿胀
+Swollen, twisted veins, usually in the legs	肿胀扭曲的静脉，通常在腿部
+Vertigo	眩晕
+A feeling that you or things around you are spinning	感觉自己或周围在旋转
+Vitamin B12 or folate deficiency anaemia	维生素 B12 或叶酸缺乏性贫血
+Too little B12 or folate, so red blood cells don't form properly	B12 或叶酸太少，红细胞不能正常形成
+Vulvodynia	外阴痛
+Lasting pain in the vulva	外阴持续疼痛
+Warts and verrucas	疣与跖疣
+Small, rough lumps on the skin caused by a virus	病毒引起的粗糙小疙瘩
+Whiplash	挥鞭伤
+A neck injury from a sudden movement of the head	头部突然晃动造成的颈部损伤
+Womb cancer	子宫癌
+A growth in the womb	子宫内的肿物
+Migraine	偏头痛
+Migraine aura	偏头痛先兆
+Tension headache	紧张性头痛
+Cluster headache	丛集性头痛
+Sinus headache	鼻窦性头痛
+Morning headache	早晨头痛
+Headache when lying down	躺下时头痛
+Headache when standing up	站立时头痛
+Headache after exercise	运动后头痛
+Headache when coughing	咳嗽时头痛
+Sudden severe headache	突发剧烈头痛
+Pressure in the head	头部压迫感
+Throbbing in the head	头部跳痛
+Stabbing head pains	头部刺痛
+Tender scalp	头皮触痛
+Head feels heavy	头部沉重
+Brain zaps	脑部电击感
+Facial pain	面部疼痛
+Facial numbness	面部麻木
+Facial tingling	面部刺麻
+Facial swelling	面部肿胀
+Facial flushing	面部潮红
+Facial twitching	面部抽动
+Drooping on one side of the face	一侧脸部下垂
+Jaw pain	下巴疼痛
+Jaw clenching	咬紧牙关
+Jaw clicking	下巴弹响
+Jaw stiffness	下巴僵硬
+Pain when chewing	咀嚼时疼痛
+Sinus pressure	鼻窦压迫感
+Lump on the head	头部肿块
+Head sweating	头部出汗
+Head tremor	头部颤抖
+Headache behind the eyes	眼后头痛
+Headache at the back of the head	后脑头痛
+Headache on one side	单侧头痛
+Headache after painkillers	服止痛药后头痛
+Headache from screens	看屏幕引起的头痛
+Hunger headache	饥饿性头痛
+Weather headache	天气引起的头痛
+Dehydration headache	脱水性头痛
+Head pressure when bending down	弯腰时头部胀压
+Tender temples	太阳穴触痛
+Eye pain	眼睛疼痛
+Dry eyes	眼睛干涩
+Watery eyes	流眼泪
+Red eyes	眼睛发红
+Swollen eyelids	眼睑肿胀
+Eyelid twitching	眼皮跳
+Drooping eyelid	眼睑下垂
+Sticky eyes	眼屎多
+Stye	麦粒肿
+Burning eyes	眼睛灼热
+Tired eyes	眼睛疲劳
+Blurred vision	视物模糊
+Double vision	重影
+Sensitivity to light	怕光
+Flashes of light	眼前闪光
+Floaters	飞蚊症
+Loss of side vision	侧面视野缺失
+Poor night vision	夜间视力差
+Halos around lights	灯光周围有光晕
+Zigzag lines in vision	眼前锯齿线
+Blind spot	视野盲点
+Visual snow	视雪症
+Trouble focusing the eyes	眼睛难以对焦
+Pressure behind the eyes	眼后压迫感
+Something in the eye feeling	眼内异物感
+Dark circles under the eyes	黑眼圈
+Yellowing of the eyes	眼白发黄
+Pain when moving the eyes	转动眼睛时疼痛
+Colours look faded	颜色看起来变淡
+Pupils different sizes	瞳孔大小不一
+Blinking more than usual	眨眼比平时多
+Eyelid eczema	眼睑湿疹
+Crusty eyelashes	睫毛结痂
+Squinting	眯眼看东西
+Eyes jumping or shaking	眼球跳动或颤动
+Lazy or turning eye	弱视或斜视
+Bulging eyes	眼球突出
+Burst blood vessel in the eye	眼内血管破裂
+Contact lens discomfort	隐形眼镜不适
+Earache	耳痛
+Ringing in the ears	耳鸣
+Pulsing sound in the ear	耳内搏动声
+Blocked ear	耳朵堵塞
+Hearing loss	听力下降
+Sudden hearing loss	突然听力下降
+Muffled hearing	听声音发闷
+Sensitivity to sound	对声音敏感
+Itchy ears	耳朵痒
+Ear discharge	耳朵流液
+Bleeding from the ear	耳朵出血
+Popping ears	耳朵噼啪响
+Pressure in the ears	耳内压迫感
+Trouble hearing in noisy places	嘈杂环境中听不清
+Hot ears	耳朵发热
+Swollen ear	耳朵肿胀
+Too much earwax	耳垢过多
+Ear fluttering	耳内颤动感
+Ear pain when flying	坐飞机时耳痛
+Hearing your own voice loudly	自己的声音听起来很响
+Sore outer ear	外耳疼痛
+Blocked nose	鼻塞
+Runny nose	流鼻涕
+Itchy nose	鼻子痒
+Nosebleed	流鼻血
+Dry nose	鼻子干燥
+Post-nasal drip	鼻涕倒流
+Thick or coloured mucus	鼻涕浓稠或有颜色
+Loss of smell	嗅觉丧失
+Smell changes	嗅觉改变
+Sensitivity to smells	对气味敏感
+Snoring	打鼾
+Dry throat	喉咙干
+Itchy throat	喉咙痒
+Burning throat	喉咙灼热
+Swollen throat	喉咙肿胀
+Lump in the throat feeling	喉咙有异物感
+Difficulty swallowing	吞咽困难
+Painful swallowing	吞咽疼痛
+Choking on food or drink	吃喝时呛到
+Voice changes	嗓音变化
+Clearing the throat a lot	频繁清嗓子
+Swollen tonsils	扁桃体肿大
+White spots on the tonsils	扁桃体有白点
+Swollen glands in the neck	颈部淋巴结肿大
+Hiccups	打嗝（呃逆）
+Crusts in the nose	鼻内结痂
+Sinus pain	鼻窦疼痛
+Tonsil stones	扁桃体结石
+Voice tires easily	嗓子容易疲劳
+Tight feeling in the throat	喉咙发紧
+Food coming back up	食物反流
+Toothache	牙痛
+Sensitive teeth	牙齿敏感
+Bleeding gums	牙龈出血
+Sore gums	牙龈疼痛
+Gum abscess	牙龈脓肿
+Loose tooth	牙齿松动
+Teeth grinding	磨牙
+Mouth ulcers	口腔溃疡
+Dry mouth	口干
+Too much saliva	唾液过多
+Burning mouth	口腔灼热
+Sore tongue	舌头疼痛
+Swollen tongue	舌头肿胀
+Coated tongue	舌苔厚
+Tingling lips or mouth	嘴唇或口腔刺麻
+Numb lips or mouth	嘴唇或口腔麻木
+Swollen lips	嘴唇肿胀
+Cracked lips	嘴唇干裂
+Sore corners of the mouth	口角疼痛
+Cold sore	唇疱疹
+White patches in the mouth	口内白斑
+Bad breath	口臭
+Metallic taste	口中金属味
+Loss of taste	味觉丧失
+Taste changes	味觉改变
+Lump in the mouth	口内肿块
+Broken or chipped tooth	牙齿断裂或缺口
+Pain after dental work	牙科治疗后疼痛
+Denture soreness	假牙磨痛
+Braces pain	牙套疼痛
+Receding gums	牙龈萎缩
+Swollen salivary gland	唾液腺肿胀
+Biting the cheek or tongue	咬到脸颊或舌头
+Shortness of breath	气促
+Breathless when lying down	躺下时气促
+Breathless with activity	活动时气促
+Waking up breathless	因气促醒来
+Severe difficulty breathing	严重呼吸困难
+Wheezing	喘鸣
+Fast breathing	呼吸急促
+Shallow breathing	呼吸浅
+Air hunger	吸气不够感
+Noisy breathing	呼吸有杂音
+Pauses in breathing during sleep	睡眠中呼吸暂停
+Frequent sighing	频繁叹气
+Frequent yawning	频繁打哈欠
+Dry cough	干咳
+Chesty cough	有痰咳嗽
+Coughing up phlegm	咳痰
+Cough at night	夜间咳嗽
+Coughing fits	阵发性咳嗽
+Cough after eating	饭后咳嗽
+Barking cough	犬吠样咳嗽
+Chest tightness	胸闷
+Chest pain when breathing in	吸气时胸痛
+Chest pain with exercise	运动时胸痛
+Rib pain	肋骨疼痛
+Chest congestion	胸部有痰
+Chest wall tenderness	胸壁触痛
+Breast pain	乳房疼痛
+Breast lump	乳房肿块
+Nipple discharge	乳头溢液
+Nipple pain	乳头疼痛
+Breast skin changes	乳房皮肤变化
+Breast swelling	乳房肿胀
+Breathless when talking	说话时气促
+Breathless when bending	弯腰时气促
+Chest rattling	胸部呼噜声
+Cough with cold air	冷空气引起咳嗽
+Cough after a cold	感冒后咳嗽
+Cough with exercise	运动时咳嗽
+Palpitations	心悸
+Fast heartbeat	心跳过快
+Slow heartbeat	心跳过慢
+Irregular heartbeat	心跳不规则
+Skipped heartbeats	心跳漏跳
+Heart racing when standing up	站起时心跳加速
+Feeling your heartbeat in your ears	耳中听到心跳
+High blood pressure symptoms	高血压症状
+Low blood pressure symptoms	低血压症状
+Feeling faint	要晕倒的感觉
+Cold hands	手冷
+Cold feet	脚冷
+Fingers changing colour	手指变色
+Toes changing colour	脚趾变色
+Blue or grey lips	嘴唇发青或发灰
+Swollen ankles	脚踝肿胀
+Varicose veins	静脉曲张
+Leg pain when walking	走路时腿痛
+Heavy legs	双腿沉重
+Pale skin	皮肤苍白
+Blood pooling in the legs	血液淤积腿部
+Stomach ache	腹痛
+Stomach cramps	胃痉挛
+Pain high in the stomach	上腹疼痛
+Pain low in the stomach	下腹疼痛
+Pain on the right side of the stomach	右侧腹痛
+Pain on the left side of the stomach	左侧腹痛
+Stomach pain after eating	饭后腹痛
+Nausea	恶心
+Vomiting	呕吐
+Retching	干呕
+Can't stop being sick	呕吐不止
+Morning sickness	孕吐
+Travel sickness	晕车晕船
+Indigestion	消化不良
+Acid coming up	胃酸上涌
+Trapped wind	胀气
+Passing wind a lot	频繁排气
+Stomach rumbling	肚子咕噜叫
+Feeling full quickly	很快就饱
+Feeling full for hours	饱胀数小时
+Loss of appetite	食欲不振
+Increased appetite	食欲增加
+Cravings	特别想吃某物
+Excessive thirst	极度口渴
+Food intolerance reaction	食物不耐受反应
+Reaction to dairy	对乳制品的反应
+Reaction to gluten	对麸质的反应
+Hard or swollen stomach	腹部发硬或肿胀
+Tender stomach	腹部触痛
+Stomach burning	胃部灼热
+Butterflies in the stomach	紧张时胃里翻腾
+Bulge in the stomach or groin	腹部或腹股沟鼓起
+Pain under the right ribs	右肋下疼痛
+Undigested food in poo	大便中有未消化食物
+Stomach pain when hungry	饥饿时胃痛
+Nausea after eating	饭后恶心
+Nausea in the morning	早晨恶心
+Nausea from pain	疼痛引起的恶心
+Trouble with fatty food	难以消化油腻食物
+Trouble with spicy food	难以接受辛辣食物
+Bile taste	口中胆汁苦味
+Stomach flutters	腹部颤动
+Stitch when exercising	运动时岔气
+Diarrhoea	腹泻
+Constipation	便秘
+Loose stools	大便稀软
+Hard stools	大便干硬
+Going more often than usual	排便次数增多
+Bowel urgency	急着要大便
+Bowel accidents	大便失禁
+Not emptying fully	排便不净
+Straining on the toilet	排便用力
+Blood in poo	大便带血
+Black or tarry poo	黑便或柏油样便
+Bleeding from the bottom	肛门出血
+Mucus in poo	大便有黏液
+Pale poo	大便颜色浅
+Greasy or floating poo	大便油腻或漂浮
+Painful bowel movements	排便疼痛
+Pain in the bottom	肛门疼痛
+Itchy bottom	肛门瘙痒
+Piles	痔疮
+Change in bowel habit	排便习惯改变
+Alternating diarrhoea and constipation	腹泻与便秘交替
+Waking up to poo	夜里起来大便
+Bowel cramps	肠绞痛
+Dumping after meals	餐后倾倒感
+Stoma problems	造口问题
+Yellow poo	黄色大便
+Green poo	绿色大便
+Narrow poo	大便变细
+Tear in the bottom	肛门撕裂
+Prolapse feeling in the bottom	肛门脱垂感
+Laxative cramps	泻药引起的绞痛
+Needing to pee often	尿频
+Needing to pee at night	夜尿
+Bladder urgency	尿急
+Burning when peeing	排尿灼热
+Pain when peeing	排尿疼痛
+Blood in pee	尿中带血
+Cloudy pee	尿液浑浊
+Dark pee	尿色深
+Strong-smelling pee	尿味重
+Foamy pee	尿中有泡沫
+Leaking pee	漏尿
+Leaking when coughing or laughing	咳嗽或大笑时漏尿
+Trouble starting to pee	排尿费力
+Weak stream	尿流弱
+Bladder not emptying	膀胱排不净
+Bladder pain	膀胱疼痛
+Bladder pressure	膀胱压迫感
+Bladder spasms	膀胱痉挛
+Bedwetting	尿床
+Peeing less than usual	尿量比平时少
+Kidney pain	肾区疼痛
+Catheter problems	导尿管问题
+Joint pain	关节疼痛
+Pain moving from joint to joint	疼痛在关节间游走
+Muscle aches	肌肉酸痛
+Muscle soreness after activity	活动后肌肉酸痛
+Widespread pain	全身疼痛
+Aching bones	骨头酸痛
+Morning stiffness	晨僵
+Stiffness after sitting	久坐后僵硬
+Muscle tension	肌肉紧张
+Muscle knots	肌肉结节
+Muscle weakness	肌肉无力
+Muscle wasting	肌肉萎缩
+Muscle twitching	肌肉跳动
+Muscle spasms	肌肉痉挛
+Joint clicking	关节弹响
+Joint locking	关节卡住
+Joint giving way	关节突然无力
+Joint dislocation	关节脱位
+Joint feels hot	关节发热
+Red joints	关节发红
+Loose or bendy joints	关节松弛
+Growing pains	生长痛
+Sharp pain down the leg	沿腿向下的锐痛
+Pain worse at night	夜间疼痛加重
+Tender points	压痛点
+Pain after an injury	受伤后疼痛
+Pain at a surgery scar	手术疤痕疼痛
+Tight hamstrings	大腿后肌紧绷
+Gout attack	痛风发作
+Frozen shoulder	冻结肩
+Tennis elbow	网球肘
+Trigger finger	扳机指
+Weak grip	握力弱
+Swollen joints	关节肿胀
+Flat feet pain	扁平足疼痛
+Bunion pain	拇囊炎疼痛
+Sore muscles between the ribs	肋间肌肉酸痛
+Pain in both shoulders and hips	双肩和双髋疼痛
+Hand pain when gripping	抓握时手痛
+Base of thumb pain	拇指根部疼痛
+Rotator cuff pain	肩袖疼痛
+Golfer's elbow	高尔夫球肘
+Outer hip pain	髋外侧疼痛
+Kneecap pain	膝盖骨疼痛
+Rolled ankle	扭伤脚踝
+Repetitive strain	重复性劳损
+Joint pain in cold weather	天冷时关节痛
+Pain after sitting still	久坐不动后疼痛
+Stiff neck with fever	发烧伴颈部僵硬
+Neck cramp	颈部抽筋
+Neck cracking	颈部弹响
+Whiplash pain	挥鞭伤疼痛
+Pain between the shoulder blades	肩胛骨之间疼痛
+Back spasm	背部痉挛
+Back stiffness	背部僵硬
+Tailbone pain	尾骨疼痛
+Pain when bending	弯腰时疼痛
+Pain when sitting	坐着时疼痛
+Pain when standing for long	久站时疼痛
+Back pain with leg weakness	背痛伴腿无力
+Pins and needles	针刺感
+Numbness	麻木
+Burning feeling	灼热感
+Electric shock feelings	触电感
+Shooting pain	放射样疼痛
+Skin sensitive to touch	皮肤一碰就敏感
+Crawling feeling on the skin	皮肤蚁走感
+Buzzing or vibrating feeling	嗡嗡或震动感
+Restless legs	双腿不安
+Loss of feeling in the feet	脚部失去感觉
+Hot or cold feelings that aren't real	不真实的冷热感
+Tight band feeling round the body	身体束带感
+Pain in a missing limb	幻肢痛
+Sensory overload	感官超载
+Numbness on one side of the body	半身麻木
+Reduced sense of touch	触觉减退
+Heat sensitivity	怕热
+Cold sensitivity	怕冷
+Itch without a rash	无皮疹的瘙痒
+Pressure or squeezing feeling	压迫或挤压感
+Wet or trickling feeling	潮湿或流淌感
+Pain when you bend your neck	低头时疼痛
+Tingling round the mouth and fingers	口周和手指刺麻
+Numb patch of skin	皮肤局部麻木
+Trouble telling hot from cold	分不清冷热
+Dizziness	头晕
+Spinning feeling	天旋地转
+Dizzy when standing up	站起时头晕
+Dizzy when turning the head	转头时头晕
+Unsteady on your feet	站立不稳
+Falling over	跌倒
+Tremor	颤抖
+Shakiness inside	体内发颤
+Clumsiness	动作笨拙
+Poor coordination	协调性差
+Slow movements	动作缓慢
+Freezing when walking	走路时突然僵住
+Trouble walking	行走困难
+Weak legs	双腿无力
+Sudden weakness on one side	突然半身无力
+Weakness in one arm	一只手臂无力
+Tics	抽动症状
+Jerking movements	肢体猛然抽动
+Absence seizure	失神发作
+Aura before a seizure	发作前先兆
+Recovery after a seizure	发作后恢复期
+Muscle stiffness or spasticity	肌肉僵直或痉挛状态
+Sudden collapse without fainting	突然倒下但未昏迷
+Restlessness	坐立不安
+Paralysis	瘫痪
+Changes in handwriting	字迹改变
+Trouble with stairs	上下楼梯困难
+Difficulty getting out of a chair	从椅子起身困难
+Swaying feeling	摇晃感
+Bumping into door frames	撞到门框
+Shuffling steps	拖步行走
+Shaky legs	双腿发抖
+Slow reactions	反应迟缓
+Rash	皮疹
+Rash that doesn't fade under a glass	玻璃杯按压不褪色的皮疹
+Hives	荨麻疹
+Dry skin	皮肤干燥
+Eczema flare	湿疹发作
+Psoriasis flare	银屑病发作
+Painful spots under the skin	皮下疼痛的痘痘
+Boils	疖子
+Blisters	水疱
+Butterfly rash on the face	面部蝶形红斑
+Rosacea flare	玫瑰痤疮发作
+Ring-shaped rash	环形皮疹
+Heat rash	痱子
+Sunburn	晒伤
+Sun-sensitive skin	皮肤对阳光敏感
+Peeling skin	脱皮
+Cracked skin	皮肤开裂
+Weeping or oozing skin	皮肤渗液
+Crusty skin	皮肤结痂
+Bruising easily	容易瘀青
+Unexplained bruises	不明瘀青
+Tiny red or purple dots	细小红点或紫点
+Slow-healing cuts	伤口愈合慢
+Wound or sore	伤口或溃烂
+Leg ulcer	腿部溃疡
+Pressure sore	压疮
+Infected wound	伤口感染
+Hot, red, spreading skin	皮肤红热扩散
+Yellow skin	皮肤发黄
+Blue or grey skin	皮肤发青或发灰
+Blotchy skin	皮肤斑驳
+Darker patches of skin	皮肤局部变深
+Lighter patches of skin	皮肤局部变浅
+New or changing mole	新的或变化的痣
+Skin lump	皮肤肿块
+Skin tags	皮赘
+Warts	疣
+Athlete's foot	脚气
+Fungal rash	真菌性皮疹
+Shingles	带状疱疹
+Insect bites	虫咬
+Tight or thickened skin	皮肤紧绷或变厚
+Oily skin	皮肤油腻
+Flushing	皮肤潮红
+Skin burning or stinging	皮肤灼痛或刺痛
+Sweating a lot	出汗多
+Body odour	体味
+Stretch marks	妊娠纹或生长纹
+Goosebumps	鸡皮疙瘩
+Swelling under the skin	皮下肿胀
+Lumps in the armpit	腋下肿块
+Ingrown hair	毛发内生
+Nappy rash	尿布疹
+Razor burn	剃须灼伤
+Chafing	皮肤磨擦损伤
+Calluses or corns	老茧或鸡眼
+Blackheads	黑头
+Milia	粟丘疹
+Red bumps on the arms	手臂红色小疙瘩
+Contact allergy rash	接触性过敏皮疹
+Skin picking	抠皮肤
+Hair loss	脱发
+Hair falling out in clumps	头发成团脱落
+Brittle hair	头发脆弱
+Dry or coarse hair	头发干燥粗糙
+Unwanted hair growth	多余毛发生长
+Dandruff	头皮屑
+Itchy scalp	头皮瘙痒
+Greasy hair	头发油腻
+Brittle nails	指甲脆弱
+Ridged nails	指甲有棱纹
+Pitted nails	指甲有凹点
+Discoloured nails	指甲变色
+Ingrown toenail	趾甲内生
+Nail lifting	指甲翘起
+Sore around the nail	指甲周围疼痛
+Loss of eyebrow hair	眉毛脱落
+Fatigue	疲劳
+Crash after activity	活动后崩溃
+Low stamina	耐力差
+Afternoon slump	下午乏力
+Tired after eating	饭后疲倦
+Tired but wired	又累又亢奋
+Feeling generally unwell	整体不舒服
+Low-grade fever	低烧
+Chills	发冷打战
+Night sweats	夜间盗汗
+Cold sweats	冷汗
+Hot flushes	潮热
+Feeling cold all the time	总觉得冷
+Feeling too hot	觉得太热
+Trouble controlling temperature	体温难调节
+Flu-like feeling	像流感一样难受
+Weight loss without trying	不明原因体重下降
+Weight gain	体重增加
+Fluid retention	水肿
+Dehydration	脱水
+Low blood sugar symptoms	低血糖症状
+High blood sugar symptoms	高血糖症状
+Hangover	宿醉
+Withdrawal symptoms	戒断症状
+Weakness all over	全身无力
+Feeling heavy	身体沉重感
+Slow recovery from illness	病后恢复慢
+Getting ill often	经常生病
+Allergic reaction	过敏反应
+Hay fever	花粉症
+Reaction to a medicine	药物反应
+Side effects after a vaccine	接种疫苗后副作用
+Chemical sensitivity	对化学品敏感
+Symptoms after eating	进食后的症状
+Feeling worse in the heat	天热时更难受
+Feeling worse in the cold	天冷时更难受
+Sensitive to weather changes	对天气变化敏感
+Unusual bleeding	异常出血
+Heavy bleeding that won't stop	大量出血不止
+Bleeding for longer than usual	出血时间比平时长
+Flare-up	病情发作
+Shaky when hungry	饥饿时发抖
+Tired after being with people	与人相处后疲倦
+Tired after thinking hard	费脑后疲倦
+Waking up with aches	醒来全身酸痛
+Puffy on waking	醒来浮肿
+Trouble falling asleep	难以入睡
+Waking in the night	夜里醒来
+Waking too early	醒得太早
+Unrefreshing sleep	睡后仍不解乏
+Sleeping too much	睡得太多
+Daytime sleepiness	白天犯困
+Sudden sleep attacks	突然睡着
+Nightmares	噩梦
+Vivid dreams	梦境逼真
+Night terrors	夜惊
+Sleep paralysis	睡眠瘫痪
+Sleepwalking	梦游
+Sleep talking	说梦话
+Acting out dreams	做梦时动作
+Restless sleep	睡不安稳
+Jerking awake	睡着时惊跳醒
+Pain keeping you awake	疼得睡不着
+Mind racing at bedtime	睡前思绪不停
+Trouble getting up	起床困难
+Body clock out of sync	生物钟紊乱
+Light sleep	睡得浅
+Hallucinations when falling asleep	入睡时出现幻觉
+Anxiety	焦虑
+Panic attack	惊恐发作
+Irritability	易怒
+Anger	愤怒
+Mood swings	情绪波动
+Tearfulness	容易流泪
+Feeling numb	情感麻木
+Hopelessness	绝望感
+Feeling worthless	觉得自己没价值
+Guilt	内疚
+Loss of interest	失去兴趣
+Low motivation	缺乏动力
+Overwhelm	不堪重负
+Burnout	职业倦怠
+Loneliness	孤独
+Grief	哀伤
+Feeling on edge	神经紧绷
+Startling easily	容易受惊
+Flashbacks	创伤闪回
+Intrusive thoughts	侵入性想法
+Compulsions	强迫行为
+Unusually high mood	情绪异常高涨
+Unusually high energy	精力异常旺盛
+Impulsive behaviour	冲动行为
+Feeling unreal	感觉自己不真实
+World feels unreal	感觉世界不真实
+Paranoia	多疑
+Hearing voices	听到声音
+Seeing things others don't	看到别人看不到的东西
+Social anxiety	社交焦虑
+Health anxiety	健康焦虑
+Phobia	恐惧症
+Avoiding people	回避他人
+Low confidence	缺乏自信
+Emotional outbursts	情绪爆发
+Shutdown	情绪封闭
+Rejection sensitivity	对被拒绝敏感
+Worry about food or weight	担心饮食或体重
+Urge to drink	想喝酒的冲动
+Urge to smoke or vape	想吸烟或电子烟
+Urge to use drugs	想用毒品的冲动
+Urge to hurt myself	想伤害自己的冲动
+Thoughts of suicide	自杀的想法
+Premenstrual mood changes	经前情绪变化
+Low mood after having a baby	产后情绪低落
+Feeling flat	情绪平淡
+Dread	莫名恐惧
+Frustration	沮丧烦躁
+Feeling restless inside	内心不安
+Shame	羞耻
+Boredom	无聊
+Jealousy	嫉妒
+Homesickness	想家
+Brain fog	脑雾
+Trouble concentrating	难以集中注意力
+Forgetfulness	健忘
+Trouble finding words	找不到合适的词
+Slurred speech	说话含糊
+Sudden trouble speaking	突然说话困难
+Stammering	口吃
+Slow thinking	思维迟缓
+Confusion	意识混乱
+Sudden confusion	突然意识混乱
+Losing track of time	失去时间感
+Trouble making decisions	难以做决定
+Trouble following conversations	难以跟上谈话
+Trouble reading	阅读困难
+Trouble with numbers	数字困难
+Getting lost	迷路
+Zoning out	走神
+Hyperfocus	过度专注
+Trouble starting tasks	难以开始做事
+Mental exhaustion	精神疲惫
+Mixing up words	说错词
+Trouble recognising faces	认不出人脸
+Sensitive to screens	对屏幕敏感
+Period pain	痛经
+Heavy periods	月经量多
+Light periods	月经量少
+Irregular periods	月经不规律
+Missed period	月经没来
+Long periods	经期过长
+Bleeding between periods	经间期出血
+Bleeding after sex	性行为后出血
+Bleeding after the menopause	绝经后出血
+Period clots	月经血块
+Ovulation pain	排卵痛
+PMS	经前综合征
+Tender breasts before a period	经前乳房胀痛
+Pelvic pain	盆腔疼痛
+Pelvic pressure	盆腔压迫感
+Endometriosis flare	子宫内膜异位症发作
+Ovary pain	卵巢疼痛
+Period-related headache	月经相关头痛
+Perimenopause symptoms	围绝经期症状
+Menopause symptoms	更年期症状
+Vaginal dryness	阴道干涩
+Hormonal acne	激素性痤疮
+Hormone treatment side effects	激素治疗副作用
+Contraception side effects	避孕副作用
+Low hormone symptoms	激素不足症状
+Thyroid symptoms	甲状腺症状
+Lump or swelling in the neck	颈部肿块或肿胀
+Breast growth in men	男性乳房增大
+Pain during sex	性交疼痛
+Pain after sex	性交后疼痛
+Low sex drive	性欲低
+High sex drive	性欲高
+Trouble getting an erection	难以勃起
+Trouble keeping an erection	难以维持勃起
+Finishing too quickly	早泄
+Trouble reaching orgasm	难以达到高潮
+Blood in semen	精液带血
+Penis pain	阴茎疼痛
+Discharge from the penis	阴茎分泌物
+Tight foreskin	包皮过紧
+Testicle pain	睾丸疼痛
+Testicle lump	睾丸肿块
+Testicle swelling	睾丸肿胀
+Vaginal discharge	阴道分泌物
+Vaginal itching	阴道瘙痒
+Vaginal odour	阴道异味
+Vaginal soreness	阴道疼痛
+Vulva pain	外阴疼痛
+Genital itching	生殖器瘙痒
+Genital sores	生殖器溃疡
+Genital warts	生殖器疣
+Genital rash	生殖器皮疹
+Prostate discomfort	前列腺不适
+Tiredness in pregnancy	孕期疲倦
+Heartburn in pregnancy	孕期烧心
+Braxton Hicks	假性宫缩
+Contractions	宫缩
+Pelvic girdle pain	骨盆带疼痛
+Round ligament pain	圆韧带疼痛
+Leg cramps in pregnancy	孕期腿抽筋
+Itching in pregnancy	孕期瘙痒
+Swelling in pregnancy	孕期水肿
+Waters leaking	羊水渗漏
+Bleeding after birth	产后出血
+Stitches pain	缝线处疼痛
+C-section scar pain	剖腹产疤痕疼痛
+Breastfeeding pain	哺乳疼痛
+Blocked milk duct	乳腺管堵塞
+Low milk supply	奶水不足
+After pains	产后宫缩痛
+Pelvic floor weakness	盆底肌无力
+Tummy muscle gap	腹直肌分离
+Crying more than usual	哭闹比平时多
+Not feeding well	吃奶不好
+Bringing up milk	吐奶
+Fewer wet nappies	尿湿的尿布减少
+Teething	出牙
+Cradle cap	乳痂
+Clingy or unsettled	黏人或烦躁
+Tantrums	发脾气
+Tummy ache in a child	孩子肚子痛
+Not wanting to go to school	不想上学
+Fussy eating	挑食
+Pulling at the ears	拉扯耳朵
+Toilet training setback	如厕训练倒退
+Head banging	撞头
+Drowsy from medicine	服药后嗜睡
+Nausea from medicine	服药后恶心
+Upset stomach from medicine	服药后胃不适
+Constipation from medicine	服药后便秘
+Dizzy from medicine	服药后头晕
+Dry mouth from medicine	服药后口干
+Rash from medicine	服药后皮疹
+Weight gain from medicine	服药后体重增加
+Mood change from medicine	服药后情绪变化
+Medicine wearing off early	药效过早消退
+Missed dose symptoms	漏服药物的症状
+Dose change symptoms	剂量改变后的症状
+Reaction at an injection site	注射部位反应
+Infusion reaction	输液反应
+Cannula or port soreness	留置针或输液港疼痛
+Steroid flare	类固醇注射后加重
+Fatigue from treatment	治疗引起的疲劳
+Sickness from treatment	治疗引起的恶心
+Mouth sores from treatment	治疗引起的口腔溃疡
+Taste changes from treatment	治疗引起的味觉改变
+Skin soreness from radiotherapy	放疗后皮肤疼痛
+Sore hands and feet from treatment	治疗引起的手脚疼痛
+Tingling from treatment	治疗引起的刺麻
+Hair thinning from treatment	治疗引起的头发稀疏
+Brain fog from treatment	治疗引起的脑雾
+Lymphoedema	淋巴水肿
+Tired after dialysis	透析后疲倦
+Pain after a procedure	治疗操作后疼痛
+Groggy after an anaesthetic	麻醉后昏沉
+Swelling after surgery	手术后肿胀
+Wound leaking	伤口渗液
+Tight scar	疤痕紧绷
+Itchy scar	疤痕瘙痒
+Hearing aid discomfort	助听器不适
+Brace or splint discomfort	支具或夹板不适
+Sore from a prosthetic	假肢磨痛
+Mask or CPAP discomfort	面罩或呼吸机不适
+Inhaler side effects	吸入器副作用
+Asthma flare	哮喘发作
+COPD flare	慢阻肺发作
+Arthritis flare	关节炎发作
+Fibromyalgia flare	纤维肌痛发作
+Lupus flare	狼疮发作
+MS relapse signs	多发性硬化复发迹象
+Worsening of old symptoms in the heat	天热时旧症状加重
+Tremor returning before a dose	服药前颤抖重现
+Extra movements after a dose	服药后多余动作
+Crohn's or colitis flare	克罗恩病或结肠炎发作
+IBS flare	肠易激发作
+Coeliac reaction	乳糜泻反应
+Diverticulitis flare	憩室炎发作
+Gallbladder attack	胆囊发作
+Kidney stone pain	肾结石疼痛
+Urine infection signs	尿路感染迹象
+ME/CFS crash	慢性疲劳崩溃
+Long COVID flare	长新冠发作
+POTS flare	体位性心动过速发作
+Mast cell reaction	肥大细胞反应
+Sickle cell crisis pain	镰状细胞危象疼痛
+Anaemia symptoms	贫血症状
+Raynaud's attack	雷诺现象发作
+Neuropathy pain	神经病变疼痛
+Trigeminal nerve pain	三叉神经疼痛
+Carpal tunnel symptoms	腕管症状
+Plantar heel pain	足底跟痛
+Slipped disc pain	椎间盘突出疼痛
+Shin splints	胫骨前疼痛综合征
+Migraine hangover	偏头痛后遗不适
+Warning signs before a migraine	偏头痛前警示信号
+Vestibular migraine	前庭性偏头痛
+Ménière's attack	梅尼埃病发作
+Chilblains	冻疮
+Keloid or raised scar	瘢痕疙瘩
+Dyspraxia clumsiness	运动障碍笨拙
+Sensory seeking	寻求感官刺激
+Masking exhaustion	伪装带来的疲惫
+Time-of-day slump	固定时段低落
+Remission day	缓解日
+Upper back pain	上背疼痛
+Middle back pain	中背疼痛
+Lower back pain	下背疼痛
+Pain in the side	侧腰疼痛
+Shoulder blade pain	肩胛骨疼痛
+Breastbone pain	胸骨疼痛
+Collarbone pain	锁骨疼痛
+Shoulder pain	肩膀疼痛
+Armpit pain	腋下疼痛
+Upper arm pain	上臂疼痛
+Elbow pain	手肘疼痛
+Forearm pain	前臂疼痛
+Wrist pain	手腕疼痛
+Hand pain	手部疼痛
+Thumb pain	拇指疼痛
+Finger pain	手指疼痛
+Hip pain	髋部疼痛
+Groin pain	腹股沟疼痛
+Buttock pain	臀部疼痛
+Thigh pain	大腿疼痛
+Knee pain	膝盖疼痛
+Back of knee pain	膝后疼痛
+Shin pain	小腿前侧疼痛
+Calf pain	小腿肚疼痛
+Ankle pain	脚踝疼痛
+Achilles pain	跟腱疼痛
+Heel pain	脚跟疼痛
+Foot pain	脚部疼痛
+Foot arch pain	足弓疼痛
+Ball of foot pain	前脚掌疼痛
+Toe pain	脚趾疼痛
+Leg pain	腿部疼痛
+Arm pain	手臂疼痛
+Neck stiffness	颈部僵硬
+Shoulder stiffness	肩膀僵硬
+Elbow stiffness	手肘僵硬
+Wrist stiffness	手腕僵硬
+Hand stiffness	手部僵硬
+Finger stiffness	手指僵硬
+Hip stiffness	髋部僵硬
+Knee stiffness	膝盖僵硬
+Ankle stiffness	脚踝僵硬
+Foot stiffness	脚部僵硬
+Toe stiffness	脚趾僵硬
+Swollen shoulder	肩膀肿胀
+Swollen elbow	手肘肿胀
+Swollen wrist	手腕肿胀
+Swollen hands	手部肿胀
+Swollen fingers	手指肿胀
+Swollen knee	膝盖肿胀
+Swollen calf	小腿肚肿胀
+Swollen feet	脚部肿胀
+Swollen toes	脚趾肿胀
+Swollen arm	手臂肿胀
+Swollen legs	双腿肿胀
+Shoulder weakness	肩膀无力
+Wrist weakness	手腕无力
+Hand weakness	手部无力
+Finger weakness	手指无力
+Hip weakness	髋部无力
+Knee weakness	膝盖无力
+Ankle weakness	脚踝无力
+Neck weakness	颈部无力
+Foot drop	足下垂
+Calf cramp	小腿抽筋
+Thigh cramp	大腿抽筋
+Foot cramp	脚抽筋
+Toe cramp	脚趾抽筋
+Hand cramp	手抽筋
+Arm cramp	手臂抽筋
+Buttock cramp	臀部抽筋
+Rib cramp	肋部抽筋
+Calf twitching	小腿跳动
+Thigh twitching	大腿跳动
+Arm twitching	手臂跳动
+Hand twitching	手部跳动
+Thumb twitching	拇指跳动
+Foot twitching	脚部跳动
+Clicking shoulder	肩膀弹响
+Clicking hip	髋部弹响
+Clicking knee	膝盖弹响
+Clicking ankle	脚踝弹响
+Clicking wrist	手腕弹响
+Clicking elbow	手肘弹响
+Numbness in the arm	手臂麻木
+Numbness in the shoulder	肩膀麻木
+Numbness in the hands	双手麻木
+Numbness in the fingers	手指麻木
+Numbness in the thigh	大腿麻木
+Numbness in the lower leg	小腿麻木
+Numbness in the feet	双脚麻木
+Numbness in the toes	脚趾麻木
+Numbness in the back	背部麻木
+Numbness in the scalp	头皮麻木
+Tingling in the arm	手臂刺麻
+Tingling in the shoulder	肩膀刺麻
+Tingling in the hands	双手刺麻
+Tingling in the fingers	手指刺麻
+Tingling in the thigh	大腿刺麻
+Tingling in the lower leg	小腿刺麻
+Tingling in the feet	双脚刺麻
+Tingling in the toes	脚趾刺麻
+Tingling in the back	背部刺麻
+Tingling in the scalp	头皮刺麻
+Burning in the hands	双手灼热
+Burning in the feet	双脚灼热
+Burning in the thigh	大腿灼热
+Burning in the back	背部灼热
+Burning in the shoulder	肩膀灼热
+Burning in the arm	手臂灼热
+Burning in the lower leg	小腿灼热
+Burning in the toes	脚趾灼热
+Itchy face	面部瘙痒
+Itchy neck	颈部瘙痒
+Itchy chest	胸部瘙痒
+Itchy stomach	腹部瘙痒
+Itchy back	背部瘙痒
+Itchy arms	手臂瘙痒
+Itchy hands	手部瘙痒
+Itchy legs	腿部瘙痒
+Itchy feet	脚部瘙痒
+Itchy groin	腹股沟瘙痒
+Itchy armpits	腋下瘙痒
+Rash on the face	面部皮疹
+Rash on the neck	颈部皮疹
+Rash on the chest	胸部皮疹
+Rash on the stomach	腹部皮疹
+Rash on the back	背部皮疹
+Rash on the arms	手臂皮疹
+Rash on the hands	手部皮疹
+Rash on the legs	腿部皮疹
+Rash on the feet	脚部皮疹
+Rash on the groin	腹股沟皮疹
+Rash on the armpits	腋下皮疹
+Dry skin on the face	面部皮肤干燥
+Dry skin on the hands	手部皮肤干燥
+Dry skin on the legs	腿部皮肤干燥
+Dry skin on the feet	脚部皮肤干燥
+Dry skin on the elbows	手肘皮肤干燥
+Sweaty hands	手出汗
+Sweaty feet	脚出汗
+Sweaty armpits	腋下出汗
+Sweaty face	面部出汗
+Lump on the back	背部肿块
+Lump on the arm	手臂肿块
+Lump on the leg	腿部肿块
+Lump on the wrist	手腕肿块
+Lump on the hand	手部肿块
+Lump on the foot	脚部肿块
+Lump on the shoulder	肩膀肿块
+Light‖theme	浅色
+Clear‖button	清除
+Back‖body	背面
+Rest‖breath	停顿
+Heavy feeling	沉重感
+to	至
+%d h	%d 小时
+%s: %s	%s：%s
+Good‖day	好

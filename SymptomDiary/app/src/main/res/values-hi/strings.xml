@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="label_diary">डायरी</string>
+    <string name="label_journal">जर्नल</string>
+    <string name="label_notes">नोट्स</string>
+    <string name="label_wellbeing">सेहत</string>
+    <string name="label_daily">रोज़ाना</string>
+    <string name="widget_log">लिखें</string>
+    <string name="widget_good">अच्छा दिन</string>
+    <string name="widget_about">पिछले दो हफ़्ते एक लहर में, और लिखने का बटन। इसमें लक्षण का नाम कभी नहीं दिखता।</string>
+</resources>

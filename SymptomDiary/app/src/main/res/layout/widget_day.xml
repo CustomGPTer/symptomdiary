@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The wave is one picture; the buttons sit on top of it so each can be tapped by itself. -->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" android:id="@android:id/background" android:layout_width="match_parent" android:layout_height="match_parent">
+    <ImageView android:id="@+id/sky" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="fitXY" android:src="@drawable/widget_preview" android:contentDescription="@null"/>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_gravity="bottom" android:orientation="horizontal" android:gravity="center_vertical" android:paddingStart="12dp" android:paddingEnd="12dp" android:paddingBottom="8dp">
+        <TextView android:id="@+id/log" android:layout_width="0dp" android:layout_height="40dp" android:layout_weight="1" android:background="@drawable/widget_pill" android:gravity="center" android:maxLines="1" android:autoSizeTextType="uniform" android:autoSizeMinTextSize="9sp" android:autoSizeMaxTextSize="15sp" android:paddingStart="10dp" android:paddingEnd="10dp" android:fontFamily="sans-serif-medium" android:text="@string/widget_log" android:textColor="#FF4A2450" android:textSize="15sp"/>
+        <TextView android:id="@+id/good" android:layout_width="0dp" android:layout_height="40dp" android:layout_marginStart="8dp" android:layout_weight="1" android:background="@drawable/widget_pill_soft" android:gravity="center" android:maxLines="1" android:autoSizeTextType="uniform" android:autoSizeMinTextSize="9sp" android:autoSizeMaxTextSize="15sp" android:paddingStart="10dp" android:paddingEnd="10dp" android:fontFamily="sans-serif-medium" android:text="@string/widget_good" android:textColor="#FFFFF8F3" android:textSize="15sp"/>
+    </LinearLayout>
+</FrameLayout>

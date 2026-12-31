@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="label_diary">Tagebuch</string>
+    <string name="label_journal">Journal</string>
+    <string name="label_notes">Notizen</string>
+    <string name="label_wellbeing">Wohlbefinden</string>
+    <string name="label_daily">Täglich</string>
+    <string name="widget_log">Eintragen</string>
+    <string name="widget_good">Guter Tag</string>
+    <string name="widget_about">Die letzten zwei Wochen als Welle, mit einer Taste zum Eintragen. Symptome werden nie genannt.</string>
+</resources>

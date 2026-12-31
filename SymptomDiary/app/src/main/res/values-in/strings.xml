@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="label_diary">Diari</string>
+    <string name="label_journal">Jurnal</string>
+    <string name="label_notes">Catatan</string>
+    <string name="label_wellbeing">Kebugaran</string>
+    <string name="label_daily">Harian</string>
+    <string name="widget_log">Catat</string>
+    <string name="widget_good">Hari baik</string>
+    <string name="widget_about">Dua minggu terakhir sebagai gelombang, dengan tombol untuk mencatat. Nama gejala tak pernah ditampilkan.</string>
+</resources>

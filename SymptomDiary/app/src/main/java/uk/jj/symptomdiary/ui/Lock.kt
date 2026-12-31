@@ -1,0 +1,160 @@
+// SPDX-License-Identifier: GPL-3.0-only
+// Symptom Diary – Copyright (C) 2026 Jonathan Jackson – torusapps.com
+// Forks must keep the torusapps.com credit. See NOTICE.
+package uk.jj.symptomdiary.ui
+
+import androidx.compose.animation.core.Animatable
+import androidx.compose.animation.core.spring
+import androidx.compose.foundation.background
+import androidx.compose.foundation.border
+import androidx.compose.foundation.clickable
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.offset
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.layout.statusBarsPadding
+import androidx.compose.foundation.shape.CircleShape
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.automirrored.outlined.Backspace
+import androidx.compose.material.icons.outlined.Fingerprint
+import androidx.compose.material3.Icon
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableIntStateOf
+import androidx.compose.runtime.mutableLongStateOf
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.rememberCoroutineScope
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
+import androidx.compose.ui.text.style.TextAlign
+import androidx.compose.ui.unit.dp
+import androidx.compose.foundation.layout.heightIn
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.verticalScroll
+import androidx.compose.foundation.rememberScrollState
+import kotlinx.coroutines.delay
+import kotlinx.coroutines.launch
+import uk.jj.symptomdiary.data.Settings
+import uk.jj.symptomdiary.logic.Pin
+import uk.jj.symptomdiary.logic.t
+
+@Composable
+fun PinDots(filled: Int, total: Int) {
+    val p = LocalPalette.current
+    Row(horizontalArrangement = Arrangement.spacedBy(14.dp)) {
+        repeat(total) { i ->
+            Box(Modifier.size(16.dp).clip(CircleShape).background(if (i < filled) p.ink else p.bg).border(2.dp, p.ink.copy(alpha = if (i < filled) 1f else 0.35f), CircleShape))
+        }
+    }
+}
+
+@Composable
+fun PinPad(onDigit: (String) -> Unit, onBack: () -> Unit, extra: (@Composable () -> Unit)? = null, key: androidx.compose.ui.unit.Dp = 72.dp) {
+    val p = LocalPalette.current
+    val keys = listOf("1", "2", "3", "4", "5", "6", "7", "8", "9", "x", "0", "<")
+    Column(verticalArrangement = Arrangement.spacedBy(if (key < 72.dp) 8.dp else 12.dp)) {
+        keys.chunked(3).forEach { row ->
+            Row(horizontalArrangement = Arrangement.spacedBy(22.dp)) {
+                row.forEach { k ->
+                    Box(
+                        Modifier.size(key).clip(CircleShape)
+                            .then(if (k.length == 1 && k[0].isDigit()) Modifier.background(p.surface).border(1.dp, p.line, CircleShape) else Modifier)
+                            .then(if (k == "x") Modifier else Modifier.clickable { if (k == "<") onBack() else onDigit(k) }),
+                        contentAlignment = Alignment.Center,
+                    ) {
+                        when (k) {
+                            "<" -> Icon(Icons.AutoMirrored.Outlined.Backspace, t("Delete"), tint = p.ink)
+                            "x" -> extra?.invoke()
+                            else -> Text(k, style = Type.title, color = p.ink)
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+
+@Composable
+fun LockScreen(settings: Settings, platform: Platform, onUnlock: () -> Unit) {
+    val p = LocalPalette.current
+    val ctx = androidx.compose.ui.platform.LocalContext.current
+    // Wrong tries and the wait after them are kept outside the screen, so closing and reopening it doesn't reset them.
+    val tries = remember { ctx.getSharedPreferences("symptomdiary_lock", android.content.Context.MODE_PRIVATE) }
+    var entry by remember { mutableStateOf("") }
+    var wrong by remember { mutableIntStateOf(tries.getInt("wrong", 0)) }
+    var waitUntil by remember { mutableLongStateOf(tries.getLong("waitUntil", 0L).let { if (it - platform.now() > 30_000L) platform.now() + 30_000L else it }) }
+    fun saveTries(w: Int, until: Long) { tries.edit().putInt("wrong", w).putLong("waitUntil", until).apply() }
+    val unlocked = { saveTries(0, 0L); onUnlock() }
+    var now by remember { mutableLongStateOf(platform.now()) }
+    val shake = remember { Animatable(0f) }
+    val scope = rememberCoroutineScope()
+    LaunchedEffect(Unit) { if (settings.lockBiometric && platform.canUseBiometric()) platform.askBiometric(unlocked) }
+    LaunchedEffect(waitUntil) { while (platform.now() < waitUntil) { now = platform.now(); delay(500) }; now = platform.now() }
+    val waiting = now < waitUntil
+    var forgot by remember { mutableStateOf(false) }
+    if (forgot) androidx.compose.material3.AlertDialog(
+        onDismissRequest = { forgot = false }, containerColor = p.surface,
+        title = { Text(t("Forgotten your PIN?"), style = Type.heading, color = p.ink) },
+        text = {
+            Text(
+                t("To keep your entries private, there's no way round the PIN, not even for the developer. If you can't remember it, you can clear this app's storage in your phone's Settings, under Apps. That deletes everything in it."),
+                style = Type.body, color = p.inkSoft,
+            )
+        },
+        confirmButton = { TextButtonCalm(t("OK"), color = p.ink) { forgot = false } },
+    )
+    // Scrolls in a short window (split screen, landscape, large text) so every key and the help link can be reached.
+    androidx.compose.foundation.layout.BoxWithConstraints(Modifier.fillMaxSize().statusBarsPadding()) {
+    val compact = maxHeight < 640.dp
+    Column(
+        Modifier.fillMaxWidth().heightIn(min = maxHeight).verticalScroll(rememberScrollState()).padding(24.dp),
+        horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.Center,
+    ) {
+        LauncherIconPreview(settings.launcherIcon, if (compact) 44.dp else 64.dp)
+        Gap(18.dp)
+        Text(settings.appTitle, style = Type.title, color = p.ink)
+        Gap(6.dp)
+        Text(
+            if (waiting) t("Too many tries. Try again in %d seconds.", ((waitUntil - now) / 1000) + 1) else t("Enter your PIN"),
+            style = Type.body, color = if (waiting) p.danger else p.inkSoft, textAlign = TextAlign.Center,
+        )
+        Gap(if (compact) 14.dp else 24.dp)
+        Box(Modifier.offset { androidx.compose.ui.unit.IntOffset(shake.value.dp.roundToPx(), 0) }) { PinDots(entry.length, settings.pinLength) }
+        Gap(if (compact) 18.dp else 32.dp)
+        PinPad(
+            onDigit = { d ->
+                if (waiting) return@PinPad
+                if (entry.length >= settings.pinLength) return@PinPad
+                entry += d
+                if (entry.length < settings.pinLength) return@PinPad
+                if (Pin.check(entry, settings.pinSalt, settings.pinHash)) { unlocked(); return@PinPad }
+                run {
+                    wrong++
+                    entry = ""
+                    if (wrong % 5 == 0) waitUntil = platform.now() + 30_000
+                    saveTries(wrong, waitUntil)
+                    scope.launch { for (x in listOf(14f, -12f, 9f, -6f, 3f, 0f)) shake.animateTo(x, spring(stiffness = 4000f)) }
+                }
+            },
+            onBack = { entry = entry.dropLast(1) },
+            extra = if (settings.lockBiometric && platform.canUseBiometric()) ({
+                Box(Modifier.size(if (compact) 60.dp else 72.dp).clip(CircleShape).clickable { platform.askBiometric(unlocked) }, contentAlignment = Alignment.Center) {
+                    Icon(Icons.Outlined.Fingerprint, t("Use fingerprint"), tint = p.ink)
+                }
+            }) else null,
+            key = if (compact) 60.dp else 72.dp,
+        )
+        Gap(12.dp)
+        TextButtonCalm(t("Forgotten your PIN?"), color = p.inkSoft) { forgot = true }
+    }
+    }
+}

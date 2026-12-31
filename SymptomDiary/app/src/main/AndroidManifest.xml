@@ -1,0 +1,196 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- No internet permission: nothing in this app can leave the phone unless the person saves or shares it. -->
+    <uses-permission android:name="android.permission.USE_BIOMETRIC"/>
+    <!-- Asked for only when a photo is first added to an entry. -->
+    <uses-permission android:name="android.permission.CAMERA"/>
+    <!-- Both only for reminders, which are off until they're turned on. The first is asked for then. -->
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS"/>
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED"/>
+    <uses-feature android:name="android.hardware.camera.any" android:required="false"/>
+    <uses-feature android:name="android.hardware.camera" android:required="false"/>
+    <uses-feature android:name="android.hardware.sensor.barometer" android:required="false"/>
+    <queries>
+        <intent><action android:name="android.intent.action.DIAL"/></intent>
+        <intent><action android:name="android.intent.action.SENDTO"/><data android:scheme="sms"/></intent>
+        <intent><action android:name="android.intent.action.VIEW"/><data android:scheme="https"/></intent>
+    </queries>
+    <application
+        android:name=".SymptomApp"
+        android:allowBackup="false"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="false"
+        android:icon="@mipmap/ic_launcher_dusk"
+        android:roundIcon="@mipmap/ic_launcher_dusk"
+        android:label="@string/app_name"
+        android:localeConfig="@xml/locales_config"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.SymptomDiary">
+        <activity android:name=".MainActivity" android:exported="false" android:windowSoftInputMode="adjustResize"
+            android:configChanges="orientation|screenSize|screenLayout|smallestScreenSize|keyboardHidden|uiMode|locale|layoutDirection"
+            android:launchMode="singleTop"/>
+        <!-- Each alias is one home-screen name and icon; only one is on at a time. The Torus tag lets Torus Apps see the app. -->
+        <activity-alias android:name=".L_dusk_symptomdiary" android:targetActivity=".MainActivity" android:exported="true" android:enabled="true" android:label="@string/label_symptomdiary" android:icon="@mipmap/ic_launcher_dusk" android:roundIcon="@mipmap/ic_launcher_dusk">
+            <intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter>
+            <intent-filter><action android:name="uk.jj.torusapps.TORUS_APP"/></intent-filter>
+        </activity-alias>
+        <activity-alias android:name=".L_dusk_diary" android:targetActivity=".MainActivity" android:exported="true" android:enabled="false" android:label="@string/label_diary" android:icon="@mipmap/ic_launcher_dusk" android:roundIcon="@mipmap/ic_launcher_dusk">
+            <intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter>
+            <intent-filter><action android:name="uk.jj.torusapps.TORUS_APP"/></intent-filter>
+        </activity-alias>
+        <activity-alias android:name=".L_dusk_journal" android:targetActivity=".MainActivity" android:exported="true" android:enabled="false" android:label="@string/label_journal" android:icon="@mipmap/ic_launcher_dusk" android:roundIcon="@mipmap/ic_launcher_dusk">
+            <intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter>
+            <intent-filter><action android:name="uk.jj.torusapps.TORUS_APP"/></intent-filter>
+        </activity-alias>
+        <activity-alias android:name=".L_dusk_notes" android:targetActivity=".MainActivity" android:exported="true" android:enabled="false" android:label="@string/label_notes" android:icon="@mipmap/ic_launcher_dusk" android:roundIcon="@mipmap/ic_launcher_dusk">
+            <intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter>
+            <intent-filter><action android:name="uk.jj.torusapps.TORUS_APP"/></intent-filter>
+        </activity-alias>
+        <activity-alias android:name=".L_dusk_wellbeing" android:targetActivity=".MainActivity" android:exported="true" android:enabled="false" android:label="@string/label_wellbeing" android:icon="@mipmap/ic_launcher_dusk" android:roundIcon="@mipmap/ic_launcher_dusk">
+            <intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter>
+            <intent-filter><action android:name="uk.jj.torusapps.TORUS_APP"/></intent-filter>
+        </activity-alias>
+        <activity-alias android:name=".L_dusk_daily" android:targetActivity=".MainActivity" android:exported="true" android:enabled="false" android:label="@string/label_daily" android:icon="@mipmap/ic_launcher_dusk" android:roundIcon="@mipmap/ic_launcher_dusk">
+            <intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter>
+            <intent-filter><action android:name="uk.jj.torusapps.TORUS_APP"/></intent-filter>
+        </activity-alias>
+        <activity-alias android:name=".L_rose_symptomdiary" android:targetActivity=".MainActivity" android:exported="true" android:enabled="false" android:label="@string/label_symptomdiary" android:icon="@mipmap/ic_launcher_rose" android:roundIcon="@mipmap/ic_launcher_rose">
+            <intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter>
+            <intent-filter><action android:name="uk.jj.torusapps.TORUS_APP"/></intent-filter>
+        </activity-alias>
+        <activity-alias android:name=".L_rose_diary" android:targetActivity=".MainActivity" android:exported="true" android:enabled="false" android:label="@string/label_diary" android:icon="@mipmap/ic_launcher_rose" android:roundIcon="@mipmap/ic_launcher_rose">
+            <intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter>
+            <intent-filter><action android:name="uk.jj.torusapps.TORUS_APP"/></intent-filter>
+        </activity-alias>
+        <activity-alias android:name=".L_rose_journal" android:targetActivity=".MainActivity" android:exported="true" android:enabled="false" android:label="@string/label_journal" android:icon="@mipmap/ic_launcher_rose" android:roundIcon="@mipmap/ic_launcher_rose">
+            <intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter>
+            <intent-filter><action android:name="uk.jj.torusapps.TORUS_APP"/></intent-filter>
+        </activity-alias>
+        <activity-alias android:name=".L_rose_notes" android:targetActivity=".MainActivity" android:exported="true" android:enabled="false" android:label="@string/label_notes" android:icon="@mipmap/ic_launcher_rose" android:roundIcon="@mipmap/ic_launcher_rose">
+            <intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter>
+            <intent-filter><action android:name="uk.jj.torusapps.TORUS_APP"/></intent-filter>
+        </activity-alias>
+        <activity-alias android:name=".L_rose_wellbeing" android:targetActivity=".MainActivity" android:exported="true" android:enabled="false" android:label="@string/label_wellbeing" android:icon="@mipmap/ic_launcher_rose" android:roundIcon="@mipmap/ic_launcher_rose">
+            <intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter>
+            <intent-filter><action android:name="uk.jj.torusapps.TORUS_APP"/></intent-filter>
+        </activity-alias>
+        <activity-alias android:name=".L_rose_daily" android:targetActivity=".MainActivity" android:exported="true" android:enabled="false" android:label="@string/label_daily" android:icon="@mipmap/ic_launcher_rose" android:roundIcon="@mipmap/ic_launcher_rose">
+            <intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter>
+            <intent-filter><action android:name="uk.jj.torusapps.TORUS_APP"/></intent-filter>
+        </activity-alias>
+        <activity-alias android:name=".L_apricot_symptomdiary" android:targetActivity=".MainActivity" android:exported="true" android:enabled="false" android:label="@string/label_symptomdiary" android:icon="@mipmap/ic_launcher_apricot" android:roundIcon="@mipmap/ic_launcher_apricot">
+            <intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter>
+            <intent-filter><action android:name="uk.jj.torusapps.TORUS_APP"/></intent-filter>
+        </activity-alias>
+        <activity-alias android:name=".L_apricot_diary" android:targetActivity=".MainActivity" android:exported="true" android:enabled="false" android:label="@string/label_diary" android:icon="@mipmap/ic_launcher_apricot" android:roundIcon="@mipmap/ic_launcher_apricot">
+            <intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter>
+            <intent-filter><action android:name="uk.jj.torusapps.TORUS_APP"/></intent-filter>
+        </activity-alias>
+        <activity-alias android:name=".L_apricot_journal" android:targetActivity=".MainActivity" android:exported="true" android:enabled="false" android:label="@string/label_journal" android:icon="@mipmap/ic_launcher_apricot" android:roundIcon="@mipmap/ic_launcher_apricot">
+            <intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter>
+            <intent-filter><action android:name="uk.jj.torusapps.TORUS_APP"/></intent-filter>
+        </activity-alias>
+        <activity-alias android:name=".L_apricot_notes" android:targetActivity=".MainActivity" android:exported="true" android:enabled="false" android:label="@string/label_notes" android:icon="@mipmap/ic_launcher_apricot" android:roundIcon="@mipmap/ic_launcher_apricot">
+            <intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter>
+            <intent-filter><action android:name="uk.jj.torusapps.TORUS_APP"/></intent-filter>
+        </activity-alias>
+        <activity-alias android:name=".L_apricot_wellbeing" android:targetActivity=".MainActivity" android:exported="true" android:enabled="false" android:label="@string/label_wellbeing" android:icon="@mipmap/ic_launcher_apricot" android:roundIcon="@mipmap/ic_launcher_apricot">
+            <intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter>
+            <intent-filter><action android:name="uk.jj.torusapps.TORUS_APP"/></intent-filter>
+        </activity-alias>
+        <activity-alias android:name=".L_apricot_daily" android:targetActivity=".MainActivity" android:exported="true" android:enabled="false" android:label="@string/label_daily" android:icon="@mipmap/ic_launcher_apricot" android:roundIcon="@mipmap/ic_launcher_apricot">
+            <intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter>
+            <intent-filter><action android:name="uk.jj.torusapps.TORUS_APP"/></intent-filter>
+        </activity-alias>
+        <activity-alias android:name=".L_sage_symptomdiary" android:targetActivity=".MainActivity" android:exported="true" android:enabled="false" android:label="@string/label_symptomdiary" android:icon="@mipmap/ic_launcher_sage" android:roundIcon="@mipmap/ic_launcher_sage">
+            <intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter>
+            <intent-filter><action android:name="uk.jj.torusapps.TORUS_APP"/></intent-filter>
+        </activity-alias>
+        <activity-alias android:name=".L_sage_diary" android:targetActivity=".MainActivity" android:exported="true" android:enabled="false" android:label="@string/label_diary" android:icon="@mipmap/ic_launcher_sage" android:roundIcon="@mipmap/ic_launcher_sage">
+            <intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter>
+            <intent-filter><action android:name="uk.jj.torusapps.TORUS_APP"/></intent-filter>
+        </activity-alias>
+        <activity-alias android:name=".L_sage_journal" android:targetActivity=".MainActivity" android:exported="true" android:enabled="false" android:label="@string/label_journal" android:icon="@mipmap/ic_launcher_sage" android:roundIcon="@mipmap/ic_launcher_sage">
+            <intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter>
+            <intent-filter><action android:name="uk.jj.torusapps.TORUS_APP"/></intent-filter>
+        </activity-alias>
+        <activity-alias android:name=".L_sage_notes" android:targetActivity=".MainActivity" android:exported="true" android:enabled="false" android:label="@string/label_notes" android:icon="@mipmap/ic_launcher_sage" android:roundIcon="@mipmap/ic_launcher_sage">
+            <intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter>
+            <intent-filter><action android:name="uk.jj.torusapps.TORUS_APP"/></intent-filter>
+        </activity-alias>
+        <activity-alias android:name=".L_sage_wellbeing" android:targetActivity=".MainActivity" android:exported="true" android:enabled="false" android:label="@string/label_wellbeing" android:icon="@mipmap/ic_launcher_sage" android:roundIcon="@mipmap/ic_launcher_sage">
+            <intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter>
+            <intent-filter><action android:name="uk.jj.torusapps.TORUS_APP"/></intent-filter>
+        </activity-alias>
+        <activity-alias android:name=".L_sage_daily" android:targetActivity=".MainActivity" android:exported="true" android:enabled="false" android:label="@string/label_daily" android:icon="@mipmap/ic_launcher_sage" android:roundIcon="@mipmap/ic_launcher_sage">
+            <intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter>
+            <intent-filter><action android:name="uk.jj.torusapps.TORUS_APP"/></intent-filter>
+        </activity-alias>
+        <activity-alias android:name=".L_slate_symptomdiary" android:targetActivity=".MainActivity" android:exported="true" android:enabled="false" android:label="@string/label_symptomdiary" android:icon="@mipmap/ic_launcher_slate" android:roundIcon="@mipmap/ic_launcher_slate">
+            <intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter>
+            <intent-filter><action android:name="uk.jj.torusapps.TORUS_APP"/></intent-filter>
+        </activity-alias>
+        <activity-alias android:name=".L_slate_diary" android:targetActivity=".MainActivity" android:exported="true" android:enabled="false" android:label="@string/label_diary" android:icon="@mipmap/ic_launcher_slate" android:roundIcon="@mipmap/ic_launcher_slate">
+            <intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter>
+            <intent-filter><action android:name="uk.jj.torusapps.TORUS_APP"/></intent-filter>
+        </activity-alias>
+        <activity-alias android:name=".L_slate_journal" android:targetActivity=".MainActivity" android:exported="true" android:enabled="false" android:label="@string/label_journal" android:icon="@mipmap/ic_launcher_slate" android:roundIcon="@mipmap/ic_launcher_slate">
+            <intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter>
+            <intent-filter><action android:name="uk.jj.torusapps.TORUS_APP"/></intent-filter>
+        </activity-alias>
+        <activity-alias android:name=".L_slate_notes" android:targetActivity=".MainActivity" android:exported="true" android:enabled="false" android:label="@string/label_notes" android:icon="@mipmap/ic_launcher_slate" android:roundIcon="@mipmap/ic_launcher_slate">
+            <intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter>
+            <intent-filter><action android:name="uk.jj.torusapps.TORUS_APP"/></intent-filter>
+        </activity-alias>
+        <activity-alias android:name=".L_slate_wellbeing" android:targetActivity=".MainActivity" android:exported="true" android:enabled="false" android:label="@string/label_wellbeing" android:icon="@mipmap/ic_launcher_slate" android:roundIcon="@mipmap/ic_launcher_slate">
+            <intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter>
+            <intent-filter><action android:name="uk.jj.torusapps.TORUS_APP"/></intent-filter>
+        </activity-alias>
+        <activity-alias android:name=".L_slate_daily" android:targetActivity=".MainActivity" android:exported="true" android:enabled="false" android:label="@string/label_daily" android:icon="@mipmap/ic_launcher_slate" android:roundIcon="@mipmap/ic_launcher_slate">
+            <intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter>
+            <intent-filter><action android:name="uk.jj.torusapps.TORUS_APP"/></intent-filter>
+        </activity-alias>
+        <activity-alias android:name=".L_night_symptomdiary" android:targetActivity=".MainActivity" android:exported="true" android:enabled="false" android:label="@string/label_symptomdiary" android:icon="@mipmap/ic_launcher_night" android:roundIcon="@mipmap/ic_launcher_night">
+            <intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter>
+            <intent-filter><action android:name="uk.jj.torusapps.TORUS_APP"/></intent-filter>
+        </activity-alias>
+        <activity-alias android:name=".L_night_diary" android:targetActivity=".MainActivity" android:exported="true" android:enabled="false" android:label="@string/label_diary" android:icon="@mipmap/ic_launcher_night" android:roundIcon="@mipmap/ic_launcher_night">
+            <intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter>
+            <intent-filter><action android:name="uk.jj.torusapps.TORUS_APP"/></intent-filter>
+        </activity-alias>
+        <activity-alias android:name=".L_night_journal" android:targetActivity=".MainActivity" android:exported="true" android:enabled="false" android:label="@string/label_journal" android:icon="@mipmap/ic_launcher_night" android:roundIcon="@mipmap/ic_launcher_night">
+            <intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter>
+            <intent-filter><action android:name="uk.jj.torusapps.TORUS_APP"/></intent-filter>
+        </activity-alias>
+        <activity-alias android:name=".L_night_notes" android:targetActivity=".MainActivity" android:exported="true" android:enabled="false" android:label="@string/label_notes" android:icon="@mipmap/ic_launcher_night" android:roundIcon="@mipmap/ic_launcher_night">
+            <intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter>
+            <intent-filter><action android:name="uk.jj.torusapps.TORUS_APP"/></intent-filter>
+        </activity-alias>
+        <activity-alias android:name=".L_night_wellbeing" android:targetActivity=".MainActivity" android:exported="true" android:enabled="false" android:label="@string/label_wellbeing" android:icon="@mipmap/ic_launcher_night" android:roundIcon="@mipmap/ic_launcher_night">
+            <intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter>
+            <intent-filter><action android:name="uk.jj.torusapps.TORUS_APP"/></intent-filter>
+        </activity-alias>
+        <activity-alias android:name=".L_night_daily" android:targetActivity=".MainActivity" android:exported="true" android:enabled="false" android:label="@string/label_daily" android:icon="@mipmap/ic_launcher_night" android:roundIcon="@mipmap/ic_launcher_night">
+            <intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter>
+            <intent-filter><action android:name="uk.jj.torusapps.TORUS_APP"/></intent-filter>
+        </activity-alias>
+        <receiver android:name=".ReminderReceiver" android:exported="false"/>
+        <receiver android:name=".GoodDayReceiver" android:exported="false"/>
+        <!-- Sets reminders again after a restart, an update or a clock change. Only the system can send these. -->
+        <receiver android:name=".RestartReceiver" android:exported="false">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED"/><action android:name="android.intent.action.MY_PACKAGE_REPLACED"/>
+                <action android:name="android.intent.action.TIME_SET"/><action android:name="android.intent.action.TIMEZONE_CHANGED"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:name=".DayWidget" android:exported="false" android:label="@string/app_name">
+            <intent-filter><action android:name="android.appwidget.action.APPWIDGET_UPDATE"/></intent-filter>
+            <meta-data android:name="android.appwidget.provider" android:resource="@xml/widget_day_info"/>
+        </receiver>
+        <service android:name=".BackupJob" android:exported="false" android:permission="android.permission.BIND_JOB_SERVICE"/>
+        <!-- Lets the person hand a PDF they've made to an app they choose, and nothing else. -->
+        <provider android:name="androidx.core.content.FileProvider" android:authorities="${applicationId}.files" android:exported="false" android:grantUriPermissions="true">
+            <meta-data android:name="android.support.FILE_PROVIDER_PATHS" android:resource="@xml/shared_files"/>
+        </provider>
+    </application>
+</manifest>

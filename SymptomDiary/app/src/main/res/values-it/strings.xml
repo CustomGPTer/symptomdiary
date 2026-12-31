@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="label_diary">Diario</string>
+    <string name="label_journal">Quaderno</string>
+    <string name="label_notes">Note</string>
+    <string name="label_wellbeing">Benessere</string>
+    <string name="label_daily">Ogni giorno</string>
+    <string name="widget_log">Annota</string>
+    <string name="widget_good">Buona giornata</string>
+    <string name="widget_about">Le ultime due settimane come un’onda, con un pulsante per annotare. Non nomina mai un sintomo.</string>
+</resources>

@@ -1,0 +1,1011 @@
+headache	0	head	Headache	sore head, head pain, head hurts	forehead temple scalp
+migraine	0	head	Migraine	one-sided headache, sick headache	temple forehead
+migraine_aura	0	head	Migraine aura	zigzag lines, flashing lights before headache	eye
+tension_headache	0	head	Tension headache	tight band round head, stress headache	forehead temple
+cluster_headache	0	head	Cluster headache	pain round one eye, stabbing eye headache	eye temple
+sinus_headache	0	head	Sinus headache	face pressure, blocked sinuses headache	forehead cheek
+morning_headache	0	head	Morning headache	wake up with headache	forehead
+headache_when_lying_down	0	head	Headache when lying down	headache worse lying flat	scalp
+headache_when_standing_up	0	head	Headache when standing up	headache better lying down	scalp
+headache_after_exercise	0	head	Headache after exercise	exertion headache	scalp
+headache_when_coughing	0	head	Headache when coughing	headache when sneezing, bending down	scalp
+sudden_severe_headache	0	head	Sudden severe headache	thunderclap headache, worst headache ever	scalp
+pressure_in_the_head	0	head	Pressure in the head	heavy head, full head, tight head	forehead scalp
+throbbing_in_the_head	0	head	Throbbing in the head	pounding head	temple
+stabbing_head_pains	0	head	Stabbing head pains	ice pick headache, sharp head pains	temple scalp
+tender_scalp	0	head	Tender scalp	sore scalp, hurts to brush hair	scalp
+head_feels_heavy	0	head	Head feels heavy	can't hold head up	scalp
+brain_zaps	0	head	Brain zaps	electric shocks in head, head zaps	scalp
+facial_pain	0	head	Facial pain	sore face, face ache	cheek jaw
+facial_numbness	0	head	Facial numbness	numb face, dead face	cheek
+facial_tingling	0	head	Facial tingling	pins and needles in face	cheek
+facial_swelling	0	head	Facial swelling	puffy face, swollen face	cheek
+facial_flushing	0	head	Facial flushing	red face, hot face, blushing	cheek
+facial_twitching	0	head	Facial twitching	face tic, cheek twitch	cheek
+drooping_on_one_side_of_the_face	0	head	Drooping on one side of the face	face droop, lopsided smile	cheek mouth
+jaw_pain	0	head	Jaw pain	sore jaw, jaw ache	jaw
+jaw_clenching	0	head	Jaw clenching	clenched teeth, tight jaw	jaw
+jaw_clicking	0	head	Jaw clicking	popping jaw, TMJ	jaw
+jaw_stiffness	0	head	Jaw stiffness	can't open mouth wide, lockjaw	jaw
+pain_when_chewing	0	head	Pain when chewing	jaw tired when eating	jaw
+sinus_pressure	0	head	Sinus pressure	pressure behind eyes, blocked sinuses	forehead cheek
+lump_on_the_head	0	head	Lump on the head	bump on head	scalp
+head_sweating	0	head	Head sweating	sweaty head	scalp forehead
+head_tremor	0	head	Head tremor	shaky head, nodding head	scalp
+headache_behind_the_eyes	0	head	Headache behind the eyes	pain behind eye	eye forehead
+headache_at_the_back_of_the_head	0	head	Headache at the back of the head	base of skull pain	scalp neck
+headache_on_one_side	0	head	Headache on one side	half my head hurts	temple
+headache_after_painkillers	0	head	Headache after painkillers	rebound headache, medication overuse	scalp
+headache_from_screens	0	head	Headache from screens	computer headache	forehead eye
+hunger_headache	0	head	Hunger headache	headache when not eaten	forehead
+weather_headache	0	head	Weather headache	headache before a storm	forehead
+dehydration_headache	0	head	Dehydration headache	headache from not drinking	forehead
+head_pressure_when_bending_down	0	head	Head pressure when bending down	head throbs bending	forehead
+tender_temples	0	head	Tender temples	sore temples	temple
+eye_pain	1	eye	Eye pain	sore eye, eye hurts	eye
+dry_eyes	1	eye	Dry eyes	gritty eyes, scratchy eyes	eye
+watery_eyes	1	eye	Watery eyes	streaming eyes, runny eyes	eye
+itchy_eyes	1	eye	Itchy eyes	rubbing eyes	eye
+red_eyes	1	eye	Red eyes	bloodshot eyes, pink eye	eye
+swollen_eyelids	1	eye	Swollen eyelids	puffy eyes	eye
+eyelid_twitching	1	eye	Eyelid twitching	eye twitch, flickering eyelid	eye
+drooping_eyelid	1	eye	Drooping eyelid	heavy eyelid	eye
+sticky_eyes	1	eye	Sticky eyes	eye discharge, crusty eyes, gunky eyes	eye
+stye	1	eye	Stye	lump on eyelid	eye
+burning_eyes	1	eye	Burning eyes	stinging eyes	eye
+tired_eyes	1	eye	Tired eyes	eye strain, aching eyes	eye
+blurred_vision	1	eye	Blurred vision	fuzzy sight, can't focus	eye
+double_vision	1	eye	Double vision	seeing two of things	eye
+sensitivity_to_light	1	eye	Sensitivity to light	bright light hurts, photophobia	eye
+flashes_of_light	1	eye	Flashes of light	sparks in vision	eye
+floaters	1	eye	Floaters	spots in vision, black dots	eye
+sudden_loss_of_vision	1	eye	Sudden loss of vision	sudden blindness, sight gone	eye
+loss_of_side_vision	1	eye	Loss of side vision	tunnel vision	eye
+poor_night_vision	1	eye	Poor night vision	can't see in the dark	eye
+halos_around_lights	1	eye	Halos around lights	rings round lights	eye
+zigzag_lines_in_vision	1	eye	Zigzag lines in vision	shimmering, aura	eye
+blind_spot	1	eye	Blind spot	patch missing in vision	eye
+visual_snow	1	eye	Visual snow	static in vision, grainy sight	eye
+trouble_focusing_the_eyes	1	eye	Trouble focusing the eyes	eyes won't focus	eye
+pressure_behind_the_eyes	1	eye	Pressure behind the eyes	eyes feel tight	eye
+something_in_the_eye_feeling	1	eye	Something in the eye feeling	foreign body feeling	eye
+dark_circles_under_the_eyes	1	eye	Dark circles under the eyes	bags under eyes	eye
+yellowing_of_the_eyes	1	eye	Yellowing of the eyes	yellow eyes, jaundice	eye
+pain_when_moving_the_eyes	1	eye	Pain when moving the eyes	sore eye movement	eye
+colours_look_faded	1	eye	Colours look faded	washed-out colours	eye
+pupils_different_sizes	1	eye	Pupils different sizes	uneven pupils	eye
+blinking_more_than_usual	1	eye	Blinking more than usual	can't stop blinking	eye
+eyelid_eczema	1	skin	Eyelid eczema	dry flaky eyelids	eye
+crusty_eyelashes	1	eye	Crusty eyelashes	blepharitis	eye
+squinting	1	eye	Squinting	screwing up eyes	eye
+eyes_jumping_or_shaking	1	eye	Eyes jumping or shaking	nystagmus, wobbly eyes	eye
+lazy_or_turning_eye	1	eye	Lazy or turning eye	squint, eye drifts	eye
+bulging_eyes	1	eye	Bulging eyes	eyes sticking out	eye
+burst_blood_vessel_in_the_eye	1	bleed	Burst blood vessel in the eye	red patch on white of eye	eye
+contact_lens_discomfort	1	eye	Contact lens discomfort	lenses hurt	eye
+earache	2	ear	Earache	ear pain, sore ear	ear
+ringing_in_the_ears	2	ear	Ringing in the ears	tinnitus, buzzing ears, hissing	ear
+pulsing_sound_in_the_ear	2	ear	Pulsing sound in the ear	whooshing, heartbeat in ear	ear
+blocked_ear	2	ear	Blocked ear	full ear, plugged ear	ear
+hearing_loss	2	ear	Hearing loss	going deaf, can't hear well	ear
+sudden_hearing_loss	2	ear	Sudden hearing loss	suddenly deaf	ear
+muffled_hearing	2	ear	Muffled hearing	underwater hearing	ear
+sensitivity_to_sound	2	ear	Sensitivity to sound	noise hurts, hyperacusis	ear
+itchy_ears	2	ear	Itchy ears	itching inside ear	ear
+ear_discharge	2	ear	Ear discharge	runny ear, fluid from ear	ear
+bleeding_from_the_ear	2	bleed	Bleeding from the ear	blood in ear	ear
+popping_ears	2	ear	Popping ears	clicking ears	ear
+pressure_in_the_ears	2	ear	Pressure in the ears	ear pressure	ear
+trouble_hearing_in_noisy_places	2	ear	Trouble hearing in noisy places	can't follow conversation	ear
+hot_ears	2	ear	Hot ears	burning ears, red ears	ear
+swollen_ear	2	ear	Swollen ear	puffy ear	ear
+too_much_earwax	2	ear	Too much earwax	waxy ears	ear
+ear_fluttering	2	ear	Ear fluttering	clicking inside ear, spasm in ear	ear
+ear_pain_when_flying	2	ear	Ear pain when flying	ears hurt on plane	ear
+hearing_your_own_voice_loudly	2	ear	Hearing your own voice loudly	echo in head	ear
+sore_outer_ear	2	ear	Sore outer ear	ear hurts to lie on	ear
+blocked_nose	3	nose	Blocked nose	stuffy nose, bunged up, congested	nose
+runny_nose	3	nose	Runny nose	streaming nose	nose
+sneezing	3	nose	Sneezing	can't stop sneezing	nose
+itchy_nose	3	nose	Itchy nose	tickly nose	nose
+nosebleed	3	bleed	Nosebleed	bleeding nose	nose
+dry_nose	3	nose	Dry nose	crusty nose	nose
+post_nasal_drip	3	nose	Post-nasal drip	mucus down throat, phlegm at back of throat	nose throat
+thick_or_coloured_mucus	3	nose	Thick or coloured mucus	green snot, yellow snot	nose
+loss_of_smell	3	nose	Loss of smell	can't smell	nose
+smell_changes	3	nose	Smell changes	things smell wrong, phantom smells	nose
+sensitivity_to_smells	3	nose	Sensitivity to smells	smells make me sick	nose
+snoring	3	nose	Snoring	loud breathing at night	nose throat
+sore_throat	3	throat	Sore throat	throat hurts, scratchy throat	throat
+dry_throat	3	throat	Dry throat	parched throat	throat
+itchy_throat	3	throat	Itchy throat	tickly throat	throat
+burning_throat	3	throat	Burning throat	acid in throat	throat
+swollen_throat	3	throat	Swollen throat	throat closing, tight throat	throat
+lump_in_the_throat_feeling	3	throat	Lump in the throat feeling	something stuck in throat, globus	throat
+difficulty_swallowing	3	throat	Difficulty swallowing	food sticks, can't swallow	throat
+painful_swallowing	3	throat	Painful swallowing	hurts to swallow	throat
+choking_on_food_or_drink	3	throat	Choking on food or drink	goes down the wrong way	throat
+hoarse_voice	3	throat	Hoarse voice	lost voice, croaky, husky	throat
+voice_changes	3	throat	Voice changes	voice sounds different	throat
+clearing_the_throat_a_lot	3	throat	Clearing the throat a lot	ahem, throat clearing	throat
+swollen_tonsils	3	throat	Swollen tonsils	big tonsils, tonsillitis	throat
+white_spots_on_the_tonsils	3	throat	White spots on the tonsils	pus on tonsils, tonsil stones	throat
+swollen_glands_in_the_neck	3	throat	Swollen glands in the neck	lumps in neck, lymph nodes	neck throat
+hiccups	3	throat	Hiccups	hiccoughs	throat chest
+crusts_in_the_nose	3	nose	Crusts in the nose	scabs in nose	nose
+sinus_pain	3	nose	Sinus pain	sore sinuses	cheek forehead
+tonsil_stones	3	throat	Tonsil stones	white lumps from tonsils	throat
+voice_tires_easily	3	throat	Voice tires easily	voice gives out	throat
+tight_feeling_in_the_throat	3	throat	Tight feeling in the throat	throat tightness	throat
+food_coming_back_up	3	throat	Food coming back up	food returns, regurgitating	throat
+toothache	4	mouth	Toothache	sore tooth, tooth pain	mouth jaw
+sensitive_teeth	4	mouth	Sensitive teeth	teeth hurt with cold	mouth
+bleeding_gums	4	bleed	Bleeding gums	blood when brushing teeth	mouth
+sore_gums	4	mouth	Sore gums	swollen gums, gum pain	mouth
+gum_abscess	4	mouth	Gum abscess	pus in gum, swollen lump on gum	mouth
+loose_tooth	4	mouth	Loose tooth	wobbly tooth	mouth
+teeth_grinding	4	mouth	Teeth grinding	bruxism	mouth jaw
+mouth_ulcers	4	mouth	Mouth ulcers	sore spots in mouth, canker sores	mouth
+dry_mouth	4	mouth	Dry mouth	cotton mouth, no spit	mouth
+too_much_saliva	4	mouth	Too much saliva	dribbling, drooling	mouth
+burning_mouth	4	mouth	Burning mouth	scalded tongue feeling	mouth
+sore_tongue	4	mouth	Sore tongue	tongue hurts	mouth
+swollen_tongue	4	mouth	Swollen tongue	thick tongue	mouth
+coated_tongue	4	mouth	Coated tongue	white tongue	mouth
+tingling_lips_or_mouth	4	mouth	Tingling lips or mouth	lips tingle	mouth
+numb_lips_or_mouth	4	mouth	Numb lips or mouth	numb tongue	mouth
+swollen_lips	4	mouth	Swollen lips	fat lip, puffy lips	mouth
+cracked_lips	4	mouth	Cracked lips	dry lips, chapped lips	mouth
+sore_corners_of_the_mouth	4	mouth	Sore corners of the mouth	cracked mouth corners	mouth
+cold_sore	4	mouth	Cold sore	fever blister	mouth
+white_patches_in_the_mouth	4	mouth	White patches in the mouth	oral thrush	mouth
+bad_breath	4	mouth	Bad breath	smelly breath, halitosis	mouth
+metallic_taste	4	mouth	Metallic taste	taste of metal, taste of blood	mouth
+loss_of_taste	4	mouth	Loss of taste	can't taste	mouth
+taste_changes	4	mouth	Taste changes	food tastes wrong	mouth
+lump_in_the_mouth	4	mouth	Lump in the mouth	lump on tongue	mouth
+broken_or_chipped_tooth	4	mouth	Broken or chipped tooth	cracked tooth	mouth
+pain_after_dental_work	4	mouth	Pain after dental work	sore after dentist	mouth jaw
+denture_soreness	4	mouth	Denture soreness	dentures rub	mouth
+braces_pain	4	mouth	Braces pain	sore from braces	mouth
+receding_gums	4	mouth	Receding gums	gums shrinking	mouth
+swollen_salivary_gland	4	swell	Swollen salivary gland	lump under jaw when eating	jaw
+biting_the_cheek_or_tongue	4	mouth	Biting the cheek or tongue	keep biting tongue	mouth
+shortness_of_breath	5	breath	Shortness of breath	breathless, out of breath, can't breathe	chest
+breathless_when_lying_down	5	breath	Breathless when lying down	need extra pillows	chest
+breathless_with_activity	5	breath	Breathless with activity	puffed out on stairs	chest
+waking_up_breathless	5	breath	Waking up breathless	gasping at night	chest
+severe_difficulty_breathing	5	breath	Severe difficulty breathing	can't get words out, gasping, fighting for breath	chest
+wheezing	5	breath	Wheezing	whistling chest, wheezy	chest
+fast_breathing	5	breath	Fast breathing	breathing quickly, hyperventilating	chest
+shallow_breathing	5	breath	Shallow breathing	can't take a deep breath	chest
+air_hunger	5	breath	Air hunger	can't get enough air	chest
+noisy_breathing	5	breath	Noisy breathing	rattly breathing, stridor	chest throat
+pauses_in_breathing_during_sleep	5	breath	Pauses in breathing during sleep	sleep apnoea, stop breathing at night	chest throat
+frequent_sighing	5	breath	Frequent sighing	sighing a lot	chest
+frequent_yawning	5	breath	Frequent yawning	yawning a lot	mouth
+dry_cough	5	cough	Dry cough	tickly cough, hacking cough	chest throat
+chesty_cough	5	cough	Chesty cough	wet cough, productive cough	chest
+coughing_up_phlegm	5	cough	Coughing up phlegm	bringing up mucus, sputum	chest
+coughing_up_blood	5	cough	Coughing up blood	blood in phlegm	chest
+cough_at_night	5	cough	Cough at night	night cough	chest throat
+coughing_fits	5	cough	Coughing fits	can't stop coughing	chest throat
+cough_after_eating	5	cough	Cough after eating	cough after meals	chest throat
+barking_cough	5	cough	Barking cough	croup, seal cough	chest throat
+chest_tightness	5	breath	Chest tightness	tight chest, band round chest	chest
+chest_pain	5	pain	Chest pain	sore chest, pain in chest	chest
+chest_pain_when_breathing_in	5	pain	Chest pain when breathing in	sharp chest pain, pleurisy	chest
+chest_pain_with_exercise	5	pain	Chest pain with exercise	angina, chest pain walking	chest
+rib_pain	5	pain	Rib pain	sore ribs	chest side
+chest_congestion	5	breath	Chest congestion	mucus on chest	chest
+chest_wall_tenderness	5	pain	Chest wall tenderness	chest sore to touch	chest
+breast_pain	5	pain	Breast pain	sore breasts, tender boobs	chest
+breast_lump	5	swell	Breast lump	lump in breast	chest
+nipple_discharge	5	breath	Nipple discharge	leaking nipple	chest
+nipple_pain	5	pain	Nipple pain	sore nipples	chest
+breast_skin_changes	5	skin	Breast skin changes	dimpled breast skin	chest
+breast_swelling	5	swell	Breast swelling	swollen breasts	chest
+breathless_when_talking	5	breath	Breathless when talking	run out of breath talking	chest
+breathless_when_bending	5	breath	Breathless when bending	can't bend for breath	chest
+chest_rattling	5	breath	Chest rattling	crackly chest	chest
+cough_with_cold_air	5	cough	Cough with cold air	cold air makes me cough	chest throat
+cough_after_a_cold	5	cough	Cough after a cold	lingering cough	chest throat
+cough_with_exercise	5	cough	Cough with exercise	cough after running	chest
+palpitations	6	heart	Palpitations	heart fluttering, pounding heart, racing heart	chest
+fast_heartbeat	6	heart	Fast heartbeat	heart racing	chest
+slow_heartbeat	6	heart	Slow heartbeat	slow pulse	chest
+irregular_heartbeat	6	heart	Irregular heartbeat	heart skips, uneven pulse	chest
+skipped_heartbeats	6	heart	Skipped heartbeats	missed beats, extra beats	chest
+heart_racing_when_standing_up	6	heart	Heart racing when standing up	POTS, standing makes heart race	chest
+feeling_your_heartbeat_in_your_ears	6	heart	Feeling your heartbeat in your ears	thumping in ears	ear
+high_blood_pressure_symptoms	6	heart	High blood pressure symptoms	blood pressure up	whole
+low_blood_pressure_symptoms	6	heart	Low blood pressure symptoms	blood pressure drop	whole
+fainting	6	dizzy	Fainting	passing out, blacking out, collapse	whole
+feeling_faint	6	dizzy	Feeling faint	about to pass out, going to faint	whole
+cold_hands	6	heart	Cold hands	freezing hands	hand
+cold_feet	6	heart	Cold feet	freezing feet	foot
+fingers_changing_colour	6	heart	Fingers changing colour	white fingers, blue fingers, Raynaud's	hand
+toes_changing_colour	6	heart	Toes changing colour	white toes, blue toes	foot
+blue_or_grey_lips	6	heart	Blue or grey lips	blue lips, cyanosis	mouth
+swollen_ankles	6	swell	Swollen ankles	puffy ankles, fluid	ankle
+varicose_veins	6	heart	Varicose veins	bulging veins	calf thigh
+leg_pain_when_walking	6	pain	Leg pain when walking	calf pain walking, claudication	calf
+swelling_and_pain_in_one_leg	6	swell	Swelling and pain in one leg	one swollen leg, clot worry	calf thigh
+heavy_legs	6	heart	Heavy legs	tired legs, leaden legs	thigh calf
+pale_skin	6	skin	Pale skin	washed out, white as a sheet	whole
+blood_pooling_in_the_legs	6	heart	Blood pooling in the legs	purple legs, legs go red standing	calf foot
+stomach_ache	7	stomach	Stomach ache	tummy ache, belly pain, sore stomach	belly upperbelly
+stomach_cramps	7	stomach	Stomach cramps	gripes, cramping belly	belly lowerbelly
+pain_high_in_the_stomach	7	stomach	Pain high in the stomach	pain under breastbone	upperbelly
+pain_low_in_the_stomach	7	stomach	Pain low in the stomach	low tummy pain	lowerbelly
+pain_on_the_right_side_of_the_stomach	7	stomach	Pain on the right side of the stomach	right side tummy pain	belly lowerbelly
+pain_on_the_left_side_of_the_stomach	7	stomach	Pain on the left side of the stomach	left side tummy pain	belly lowerbelly
+severe_stomach_pain	7	stomach	Severe stomach pain	doubled over, worst tummy pain	belly
+stomach_pain_after_eating	7	stomach	Stomach pain after eating	pain after meals	upperbelly
+nausea	7	stomach	Nausea	feeling sick, queasy	upperbelly
+vomiting	7	stomach	Vomiting	being sick, throwing up, puking	upperbelly
+vomiting_blood	7	bleed	Vomiting blood	blood in sick, coffee ground vomit	upperbelly
+retching	7	stomach	Retching	dry heaving, gagging	upperbelly throat
+cant_stop_being_sick	7	stomach	Can't stop being sick	vomiting everything, can't keep fluids down	upperbelly
+morning_sickness	7	stomach	Morning sickness	pregnancy sickness	upperbelly
+travel_sickness	7	stomach	Travel sickness	car sick, motion sickness	upperbelly
+heartburn	7	stomach	Heartburn	acid reflux, burning chest	chest upperbelly
+indigestion	7	stomach	Indigestion	dyspepsia, upset stomach	upperbelly
+acid_coming_up	7	stomach	Acid coming up	reflux, sour taste, regurgitation	throat chest
+bloating	7	stomach	Bloating	bloated, swollen belly	belly
+trapped_wind	7	stomach	Trapped wind	gas pain	belly
+passing_wind_a_lot	7	stomach	Passing wind a lot	farting, gassy, flatulence	belly
+burping	7	stomach	Burping	belching	upperbelly
+stomach_rumbling	7	stomach	Stomach rumbling	gurgling belly, noisy stomach	belly
+feeling_full_quickly	7	stomach	Feeling full quickly	full after a few bites	upperbelly
+feeling_full_for_hours	7	stomach	Feeling full for hours	food sits in stomach	upperbelly
+loss_of_appetite	7	stomach	Loss of appetite	not hungry, off food	upperbelly
+increased_appetite	7	stomach	Increased appetite	always hungry	upperbelly
+cravings	7	stomach	Cravings	craving food, craving sugar	upperbelly
+excessive_thirst	7	stomach	Excessive thirst	always thirsty	mouth
+food_intolerance_reaction	7	stomach	Food intolerance reaction	food upset me	belly
+reaction_to_dairy	7	stomach	Reaction to dairy	milk upset me, lactose	belly
+reaction_to_gluten	7	stomach	Reaction to gluten	wheat upset me	belly
+hard_or_swollen_stomach	7	stomach	Hard or swollen stomach	stomach hard, distended	belly
+tender_stomach	7	stomach	Tender stomach	belly sore to touch	belly
+stomach_burning	7	stomach	Stomach burning	burning in stomach	upperbelly
+butterflies_in_the_stomach	7	stomach	Butterflies in the stomach	nervous tummy	upperbelly
+bulge_in_the_stomach_or_groin	7	swell	Bulge in the stomach or groin	hernia, lump in groin	belly groin
+pain_under_the_right_ribs	7	stomach	Pain under the right ribs	gallbladder pain	upperbelly side
+undigested_food_in_poo	7	bowel	Undigested food in poo	seeing food in poo	belly
+stomach_pain_when_hungry	7	stomach	Stomach pain when hungry	empty stomach pain	upperbelly
+nausea_after_eating	7	stomach	Nausea after eating	sick after meals	upperbelly
+nausea_in_the_morning	7	stomach	Nausea in the morning	queasy on waking	upperbelly
+nausea_from_pain	7	stomach	Nausea from pain	pain makes me feel sick	upperbelly
+trouble_with_fatty_food	7	stomach	Trouble with fatty food	greasy food upsets me	upperbelly
+trouble_with_spicy_food	7	stomach	Trouble with spicy food	spicy food upsets me	upperbelly
+bile_taste	7	stomach	Bile taste	bitter yellow sick	mouth upperbelly
+stomach_flutters	7	stomach	Stomach flutters	twitching in belly	belly
+stitch_when_exercising	7	stomach	Stitch when exercising	pain in side running	side
+diarrhoea	8	bowel	Diarrhoea	the runs, loose poo, watery poo	lowerbelly
+constipation	8	bowel	Constipation	can't poo, bunged up, blocked up	lowerbelly
+loose_stools	8	bowel	Loose stools	soft poo	lowerbelly
+hard_stools	8	bowel	Hard stools	pebbles, lumpy poo	lowerbelly
+going_more_often_than_usual	8	bowel	Going more often than usual	pooing a lot	lowerbelly
+bowel_urgency	8	bowel	Bowel urgency	have to go now, rushing to toilet	lowerbelly
+bowel_accidents	8	bowel	Bowel accidents	soiling, can't control poo, incontinence	buttock
+not_emptying_fully	8	bowel	Not emptying fully	still need to go	lowerbelly
+straining_on_the_toilet	8	bowel	Straining on the toilet	pushing hard	buttock
+blood_in_poo	8	bleed	Blood in poo	bleeding when pooing, red poo	buttock
+black_or_tarry_poo	8	bleed	Black or tarry poo	black stool	buttock
+bleeding_from_the_bottom	8	bleed	Bleeding from the bottom	rectal bleeding, blood on toilet paper	buttock
+mucus_in_poo	8	bowel	Mucus in poo	slimy poo	buttock
+pale_poo	8	bowel	Pale poo	clay-coloured poo	buttock
+greasy_or_floating_poo	8	bowel	Greasy or floating poo	fatty poo	buttock
+painful_bowel_movements	8	bowel	Painful bowel movements	hurts to poo	buttock
+pain_in_the_bottom	8	pain	Pain in the bottom	sore bum, rectal pain	buttock
+itchy_bottom	8	skin	Itchy bottom	itchy bum	buttock
+piles	8	bowel	Piles	haemorrhoids, lump at bottom	buttock
+change_in_bowel_habit	8	bowel	Change in bowel habit	toilet habits changed	lowerbelly
+alternating_diarrhoea_and_constipation	8	bowel	Alternating diarrhoea and constipation	up and down bowels, IBS	lowerbelly
+waking_up_to_poo	8	bowel	Waking up to poo	night-time diarrhoea	lowerbelly
+bowel_cramps	8	bowel	Bowel cramps	cramp before going	lowerbelly
+dumping_after_meals	8	bowel	Dumping after meals	rushing to toilet after eating	lowerbelly
+stoma_problems	8	bowel	Stoma problems	bag leaks, sore stoma	belly
+yellow_poo	8	bowel	Yellow poo	yellow stool	buttock
+green_poo	8	bowel	Green poo	green stool	buttock
+narrow_poo	8	bowel	Narrow poo	pencil thin stool	buttock
+tear_in_the_bottom	8	bowel	Tear in the bottom	anal fissure, sharp pain pooing	buttock
+prolapse_feeling_in_the_bottom	8	bowel	Prolapse feeling in the bottom	something coming down	buttock
+laxative_cramps	8	bowel	Laxative cramps	cramps after laxatives	lowerbelly
+needing_to_pee_often	9	urine	Needing to pee often	peeing a lot, frequent urination	lowerbelly
+needing_to_pee_at_night	9	urine	Needing to pee at night	up in the night to pee, nocturia	lowerbelly
+bladder_urgency	9	urine	Bladder urgency	desperate to pee	lowerbelly
+burning_when_peeing	9	urine	Burning when peeing	stinging pee, cystitis	genitals
+pain_when_peeing	9	urine	Pain when peeing	hurts to pee	genitals
+blood_in_pee	9	bleed	Blood in pee	red pee, pink urine	genitals
+cloudy_pee	9	urine	Cloudy pee	murky urine	genitals
+dark_pee	9	urine	Dark pee	brown urine	genitals
+strong_smelling_pee	9	urine	Strong-smelling pee	smelly urine	genitals
+foamy_pee	9	urine	Foamy pee	bubbly urine	genitals
+leaking_pee	9	urine	Leaking pee	wetting, incontinence	genitals
+leaking_when_coughing_or_laughing	9	urine	Leaking when coughing or laughing	stress incontinence	genitals
+trouble_starting_to_pee	9	urine	Trouble starting to pee	hesitancy, can't go	genitals
+weak_stream	9	urine	Weak stream	slow pee, dribbling	genitals
+cant_pee	9	urine	Can't pee	unable to pass urine, retention	lowerbelly
+bladder_not_emptying	9	urine	Bladder not emptying	still full after peeing	lowerbelly
+bladder_pain	9	pain	Bladder pain	sore bladder	lowerbelly
+bladder_pressure	9	urine	Bladder pressure	pressure low down	lowerbelly
+bladder_spasms	9	urine	Bladder spasms	bladder cramps	lowerbelly
+bedwetting	9	urine	Bedwetting	wet the bed	genitals
+peeing_less_than_usual	9	urine	Peeing less than usual	hardly peeing	lowerbelly
+kidney_pain	9	pain	Kidney pain	pain in side and back, loin pain	side lowerback
+catheter_problems	9	urine	Catheter problems	catheter blocked, catheter sore	genitals
+joint_pain	10	pain	Joint pain	achy joints, sore joints	whole
+pain_moving_from_joint_to_joint	10	pain	Pain moving from joint to joint	pain that moves around	whole
+muscle_aches	10	pain	Muscle aches	achy muscles, sore all over	whole
+muscle_soreness_after_activity	10	pain	Muscle soreness after activity	DOMS, stiff after exercise	whole
+widespread_pain	10	pain	Widespread pain	pain all over, hurts everywhere	whole
+aching_bones	10	pain	Aching bones	bone pain	whole
+morning_stiffness	10	move	Morning stiffness	stiff when I wake	whole
+stiffness_after_sitting	10	move	Stiffness after sitting	seizing up	whole
+muscle_tension	10	move	Muscle tension	tight muscles, tense	whole
+muscle_knots	10	pain	Muscle knots	trigger points	upperback shoulder
+muscle_weakness	10	weak	Muscle weakness	weak all over, no strength	whole
+muscle_wasting	10	weak	Muscle wasting	muscles shrinking	whole
+muscle_twitching	10	move	Muscle twitching	twitches, fasciculations	whole
+muscle_spasms	10	move	Muscle spasms	muscle jumps	whole
+joint_clicking	10	pain	Joint clicking	cracking joints, popping	whole
+joint_locking	10	move	Joint locking	joint gets stuck	knee finger
+joint_giving_way	10	weak	Joint giving way	knee buckles	knee ankle
+joint_dislocation	10	pain	Joint dislocation	popped out, subluxation	shoulder knee
+joint_feels_hot	10	pain	Joint feels hot	warm joint	knee ankle wrist
+red_joints	10	pain	Red joints	joint gone red	knee toe finger
+loose_or_bendy_joints	10	pain	Loose or bendy joints	hypermobile	whole
+growing_pains	10	pain	Growing pains	child's leg pains	thigh calf
+sharp_pain_down_the_leg	10	nerve	Sharp pain down the leg	sciatica, shooting leg pain	buttock thigh calf
+pain_worse_at_night	10	pain	Pain worse at night	pain wakes me	whole
+tender_points	10	pain	Tender points	sore when pressed	whole
+pain_after_an_injury	10	pain	Pain after an injury	sprain, strain	whole
+pain_at_a_surgery_scar	10	pain	Pain at a surgery scar	scar pain, wound pain	whole
+tight_hamstrings	10	move	Tight hamstrings	tight back of legs	thigh
+gout_attack	10	pain	Gout attack	big toe pain, hot swollen toe	toe
+frozen_shoulder	10	move	Frozen shoulder	can't lift arm	shoulder
+tennis_elbow	10	pain	Tennis elbow	sore outer elbow	elbow
+trigger_finger	10	move	Trigger finger	finger catches	finger
+weak_grip	10	weak	Weak grip	dropping things, can't open jars	hand
+swollen_joints	10	swell	Swollen joints	puffy joints	knee ankle finger
+flat_feet_pain	10	pain	Flat feet pain	fallen arches	foot
+bunion_pain	10	pain	Bunion pain	big toe joint	toe
+sore_muscles_between_the_ribs	10	pain	Sore muscles between the ribs	intercostal pain	chest side
+pain_in_both_shoulders_and_hips	10	pain	Pain in both shoulders and hips	polymyalgia, can't raise arms	shoulder hip
+hand_pain_when_gripping	10	pain	Hand pain when gripping	hurts to hold	hand
+base_of_thumb_pain	10	pain	Base of thumb pain	sore thumb joint	hand
+rotator_cuff_pain	10	pain	Rotator cuff pain	shoulder hurts reaching	shoulder
+golfers_elbow	10	pain	Golfer's elbow	sore inner elbow	elbow
+outer_hip_pain	10	pain	Outer hip pain	sore lying on side, bursitis	hip
+kneecap_pain	10	pain	Kneecap pain	sore front of knee, stairs hurt	knee
+rolled_ankle	10	pain	Rolled ankle	twisted ankle	ankle
+repetitive_strain	10	pain	Repetitive strain	RSI, typing pain	wrist forearm
+joint_pain_in_cold_weather	10	pain	Joint pain in cold weather	cold makes joints ache	whole
+pain_after_sitting_still	10	pain	Pain after sitting still	pain when I first move	whole
+stiff_neck_with_fever	11	pain	Stiff neck with fever	stiff neck and temperature	neck
+neck_cramp	11	pain	Neck cramp	crick in neck	neck
+neck_cracking	11	pain	Neck cracking	crunchy neck	neck
+whiplash_pain	11	pain	Whiplash pain	neck after car crash	neck
+pain_between_the_shoulder_blades	11	pain	Pain between the shoulder blades	upper back knot	upperback
+back_spasm	11	move	Back spasm	back has gone	lowerback
+back_stiffness	11	move	Back stiffness	stiff back	lowerback upperback
+tailbone_pain	11	pain	Tailbone pain	coccyx pain, sore sitting	buttock lowerback
+pain_when_bending	11	pain	Pain when bending	hurts to bend	lowerback
+pain_when_sitting	11	pain	Pain when sitting	hurts to sit	lowerback buttock
+pain_when_standing_for_long	11	pain	Pain when standing for long	hurts to stand	lowerback
+numbness_around_the_genitals_or_bottom	11	nerve	Numbness around the genitals or bottom	saddle numbness, numb between the legs	genitals buttock
+back_pain_with_leg_weakness	11	weak	Back pain with leg weakness	weak legs and back pain	lowerback thigh
+pins_and_needles	12	nerve	Pins and needles	tingling, prickling	hand foot
+numbness	12	nerve	Numbness	no feeling, gone dead	hand foot
+burning_feeling	12	nerve	Burning feeling	burning skin, nerve burning	foot hand
+electric_shock_feelings	12	nerve	Electric shock feelings	zaps, shooting nerve pain	whole
+shooting_pain	12	nerve	Shooting pain	nerve pain, stabbing nerve	whole
+skin_sensitive_to_touch	12	nerve	Skin sensitive to touch	clothes hurt, allodynia	whole
+crawling_feeling_on_the_skin	12	nerve	Crawling feeling on the skin	formication, bugs on skin	whole
+buzzing_or_vibrating_feeling	12	nerve	Buzzing or vibrating feeling	internal vibration	whole
+restless_legs	12	nerve	Restless legs	can't keep legs still	calf thigh
+loss_of_feeling_in_the_feet	12	nerve	Loss of feeling in the feet	can't feel feet	foot
+hot_or_cold_feelings_that_arent_real	12	nerve	Hot or cold feelings that aren't real	skin feels wet	whole
+tight_band_feeling_round_the_body	12	nerve	Tight band feeling round the body	MS hug	chest upperbelly
+pain_in_a_missing_limb	12	nerve	Pain in a missing limb	phantom pain	whole
+sensory_overload	12	nerve	Sensory overload	too much noise and light, overstimulated	whole
+numbness_on_one_side_of_the_body	12	nerve	Numbness on one side of the body	one side numb	whole
+reduced_sense_of_touch	12	nerve	Reduced sense of touch	can't feel textures	hand
+heat_sensitivity	12	nerve	Heat sensitivity	heat makes me worse	whole
+cold_sensitivity	12	nerve	Cold sensitivity	cold makes me worse	whole
+itch_without_a_rash	12	nerve	Itch without a rash	nerve itch	whole
+pressure_or_squeezing_feeling	12	nerve	Pressure or squeezing feeling	being squeezed	whole
+wet_or_trickling_feeling	12	nerve	Wet or trickling feeling	water running down leg	shin
+pain_when_you_bend_your_neck	12	nerve	Pain when you bend your neck	shock down spine, Lhermitte's	neck
+tingling_round_the_mouth_and_fingers	12	nerve	Tingling round the mouth and fingers	tingly when panicking	mouth finger
+numb_patch_of_skin	12	nerve	Numb patch of skin	numb area	thigh
+trouble_telling_hot_from_cold	12	nerve	Trouble telling hot from cold	can't feel temperature	hand foot
+dizziness	13	dizzy	Dizziness	dizzy, woozy	whole
+spinning_feeling	13	dizzy	Spinning feeling	vertigo, room spinning	whole
+light_headed	13	dizzy	Light-headed	floaty head	whole
+dizzy_when_standing_up	13	dizzy	Dizzy when standing up	head rush	whole
+dizzy_when_turning_the_head	13	dizzy	Dizzy when turning the head	dizzy rolling over	whole
+unsteady_on_your_feet	13	dizzy	Unsteady on your feet	off balance, wobbly	foot
+falling_over	13	dizzy	Falling over	falls, tripped	whole
+tremor	13	move	Tremor	shaking, shaky hands	hand
+shakiness_inside	13	move	Shakiness inside	internal tremor	whole
+clumsiness	13	move	Clumsiness	dropping things, bumping into things	hand
+poor_coordination	13	move	Poor coordination	uncoordinated	whole
+slow_movements	13	move	Slow movements	everything is slow	whole
+freezing_when_walking	13	move	Freezing when walking	feet stuck to floor	foot
+trouble_walking	13	move	Trouble walking	limping, walking hard	foot
+weak_legs	13	weak	Weak legs	legs like jelly	thigh calf
+sudden_weakness_on_one_side	13	weak	Sudden weakness on one side	one side gone weak, can't lift arm	whole
+weakness_in_one_arm	13	weak	Weakness in one arm	weak arm	upperarm
+tics	13	move	Tics	can't stop blinking, involuntary movements	whole
+jerking_movements	13	move	Jerking movements	sudden jerks, myoclonus	whole
+seizure	13	move	Seizure	fit, convulsion	whole
+absence_seizure	13	move	Absence seizure	blank spells, zoning out	whole
+aura_before_a_seizure	13	move	Aura before a seizure	warning feeling	whole
+recovery_after_a_seizure	13	move	Recovery after a seizure	postictal, groggy after fit	whole
+muscle_stiffness_or_spasticity	13	move	Muscle stiffness or spasticity	tight rigid muscles	whole
+sudden_collapse_without_fainting	13	move	Sudden collapse without fainting	drop attack, cataplexy	whole
+restlessness	13	move	Restlessness	can't sit still, fidgety	whole
+paralysis	13	move	Paralysis	can't move part of body	whole
+changes_in_handwriting	13	move	Changes in handwriting	writing got smaller	hand
+trouble_with_stairs	13	move	Trouble with stairs	stairs are hard	thigh knee
+difficulty_getting_out_of_a_chair	13	weak	Difficulty getting out of a chair	hard to stand up	thigh
+swaying_feeling	13	dizzy	Swaying feeling	on a boat feeling	whole
+bumping_into_door_frames	13	move	Bumping into door frames	misjudge doorways	whole
+shuffling_steps	13	move	Shuffling steps	small steps, dragging feet	foot
+shaky_legs	13	move	Shaky legs	legs tremble	thigh calf
+slow_reactions	13	move	Slow reactions	slow to respond	whole
+rash	14	skin	Rash	red spots, skin rash	whole
+rash_that_doesnt_fade_under_a_glass	14	skin	Rash that doesn't fade under a glass	meningitis rash, purple spots	whole
+itching	14	skin	Itching	itchy skin, scratching	whole
+hives	14	skin	Hives	welts, nettle rash, urticaria	whole
+dry_skin	14	skin	Dry skin	flaky skin, tight skin	whole
+eczema_flare	14	skin	Eczema flare	dermatitis, sore itchy patches	whole
+psoriasis_flare	14	skin	Psoriasis flare	scaly patches, plaques	elbow knee scalp
+spots	14	skin	Spots	acne, pimples, zits	cheek upperback
+painful_spots_under_the_skin	14	skin	Painful spots under the skin	cystic acne	jaw cheek
+boils	14	skin	Boils	abscess, pus lump	whole
+blisters	14	skin	Blisters	fluid bumps	hand foot
+butterfly_rash_on_the_face	14	skin	Butterfly rash on the face	lupus rash, red cheeks and nose	cheek nose
+rosacea_flare	14	skin	Rosacea flare	red cheeks, burning face	cheek nose
+ring_shaped_rash	14	skin	Ring-shaped rash	ringworm, bullseye rash	whole
+heat_rash	14	skin	Heat rash	prickly heat	whole
+sunburn	14	skin	Sunburn	burnt by sun	whole
+sun_sensitive_skin	14	skin	Sun-sensitive skin	sun brings me out in a rash	whole
+peeling_skin	14	skin	Peeling skin	skin coming off	hand foot
+cracked_skin	14	skin	Cracked skin	split skin, fissures	hand heel
+weeping_or_oozing_skin	14	skin	Weeping or oozing skin	wet rash	whole
+crusty_skin	14	skin	Crusty skin	scabs, impetigo	whole
+bruising_easily	14	bleed	Bruising easily	bruises, black and blue	whole
+unexplained_bruises	14	bleed	Unexplained bruises	bruises from nowhere	whole
+tiny_red_or_purple_dots	14	bleed	Tiny red or purple dots	petechiae	whole
+slow_healing_cuts	14	skin	Slow-healing cuts	wound won't heal	whole
+wound_or_sore	14	skin	Wound or sore	open sore, ulcer	whole
+leg_ulcer	14	skin	Leg ulcer	sore on leg	shin ankle
+pressure_sore	14	skin	Pressure sore	bedsore	buttock heel
+infected_wound	14	skin	Infected wound	pus, hot red skin	whole
+hot_red_spreading_skin	14	skin	Hot, red, spreading skin	cellulitis	shin
+yellow_skin	14	skin	Yellow skin	jaundice	whole
+blue_or_grey_skin	14	skin	Blue or grey skin	bluish skin	whole
+blotchy_skin	14	skin	Blotchy skin	mottled skin, marbled	whole
+darker_patches_of_skin	14	skin	Darker patches of skin	hyperpigmentation, melasma	cheek neck
+lighter_patches_of_skin	14	skin	Lighter patches of skin	vitiligo, white patches	whole
+new_or_changing_mole	14	skin	New or changing mole	mole looks different	whole
+skin_lump	14	skin	Skin lump	lump under skin, cyst	whole
+skin_tags	14	skin	Skin tags	little flaps of skin	neck
+warts	14	skin	Warts	verruca	hand foot
+athletes_foot	14	skin	Athlete's foot	itchy between toes	foot toe
+fungal_rash	14	skin	Fungal rash	sweat rash, thrush on skin	groin
+shingles	14	skin	Shingles	painful blister band	chest side
+insect_bites	14	skin	Insect bites	bitten, stings	whole
+tight_or_thickened_skin	14	skin	Tight or thickened skin	hard skin, scleroderma	hand
+oily_skin	14	skin	Oily skin	greasy face	forehead nose
+flushing	14	skin	Flushing	hot red skin, going red	cheek chest
+skin_burning_or_stinging	14	skin	Skin burning or stinging	sore skin	whole
+sweating_a_lot	14	temp	Sweating a lot	sweaty, hyperhidrosis	armpit whole
+body_odour	14	skin	Body odour	BO, smell	armpit
+stretch_marks	14	skin	Stretch marks	lines on skin	belly thigh
+goosebumps	14	skin	Goosebumps	hairs on end	whole
+swelling_under_the_skin	14	swell	Swelling under the skin	angioedema, puffy patches	whole
+lumps_in_the_armpit	14	swell	Lumps in the armpit	swollen glands armpit, hidradenitis	armpit
+ingrown_hair	14	skin	Ingrown hair	razor bumps	groin
+nappy_rash	14	skin	Nappy rash	sore bottom baby	buttock
+razor_burn	14	skin	Razor burn	sore after shaving	whole
+chafing	14	skin	Chafing	thighs rub, rubbed skin	thigh groin
+calluses_or_corns	14	skin	Calluses or corns	hard skin on feet	foot toe
+blackheads	14	skin	Blackheads	clogged pores	nose cheek
+milia	14	skin	Milia	tiny white bumps	cheek eye
+red_bumps_on_the_arms	14	skin	Red bumps on the arms	chicken skin, keratosis pilaris	upperarm
+contact_allergy_rash	14	skin	Contact allergy rash	reaction to nickel, reaction to cream	whole
+skin_picking	14	skin	Skin picking	can't stop picking	whole
+hair_loss	15	skin	Hair loss	thinning hair, bald patches	scalp
+hair_falling_out_in_clumps	15	skin	Hair falling out in clumps	hair in shower	scalp
+brittle_hair	15	skin	Brittle hair	hair snapping	scalp
+dry_or_coarse_hair	15	skin	Dry or coarse hair	frizzy, rough hair	scalp
+unwanted_hair_growth	15	skin	Unwanted hair growth	facial hair, hirsutism	cheek
+dandruff	15	skin	Dandruff	flaky scalp	scalp
+itchy_scalp	15	skin	Itchy scalp	scratching head	scalp
+greasy_hair	15	skin	Greasy hair	oily hair	scalp
+brittle_nails	15	skin	Brittle nails	splitting nails	finger toe
+ridged_nails	15	skin	Ridged nails	lines in nails	finger
+pitted_nails	15	skin	Pitted nails	dents in nails	finger
+discoloured_nails	15	skin	Discoloured nails	yellow nails, white nails	finger toe
+ingrown_toenail	15	skin	Ingrown toenail	sore toenail	toe
+nail_lifting	15	skin	Nail lifting	nail coming off	finger toe
+sore_around_the_nail	15	skin	Sore around the nail	nail infection, whitlow	finger toe
+loss_of_eyebrow_hair	15	skin	Loss of eyebrow hair	thin eyebrows	forehead
+fatigue	16	energy	Fatigue	exhausted, wiped out, no energy	whole
+tiredness	16	energy	Tiredness	sleepy, worn out	whole
+crash_after_activity	16	energy	Crash after activity	post-exertional malaise, payback	whole
+low_stamina	16	energy	Low stamina	run out of energy fast	whole
+afternoon_slump	16	energy	Afternoon slump	tired after lunch	whole
+tired_after_eating	16	energy	Tired after eating	food coma	whole
+tired_but_wired	16	energy	Tired but wired	exhausted but can't settle	whole
+feeling_generally_unwell	16	energy	Feeling generally unwell	under the weather, malaise, rough	whole
+fever	16	temp	Fever	high temperature, burning up	whole
+low_grade_fever	16	temp	Low-grade fever	slightly high temperature	whole
+chills	16	temp	Chills	shivering, cold inside	whole
+shivering	16	temp	Shivering	shaking with cold, rigors	whole
+night_sweats	16	temp	Night sweats	soaked sheets, sweating at night	whole
+cold_sweats	16	temp	Cold sweats	clammy	whole
+hot_flushes	16	temp	Hot flushes	hot flashes	whole
+feeling_cold_all_the_time	16	temp	Feeling cold all the time	always cold	whole
+feeling_too_hot	16	temp	Feeling too hot	overheating	whole
+trouble_controlling_temperature	16	temp	Trouble controlling temperature	hot then cold	whole
+flu_like_feeling	16	energy	Flu-like feeling	achy and shivery	whole
+weight_loss_without_trying	16	energy	Weight loss without trying	losing weight	whole
+weight_gain	16	energy	Weight gain	putting on weight	whole
+fluid_retention	16	swell	Fluid retention	water weight, puffy, bloated all over	ankle hand
+swollen_glands	16	swell	Swollen glands	swollen lymph nodes	neck armpit groin
+dehydration	16	energy	Dehydration	dried out, not drinking enough	whole
+low_blood_sugar_symptoms	16	energy	Low blood sugar symptoms	hypo, shaky and hungry	whole
+high_blood_sugar_symptoms	16	energy	High blood sugar symptoms	hyper, thirsty and tired	whole
+hangover	16	energy	Hangover	after drinking	whole
+withdrawal_symptoms	16	energy	Withdrawal symptoms	coming off a medicine	whole
+weakness_all_over	16	weak	Weakness all over	no strength	whole
+feeling_heavy	16	energy	Feeling heavy	lead weights, limbs heavy	whole
+slow_recovery_from_illness	16	energy	Slow recovery from illness	can't shake it off	whole
+getting_ill_often	16	energy	Getting ill often	always catching colds, infections	whole
+allergic_reaction	16	energy	Allergic reaction	allergy attack	whole
+severe_allergic_reaction	16	energy	Severe allergic reaction	anaphylaxis, throat closing	throat whole
+hay_fever	16	energy	Hay fever	pollen allergy	nose eye
+reaction_to_a_medicine	16	energy	Reaction to a medicine	side effect, drug reaction	whole
+side_effects_after_a_vaccine	16	energy	Side effects after a vaccine	jab reaction, sore arm	upperarm
+chemical_sensitivity	16	energy	Chemical sensitivity	perfume makes me ill	whole
+symptoms_after_eating	16	energy	Symptoms after eating	reaction to food	belly
+feeling_worse_in_the_heat	16	energy	Feeling worse in the heat	heat intolerance	whole
+feeling_worse_in_the_cold	16	energy	Feeling worse in the cold	cold intolerance	whole
+sensitive_to_weather_changes	16	energy	Sensitive to weather changes	pressure changes set me off	whole
+unusual_bleeding	16	bleed	Unusual bleeding	bleeding a lot	whole
+heavy_bleeding_that_wont_stop	16	bleed	Heavy bleeding that won't stop	can't stop bleeding	whole
+bleeding_for_longer_than_usual	16	bleed	Bleeding for longer than usual	slow to clot	whole
+flare_up	16	energy	Flare-up	everything at once, bad day	whole
+shaky_when_hungry	16	energy	Shaky when hungry	hangry, weak without food	whole
+tired_after_being_with_people	16	energy	Tired after being with people	social tiredness	whole
+tired_after_thinking_hard	16	energy	Tired after thinking hard	mental effort wipes me out	whole
+waking_up_with_aches	16	energy	Waking up with aches	stiff and sore on waking	whole
+puffy_on_waking	16	swell	Puffy on waking	swollen in morning	cheek hand
+trouble_falling_asleep	17	sleep	Trouble falling asleep	insomnia, can't get to sleep	whole
+waking_in_the_night	17	sleep	Waking in the night	broken sleep	whole
+waking_too_early	17	sleep	Waking too early	up at 4am	whole
+unrefreshing_sleep	17	sleep	Unrefreshing sleep	wake up tired	whole
+sleeping_too_much	17	sleep	Sleeping too much	oversleeping, hypersomnia	whole
+daytime_sleepiness	17	sleep	Daytime sleepiness	dozing off, nodding off	whole
+sudden_sleep_attacks	17	sleep	Sudden sleep attacks	narcolepsy	whole
+nightmares	17	sleep	Nightmares	bad dreams	whole
+vivid_dreams	17	sleep	Vivid dreams	intense dreams	whole
+night_terrors	17	sleep	Night terrors	screaming in sleep	whole
+sleep_paralysis	17	sleep	Sleep paralysis	awake but can't move	whole
+sleepwalking	17	sleep	Sleepwalking	walking in sleep	whole
+sleep_talking	17	sleep	Sleep talking	talking in sleep	whole
+acting_out_dreams	17	sleep	Acting out dreams	kicking in sleep	whole
+restless_sleep	17	sleep	Restless sleep	tossing and turning	whole
+jerking_awake	17	sleep	Jerking awake	hypnic jerk	whole
+pain_keeping_you_awake	17	sleep	Pain keeping you awake	can't sleep for pain	whole
+mind_racing_at_bedtime	17	sleep	Mind racing at bedtime	thoughts at night	whole
+trouble_getting_up	17	sleep	Trouble getting up	can't wake up, sleep inertia	whole
+body_clock_out_of_sync	17	sleep	Body clock out of sync	awake all night, jet lag	whole
+light_sleep	17	sleep	Light sleep	wake at every noise	whole
+hallucinations_when_falling_asleep	17	sleep	Hallucinations when falling asleep	seeing things at night	whole
+low_mood	18	mood	Low mood	sad, down, depressed	whole
+anxiety	18	mood	Anxiety	anxious, on edge, nervous	whole
+panic_attack	18	mood	Panic attack	panicking, sudden terror	chest
+worry	18	mood	Worry	worrying, can't stop worrying	whole
+irritability	18	mood	Irritability	short fuse, snappy, grumpy	whole
+anger	18	mood	Anger	rage, furious	whole
+mood_swings	18	mood	Mood swings	up and down	whole
+tearfulness	18	mood	Tearfulness	crying, weepy	whole
+feeling_numb	18	mood	Feeling numb	empty, no feelings	whole
+hopelessness	18	mood	Hopelessness	no hope	whole
+feeling_worthless	18	mood	Feeling worthless	not good enough	whole
+guilt	18	mood	Guilt	feeling guilty	whole
+loss_of_interest	18	mood	Loss of interest	can't enjoy things, anhedonia	whole
+low_motivation	18	mood	Low motivation	can't be bothered, can't start	whole
+stress	18	mood	Stress	stressed, under pressure	whole
+overwhelm	18	mood	Overwhelm	too much, can't cope	whole
+burnout	18	mood	Burnout	burnt out	whole
+loneliness	18	mood	Loneliness	lonely, isolated	whole
+grief	18	mood	Grief	missing someone, bereaved	whole
+feeling_on_edge	18	mood	Feeling on edge	tense, jumpy	whole
+startling_easily	18	mood	Startling easily	jumpy, hypervigilant	whole
+flashbacks	18	mood	Flashbacks	reliving things	whole
+intrusive_thoughts	18	mood	Intrusive thoughts	unwanted thoughts	whole
+compulsions	18	mood	Compulsions	checking, rituals, OCD	whole
+racing_thoughts	18	mood	Racing thoughts	mind won't stop	whole
+unusually_high_mood	18	mood	Unusually high mood	hyper, elated, manic	whole
+unusually_high_energy	18	mood	Unusually high energy	buzzing, wired	whole
+impulsive_behaviour	18	mood	Impulsive behaviour	acting without thinking	whole
+feeling_unreal	18	mood	Feeling unreal	detached, depersonalisation	whole
+world_feels_unreal	18	mood	World feels unreal	dreamlike, derealisation	whole
+paranoia	18	mood	Paranoia	suspicious, people against me	whole
+hearing_voices	18	mood	Hearing voices	hearing things others don't	whole
+seeing_things_others_dont	18	mood	Seeing things others don't	hallucinations	whole
+social_anxiety	18	mood	Social anxiety	scared of people, shy	whole
+health_anxiety	18	mood	Health anxiety	worried I'm ill	whole
+phobia	18	mood	Phobia	fear of something	whole
+avoiding_people	18	mood	Avoiding people	withdrawing, isolating	whole
+low_confidence	18	mood	Low confidence	insecure	whole
+emotional_outbursts	18	mood	Emotional outbursts	meltdown	whole
+shutdown	18	mood	Shutdown	going quiet, can't speak	whole
+rejection_sensitivity	18	mood	Rejection sensitivity	hurt by criticism	whole
+worry_about_food_or_weight	18	mood	Worry about food or weight	body image	whole
+urge_to_drink	18	mood	Urge to drink	alcohol craving	whole
+urge_to_smoke_or_vape	18	mood	Urge to smoke or vape	nicotine craving	whole
+urge_to_use_drugs	18	mood	Urge to use drugs	drug craving	whole
+urge_to_hurt_myself	18	mood	Urge to hurt myself	self-harm urge	whole
+thoughts_of_suicide	18	mood	Thoughts of suicide	suicidal, don't want to be here	whole
+premenstrual_mood_changes	18	mood	Premenstrual mood changes	PMS, PMDD	whole
+low_mood_after_having_a_baby	18	mood	Low mood after having a baby	postnatal depression, baby blues	whole
+feeling_flat	18	mood	Feeling flat	blah, meh	whole
+dread	18	mood	Dread	sense of doom	whole
+frustration	18	mood	Frustration	fed up	whole
+feeling_restless_inside	18	mood	Feeling restless inside	agitated	whole
+shame	18	mood	Shame	ashamed, embarrassed	whole
+boredom	18	mood	Boredom	under-stimulated	whole
+jealousy	18	mood	Jealousy	envious	whole
+homesickness	18	mood	Homesickness	missing home	whole
+brain_fog	19	think	Brain fog	foggy, fuzzy head, can't think	whole
+trouble_concentrating	19	think	Trouble concentrating	can't focus, distracted	whole
+forgetfulness	19	think	Forgetfulness	memory loss, forgetting things	whole
+trouble_finding_words	19	think	Trouble finding words	word on tip of tongue	whole
+slurred_speech	19	think	Slurred speech	mumbling, sounding drunk	mouth
+sudden_trouble_speaking	19	think	Sudden trouble speaking	can't get words out, can't talk	mouth
+stammering	19	think	Stammering	stuttering	mouth
+slow_thinking	19	think	Slow thinking	slowed down	whole
+confusion	19	think	Confusion	muddled, disorientated	whole
+sudden_confusion	19	think	Sudden confusion	suddenly not making sense	whole
+losing_track_of_time	19	think	Losing track of time	time blindness	whole
+trouble_making_decisions	19	think	Trouble making decisions	indecisive	whole
+trouble_following_conversations	19	think	Trouble following conversations	can't keep up	whole
+trouble_reading	19	think	Trouble reading	words swim, can't read	eye
+trouble_with_numbers	19	think	Trouble with numbers	can't add up	whole
+getting_lost	19	think	Getting lost	losing my way	whole
+zoning_out	19	think	Zoning out	daydreaming, blank	whole
+hyperfocus	19	think	Hyperfocus	can't stop a task	whole
+trouble_starting_tasks	19	think	Trouble starting tasks	executive dysfunction, stuck	whole
+mental_exhaustion	19	think	Mental exhaustion	brain tired	whole
+mixing_up_words	19	think	Mixing up words	saying wrong word	whole
+trouble_recognising_faces	19	think	Trouble recognising faces	don't know people	whole
+sensitive_to_screens	19	think	Sensitive to screens	screen tired, scrolling makes me ill	eye
+period_pain	20	period	Period pain	cramps, menstrual cramps	lowerbelly
+heavy_periods	20	bleed	Heavy periods	flooding, clots	lowerbelly
+light_periods	20	period	Light periods	barely bleeding	lowerbelly
+irregular_periods	20	period	Irregular periods	period late, unpredictable	lowerbelly
+missed_period	20	period	Missed period	no period	lowerbelly
+long_periods	20	bleed	Long periods	period won't stop	lowerbelly
+bleeding_between_periods	20	bleed	Bleeding between periods	spotting	lowerbelly
+bleeding_after_sex	20	bleed	Bleeding after sex	spotting after sex	genitals
+bleeding_after_the_menopause	20	bleed	Bleeding after the menopause	postmenopausal bleeding	genitals
+period_clots	20	bleed	Period clots	blood clots	lowerbelly
+ovulation_pain	20	period	Ovulation pain	mid-cycle pain	lowerbelly
+pms	20	period	PMS	premenstrual, before period	whole
+tender_breasts_before_a_period	20	period	Tender breasts before a period	sore boobs before period	chest
+pelvic_pain	20	pain	Pelvic pain	pain down below	lowerbelly groin
+pelvic_pressure	20	period	Pelvic pressure	heavy feeling below, prolapse	groin
+endometriosis_flare	20	period	Endometriosis flare	endo pain	lowerbelly
+ovary_pain	20	period	Ovary pain	cyst pain	lowerbelly
+period_related_headache	20	head	Period-related headache	hormonal migraine	temple
+perimenopause_symptoms	20	period	Perimenopause symptoms	the change	whole
+menopause_symptoms	20	period	Menopause symptoms	the change, change of life	whole
+vaginal_dryness	20	period	Vaginal dryness	dry down below	genitals
+hormonal_acne	20	skin	Hormonal acne	period spots	jaw
+hormone_treatment_side_effects	20	period	Hormone treatment side effects	HRT side effects, patch reaction	whole
+contraception_side_effects	20	period	Contraception side effects	pill side effects, coil pain	whole
+low_hormone_symptoms	20	period	Low hormone symptoms	hormone crash	whole
+thyroid_symptoms	20	period	Thyroid symptoms	thyroid playing up	neck
+lump_or_swelling_in_the_neck	20	swell	Lump or swelling in the neck	goitre	neck
+breast_growth_in_men	20	swell	Breast growth in men	man boobs, gynaecomastia	chest
+pain_during_sex	21	sexual	Pain during sex	sex hurts	genitals
+pain_after_sex	21	sexual	Pain after sex	sore after sex	genitals
+low_sex_drive	21	sexual	Low sex drive	low libido, not interested in sex	whole
+high_sex_drive	21	sexual	High sex drive	high libido	whole
+trouble_getting_an_erection	21	sexual	Trouble getting an erection	erectile dysfunction, ED	genitals
+trouble_keeping_an_erection	21	sexual	Trouble keeping an erection	lose erection	genitals
+painful_erection	21	sexual	Painful erection	priapism, erection won't go	genitals
+finishing_too_quickly	21	sexual	Finishing too quickly	premature ejaculation	genitals
+trouble_reaching_orgasm	21	sexual	Trouble reaching orgasm	can't climax	genitals
+blood_in_semen	21	bleed	Blood in semen	pink semen	genitals
+penis_pain	21	sexual	Penis pain	sore penis	genitals
+discharge_from_the_penis	21	sexual	Discharge from the penis	dripping, penis discharge	genitals
+tight_foreskin	21	sexual	Tight foreskin	phimosis	genitals
+testicle_pain	21	pain	Testicle pain	sore balls, sore testicle	genitals
+sudden_severe_testicle_pain	21	pain	Sudden severe testicle pain	twisted testicle, torsion	genitals
+testicle_lump	21	swell	Testicle lump	lump on ball	genitals
+testicle_swelling	21	swell	Testicle swelling	swollen balls	genitals
+vaginal_discharge	21	sexual	Vaginal discharge	unusual discharge	genitals
+vaginal_itching	21	sexual	Vaginal itching	itchy vagina, thrush	genitals
+vaginal_odour	21	sexual	Vaginal odour	fishy smell, BV	genitals
+vaginal_soreness	21	sexual	Vaginal soreness	sore vagina	genitals
+vulva_pain	21	sexual	Vulva pain	vulvodynia, burning vulva	genitals
+genital_itching	21	sexual	Genital itching	itchy down below	genitals
+genital_sores	21	sexual	Genital sores	blisters down below, herpes	genitals
+genital_warts	21	sexual	Genital warts	lumps down below	genitals
+genital_rash	21	skin	Genital rash	rash down below	genitals groin
+prostate_discomfort	21	sexual	Prostate discomfort	prostate pain, prostatitis	genitals buttock
+tiredness_in_pregnancy	22	preg	Tiredness in pregnancy	pregnant and exhausted	whole
+heartburn_in_pregnancy	22	preg	Heartburn in pregnancy	pregnancy reflux	chest
+bleeding_in_pregnancy	22	bleed	Bleeding in pregnancy	spotting while pregnant	genitals
+baby_moving_less_than_usual	22	preg	Baby moving less than usual	baby not moving, reduced movements	belly
+braxton_hicks	22	preg	Braxton Hicks	practice contractions	belly
+contractions	22	preg	Contractions	labour pains	belly
+pelvic_girdle_pain	22	pain	Pelvic girdle pain	SPD, pelvis pain pregnant	groin hip
+round_ligament_pain	22	pain	Round ligament pain	stretching pain	lowerbelly groin
+leg_cramps_in_pregnancy	22	pain	Leg cramps in pregnancy	night cramps pregnant	calf
+itching_in_pregnancy	22	skin	Itching in pregnancy	itchy hands and feet pregnant	hand foot
+swelling_in_pregnancy	22	swell	Swelling in pregnancy	swollen feet pregnant	ankle foot
+waters_leaking	22	preg	Waters leaking	waters broken, fluid leak	genitals
+bleeding_after_birth	22	bleed	Bleeding after birth	lochia	genitals
+stitches_pain	22	pain	Stitches pain	episiotomy, sore stitches	genitals
+c_section_scar_pain	22	pain	C-section scar pain	caesarean scar	lowerbelly
+breastfeeding_pain	22	pain	Breastfeeding pain	sore nipples, latch pain	chest
+blocked_milk_duct	22	preg	Blocked milk duct	lump when breastfeeding, mastitis	chest
+low_milk_supply	22	preg	Low milk supply	not enough milk	chest
+after_pains	22	preg	After pains	cramps after birth	lowerbelly
+pelvic_floor_weakness	22	weak	Pelvic floor weakness	weak pelvic floor	genitals
+tummy_muscle_gap	22	preg	Tummy muscle gap	diastasis recti	belly
+crying_more_than_usual	23	general	Crying more than usual	won't stop crying, colic	whole
+not_feeding_well	23	general	Not feeding well	refusing milk, off feeds	whole
+bringing_up_milk	23	general	Bringing up milk	posseting, spit up, baby reflux	whole
+fewer_wet_nappies	23	general	Fewer wet nappies	dry nappies	whole
+teething	23	general	Teething	sore gums baby	mouth
+cradle_cap	23	general	Cradle cap	scaly baby scalp	scalp
+clingy_or_unsettled	23	general	Clingy or unsettled	whingy, grizzly	whole
+unusually_sleepy_child	23	general	Unusually sleepy child	floppy, hard to wake	whole
+tantrums	23	general	Tantrums	meltdowns	whole
+tummy_ache_in_a_child	23	general	Tummy ache in a child	sore tummy	belly
+not_wanting_to_go_to_school	23	general	Not wanting to go to school	school refusal	whole
+fussy_eating	23	general	Fussy eating	picky eater	whole
+pulling_at_the_ears	23	general	Pulling at the ears	baby grabbing ear	ear
+toilet_training_setback	23	general	Toilet training setback	accidents again	whole
+head_banging	23	general	Head banging	hitting head	scalp
+drowsy_from_medicine	24	general	Drowsy from medicine	tablets make me sleepy	whole
+nausea_from_medicine	24	stomach	Nausea from medicine	tablets make me feel sick	upperbelly
+upset_stomach_from_medicine	24	stomach	Upset stomach from medicine	antibiotics tummy	belly
+constipation_from_medicine	24	bowel	Constipation from medicine	bunged up from painkillers	lowerbelly
+dizzy_from_medicine	24	dizzy	Dizzy from medicine	tablets make me dizzy	whole
+dry_mouth_from_medicine	24	mouth	Dry mouth from medicine	tablets dry my mouth	mouth
+rash_from_medicine	24	skin	Rash from medicine	drug rash	whole
+weight_gain_from_medicine	24	general	Weight gain from medicine	steroids weight	whole
+mood_change_from_medicine	24	mood	Mood change from medicine	tablets change my mood	whole
+medicine_wearing_off_early	24	general	Medicine wearing off early	wearing off, end of dose	whole
+missed_dose_symptoms	24	general	Missed dose symptoms	forgot tablets, feel rough	whole
+dose_change_symptoms	24	general	Dose change symptoms	new dose, changing dose	whole
+reaction_at_an_injection_site	24	skin	Reaction at an injection site	jab site lump, sore injection	upperarm thigh belly
+infusion_reaction	24	general	Infusion reaction	drip reaction	whole
+cannula_or_port_soreness	24	pain	Cannula or port soreness	line site sore	forearm chest
+steroid_flare	24	general	Steroid flare	worse after steroid injection	whole
+fatigue_from_treatment	24	energy	Fatigue from treatment	chemo tired, radiotherapy tired	whole
+sickness_from_treatment	24	stomach	Sickness from treatment	chemo sickness	upperbelly
+mouth_sores_from_treatment	24	mouth	Mouth sores from treatment	chemo mouth, mucositis	mouth
+taste_changes_from_treatment	24	mouth	Taste changes from treatment	chemo taste	mouth
+skin_soreness_from_radiotherapy	24	skin	Skin soreness from radiotherapy	radiotherapy burn	whole
+sore_hands_and_feet_from_treatment	24	skin	Sore hands and feet from treatment	hand-foot syndrome	hand foot
+tingling_from_treatment	24	nerve	Tingling from treatment	chemo neuropathy	hand foot
+hair_thinning_from_treatment	24	skin	Hair thinning from treatment	chemo hair	scalp
+brain_fog_from_treatment	24	think	Brain fog from treatment	chemo brain	whole
+lymphoedema	24	swell	Lymphoedema	swollen arm after surgery, fluid in limb	upperarm calf
+tired_after_dialysis	24	energy	Tired after dialysis	dialysis washout	whole
+pain_after_a_procedure	24	pain	Pain after a procedure	sore after op	whole
+groggy_after_an_anaesthetic	24	general	Groggy after an anaesthetic	after operation fuzzy	whole
+swelling_after_surgery	24	swell	Swelling after surgery	puffy after op	whole
+wound_leaking	24	skin	Wound leaking	stitches weeping	whole
+tight_scar	24	skin	Tight scar	scar pulling	whole
+itchy_scar	24	skin	Itchy scar	healing itch	whole
+hearing_aid_discomfort	24	ear	Hearing aid discomfort	sore ear from aid	ear
+brace_or_splint_discomfort	24	pain	Brace or splint discomfort	splint rubs	whole
+sore_from_a_prosthetic	24	pain	Sore from a prosthetic	stump sore	whole
+mask_or_cpap_discomfort	24	breath	Mask or CPAP discomfort	mask leaks, dry nose from CPAP	nose
+inhaler_side_effects	24	throat	Inhaler side effects	shaky after inhaler, hoarse from inhaler	throat
+asthma_flare	25	breath	Asthma flare	asthma attack, tight and wheezy	chest
+copd_flare	25	breath	COPD flare	more breathless than usual	chest
+arthritis_flare	25	pain	Arthritis flare	joints flaring	whole
+fibromyalgia_flare	25	pain	Fibromyalgia flare	fibro flare	whole
+lupus_flare	25	general	Lupus flare	lupus acting up	whole
+ms_relapse_signs	25	nerve	MS relapse signs	MS flare, new MS symptom	whole
+worsening_of_old_symptoms_in_the_heat	25	nerve	Worsening of old symptoms in the heat	Uhthoff's	whole
+tremor_returning_before_a_dose	25	move	Tremor returning before a dose	Parkinson's off time	hand
+extra_movements_after_a_dose	25	move	Extra movements after a dose	dyskinesia	whole
+crohns_or_colitis_flare	25	bowel	Crohn's or colitis flare	IBD flare	lowerbelly
+ibs_flare	25	bowel	IBS flare	IBS acting up	lowerbelly
+coeliac_reaction	25	bowel	Coeliac reaction	glutened	belly
+diverticulitis_flare	25	stomach	Diverticulitis flare	left tummy pain flare	lowerbelly
+gallbladder_attack	25	stomach	Gallbladder attack	gallstones pain	upperbelly
+kidney_stone_pain	25	pain	Kidney stone pain	renal colic	side
+urine_infection_signs	25	urine	Urine infection signs	UTI, water infection	genitals lowerbelly
+me_cfs_crash	25	energy	ME/CFS crash	PEM, payback	whole
+long_covid_flare	25	energy	Long COVID flare	long covid relapse	whole
+pots_flare	25	heart	POTS flare	dysautonomia	whole
+mast_cell_reaction	25	skin	Mast cell reaction	MCAS flare, flushing and hives	whole
+sickle_cell_crisis_pain	25	pain	Sickle cell crisis pain	sickle pain	whole
+anaemia_symptoms	25	energy	Anaemia symptoms	low iron, pale and tired	whole
+raynauds_attack	25	heart	Raynaud's attack	numb white fingers	hand toe
+neuropathy_pain	25	nerve	Neuropathy pain	diabetic feet pain, nerve damage	foot hand
+trigeminal_nerve_pain	25	nerve	Trigeminal nerve pain	electric face pain	cheek jaw
+carpal_tunnel_symptoms	25	nerve	Carpal tunnel symptoms	numb hand at night	wrist hand
+plantar_heel_pain	25	pain	Plantar heel pain	plantar fasciitis, first steps hurt	heel foot
+slipped_disc_pain	25	pain	Slipped disc pain	disc bulge	lowerback
+shin_splints	25	pain	Shin splints	running shin pain	shin
+migraine_hangover	25	head	Migraine hangover	postdrome, day after migraine	scalp
+warning_signs_before_a_migraine	25	head	Warning signs before a migraine	prodrome, yawning and cravings	scalp
+vestibular_migraine	25	dizzy	Vestibular migraine	dizzy migraine	whole
+menieres_attack	25	dizzy	Ménière's attack	spinning with ringing ears	ear
+chilblains	25	skin	Chilblains	itchy red toes from cold	toe finger
+keloid_or_raised_scar	25	skin	Keloid or raised scar	lumpy scar	whole
+dyspraxia_clumsiness	25	move	Dyspraxia clumsiness	clumsy day	whole
+sensory_seeking	25	general	Sensory seeking	need pressure, need movement	whole
+masking_exhaustion	25	energy	Masking exhaustion	tired from hiding it, autism burnout	whole
+time_of_day_slump	25	energy	Time-of-day slump	worst in morning, worst in evening	whole
+remission_day	25	general	Remission day	hardly any symptoms	whole
+neck_pain	11	pain	Neck pain	sore neck, neck hurts	neck
+upper_back_pain	11	pain	Upper back pain	sore upper back	upperback
+middle_back_pain	11	pain	Middle back pain	sore mid back	midback
+lower_back_pain	11	pain	Lower back pain	sore back, bad back, lumbar	lowerback
+pain_in_the_side	11	pain	Pain in the side	flank pain	side
+shoulder_blade_pain	11	pain	Shoulder blade pain	sore shoulder blade	upperback
+breastbone_pain	11	pain	Breastbone pain	sternum pain	chest
+collarbone_pain	11	pain	Collarbone pain	clavicle	shoulder
+shoulder_pain	10	pain	Shoulder pain	sore shoulder	shoulder
+armpit_pain	10	pain	Armpit pain	sore armpit	armpit
+upper_arm_pain	10	pain	Upper arm pain	sore arm, arm hurts	upperarm
+elbow_pain	10	pain	Elbow pain	sore elbow	elbow
+forearm_pain	10	pain	Forearm pain	sore forearm	forearm
+wrist_pain	10	pain	Wrist pain	sore wrist	wrist
+hand_pain	10	pain	Hand pain	sore hand	hand
+thumb_pain	10	pain	Thumb pain	sore thumb	finger
+finger_pain	10	pain	Finger pain	sore finger	finger
+hip_pain	10	pain	Hip pain	sore hip	hip
+groin_pain	10	pain	Groin pain	sore groin	groin
+buttock_pain	10	pain	Buttock pain	sore bum cheek	buttock
+thigh_pain	10	pain	Thigh pain	sore thigh	thigh
+knee_pain	10	pain	Knee pain	sore knee, bad knee	knee
+back_of_knee_pain	10	pain	Back of knee pain	sore behind knee	knee
+shin_pain	10	pain	Shin pain	sore shin	shin
+calf_pain	10	pain	Calf pain	sore calf	calf
+ankle_pain	10	pain	Ankle pain	sore ankle	ankle
+achilles_pain	10	pain	Achilles pain	sore back of ankle	heel
+heel_pain	10	pain	Heel pain	sore heel	heel
+foot_pain	10	pain	Foot pain	sore foot	foot
+foot_arch_pain	10	pain	Foot arch pain	sore arch	foot
+ball_of_foot_pain	10	pain	Ball of foot pain	sore front of foot, metatarsalgia	foot
+toe_pain	10	pain	Toe pain	sore toe	toe
+leg_pain	10	pain	Leg pain	sore leg	thigh calf
+arm_pain	10	pain	Arm pain	sore arm	upperarm forearm
+neck_stiffness	10	move	Neck stiffness	stiff neck	neck
+shoulder_stiffness	10	move	Shoulder stiffness	stiff shoulder	shoulder
+elbow_stiffness	10	move	Elbow stiffness	stiff elbow	elbow
+wrist_stiffness	10	move	Wrist stiffness	stiff wrist	wrist
+hand_stiffness	10	move	Hand stiffness	stiff hand	hand
+finger_stiffness	10	move	Finger stiffness	stiff finger	finger
+hip_stiffness	10	move	Hip stiffness	stiff hip	hip
+knee_stiffness	10	move	Knee stiffness	stiff knee	knee
+ankle_stiffness	10	move	Ankle stiffness	stiff ankle	ankle
+foot_stiffness	10	move	Foot stiffness	stiff foot	foot
+toe_stiffness	10	move	Toe stiffness	stiff toe	toe
+swollen_shoulder	10	swell	Swollen shoulder	puffy shoulder, shoulder swelling	shoulder
+swollen_elbow	10	swell	Swollen elbow	puffy elbow, elbow swelling	elbow
+swollen_wrist	10	swell	Swollen wrist	puffy wrist, wrist swelling	wrist
+swollen_hands	10	swell	Swollen hands	puffy hands, hands swelling	hand
+swollen_fingers	10	swell	Swollen fingers	puffy fingers, fingers swelling	finger
+swollen_knee	10	swell	Swollen knee	puffy knee, knee swelling	knee
+swollen_calf	10	swell	Swollen calf	puffy calf, calf swelling	calf
+swollen_feet	10	swell	Swollen feet	puffy feet, feet swelling	foot
+swollen_toes	10	swell	Swollen toes	puffy toes, toes swelling	toe
+swollen_arm	10	swell	Swollen arm	puffy arm, arm swelling	upperarm forearm
+swollen_legs	10	swell	Swollen legs	puffy legs, legs swelling	thigh calf
+shoulder_weakness	10	weak	Shoulder weakness	weak shoulder	shoulder
+wrist_weakness	10	weak	Wrist weakness	weak wrist	wrist
+hand_weakness	10	weak	Hand weakness	weak hand	hand
+finger_weakness	10	weak	Finger weakness	weak finger	finger
+hip_weakness	10	weak	Hip weakness	weak hip	hip
+knee_weakness	10	weak	Knee weakness	weak knee	knee
+ankle_weakness	10	weak	Ankle weakness	weak ankle	ankle
+neck_weakness	10	weak	Neck weakness	weak neck	neck
+foot_drop	10	weak	Foot drop	foot drags, can't lift foot	foot
+calf_cramp	10	pain	Calf cramp	charley horse, leg cramp at night	calf
+thigh_cramp	10	pain	Thigh cramp	cramp in thigh	thigh
+foot_cramp	10	pain	Foot cramp	cramp in foot	foot
+toe_cramp	10	pain	Toe cramp	toes curl	toe
+hand_cramp	10	pain	Hand cramp	writer's cramp	hand
+arm_cramp	10	pain	Arm cramp	cramp in arm	upperarm forearm
+buttock_cramp	10	pain	Buttock cramp	cramp in bum	buttock
+rib_cramp	10	pain	Rib cramp	stitch	side
+calf_twitching	10	move	Calf twitching	calf twitch, calf jumping	calf
+thigh_twitching	10	move	Thigh twitching	thigh twitch, thigh jumping	thigh
+arm_twitching	10	move	Arm twitching	arm twitch, arm jumping	upperarm
+hand_twitching	10	move	Hand twitching	hand twitch, hand jumping	hand
+thumb_twitching	10	move	Thumb twitching	thumb twitch, thumb jumping	finger
+foot_twitching	10	move	Foot twitching	foot twitch, foot jumping	foot
+clicking_shoulder	10	move	Clicking shoulder	shoulder cracks, popping shoulder	shoulder
+clicking_hip	10	move	Clicking hip	hip cracks, popping hip	hip
+clicking_knee	10	move	Clicking knee	knee cracks, popping knee	knee
+clicking_ankle	10	move	Clicking ankle	ankle cracks, popping ankle	ankle
+clicking_wrist	10	move	Clicking wrist	wrist cracks, popping wrist	wrist
+clicking_elbow	10	move	Clicking elbow	elbow cracks, popping elbow	elbow
+numbness_in_the_arm	12	nerve	Numbness in the arm	numb arm, dead arm	upperarm forearm
+numbness_in_the_shoulder	12	nerve	Numbness in the shoulder	numb shoulder, dead shoulder	shoulder
+numbness_in_the_hands	12	nerve	Numbness in the hands	numb hands, dead hands	hand
+numbness_in_the_fingers	12	nerve	Numbness in the fingers	numb fingers, dead fingers	finger
+numbness_in_the_thigh	12	nerve	Numbness in the thigh	numb thigh, dead thigh	thigh
+numbness_in_the_lower_leg	12	nerve	Numbness in the lower leg	numb lower leg, dead lower leg	shin calf
+numbness_in_the_feet	12	nerve	Numbness in the feet	numb feet, dead feet	foot
+numbness_in_the_toes	12	nerve	Numbness in the toes	numb toes, dead toes	toe
+numbness_in_the_back	12	nerve	Numbness in the back	numb back, dead back	upperback lowerback
+numbness_in_the_scalp	12	nerve	Numbness in the scalp	numb scalp, dead scalp	scalp
+tingling_in_the_arm	12	nerve	Tingling in the arm	pins and needles arm	upperarm forearm
+tingling_in_the_shoulder	12	nerve	Tingling in the shoulder	pins and needles shoulder	shoulder
+tingling_in_the_hands	12	nerve	Tingling in the hands	pins and needles hands	hand
+tingling_in_the_fingers	12	nerve	Tingling in the fingers	pins and needles fingers	finger
+tingling_in_the_thigh	12	nerve	Tingling in the thigh	pins and needles thigh	thigh
+tingling_in_the_lower_leg	12	nerve	Tingling in the lower leg	pins and needles lower leg	shin calf
+tingling_in_the_feet	12	nerve	Tingling in the feet	pins and needles feet	foot
+tingling_in_the_toes	12	nerve	Tingling in the toes	pins and needles toes	toe
+tingling_in_the_back	12	nerve	Tingling in the back	pins and needles back	upperback lowerback
+tingling_in_the_scalp	12	nerve	Tingling in the scalp	pins and needles scalp	scalp
+burning_in_the_hands	12	nerve	Burning in the hands	burning hands	hand
+burning_in_the_feet	12	nerve	Burning in the feet	burning feet	foot
+burning_in_the_thigh	12	nerve	Burning in the thigh	burning thigh	thigh
+burning_in_the_back	12	nerve	Burning in the back	burning back	upperback lowerback
+burning_in_the_shoulder	12	nerve	Burning in the shoulder	burning shoulder	shoulder
+burning_in_the_arm	12	nerve	Burning in the arm	burning arm	upperarm forearm
+burning_in_the_lower_leg	12	nerve	Burning in the lower leg	burning lower leg	shin calf
+burning_in_the_toes	12	nerve	Burning in the toes	burning toes	toe
+itchy_face	14	skin	Itchy face	face itching	cheek forehead
+itchy_neck	14	skin	Itchy neck	neck itching	neck
+itchy_chest	14	skin	Itchy chest	chest itching	chest
+itchy_stomach	14	skin	Itchy stomach	stomach itching	belly
+itchy_back	14	skin	Itchy back	back itching	upperback lowerback
+itchy_arms	14	skin	Itchy arms	arms itching	upperarm forearm
+itchy_hands	14	skin	Itchy hands	hands itching	hand
+itchy_legs	14	skin	Itchy legs	legs itching	thigh shin calf
+itchy_feet	14	skin	Itchy feet	feet itching	foot
+itchy_groin	14	skin	Itchy groin	groin itching	groin
+itchy_armpits	14	skin	Itchy armpits	armpits itching	armpit
+rash_on_the_face	14	skin	Rash on the face	spots on face	cheek forehead
+rash_on_the_neck	14	skin	Rash on the neck	spots on neck	neck
+rash_on_the_chest	14	skin	Rash on the chest	spots on chest	chest
+rash_on_the_stomach	14	skin	Rash on the stomach	spots on stomach	belly
+rash_on_the_back	14	skin	Rash on the back	spots on back	upperback lowerback
+rash_on_the_arms	14	skin	Rash on the arms	spots on arms	upperarm forearm
+rash_on_the_hands	14	skin	Rash on the hands	spots on hands	hand
+rash_on_the_legs	14	skin	Rash on the legs	spots on legs	thigh shin calf
+rash_on_the_feet	14	skin	Rash on the feet	spots on feet	foot
+rash_on_the_groin	14	skin	Rash on the groin	spots on groin	groin
+rash_on_the_armpits	14	skin	Rash on the armpits	spots on armpits	armpit
+dry_skin_on_the_face	14	skin	Dry skin on the face	flaky face	cheek forehead
+dry_skin_on_the_hands	14	skin	Dry skin on the hands	flaky hands	hand
+dry_skin_on_the_legs	14	skin	Dry skin on the legs	flaky legs	shin calf
+dry_skin_on_the_feet	14	skin	Dry skin on the feet	flaky feet	foot heel
+dry_skin_on_the_elbows	14	skin	Dry skin on the elbows	flaky elbows	elbow
+sweaty_hands	14	temp	Sweaty hands	hands sweating	hand
+sweaty_feet	14	temp	Sweaty feet	feet sweating	foot
+sweaty_armpits	14	temp	Sweaty armpits	armpits sweating	armpit
+sweaty_face	14	temp	Sweaty face	face sweating	forehead cheek
+lump_on_the_back	14	swell	Lump on the back	bump on back	upperback lowerback
+lump_on_the_arm	14	swell	Lump on the arm	bump on arm	upperarm forearm
+lump_on_the_leg	14	swell	Lump on the leg	bump on leg	thigh calf
+lump_on_the_wrist	14	swell	Lump on the wrist	bump on wrist	wrist
+lump_on_the_hand	14	swell	Lump on the hand	bump on hand	hand
+lump_on_the_foot	14	swell	Lump on the foot	bump on foot	foot
+lump_on_the_shoulder	14	swell	Lump on the shoulder	bump on shoulder	shoulder

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="label_diary">Günlük</string>
+    <string name="label_journal">Defter</string>
+    <string name="label_notes">Notlar</string>
+    <string name="label_wellbeing">Esenlik</string>
+    <string name="label_daily">Her gün</string>
+    <string name="widget_log">Kaydet</string>
+    <string name="widget_good">İyi gün</string>
+    <string name="widget_about">Son iki hafta bir dalga olarak, kaydetme düğmesiyle. Belirti adı asla gösterilmez.</string>
+</resources>
