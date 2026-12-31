@@ -30,9 +30,11 @@ interface Sealer {
 class KeystoreSealer : Sealer {
     private val alias = "symptomdiary_data_key"
 
-    private fun key(): SecretKey {
+    /** With [make], a first key is made when there has never been one. One that's there but can't be read just now is never replaced. */
+    private fun key(make: Boolean): SecretKey {
         val ks = KeyStore.getInstance("AndroidKeyStore").apply { load(null) }
         (ks.getEntry(alias, null) as? KeyStore.SecretKeyEntry)?.let { return it.secretKey }
+        if (!make || ks.containsAlias(alias)) throw java.security.KeyStoreException("The diary's key can't be read just now")
         val gen = KeyGenerator.getInstance(KeyProperties.KEY_ALGORITHM_AES, "AndroidKeyStore")
         gen.init(
             KeyGenParameterSpec.Builder(alias, KeyProperties.PURPOSE_ENCRYPT or KeyProperties.PURPOSE_DECRYPT)
@@ -46,7 +48,7 @@ class KeystoreSealer : Sealer {
 
     override fun seal(plain: ByteArray): ByteArray {
         val c = Cipher.getInstance("AES/GCM/NoPadding")
-        c.init(Cipher.ENCRYPT_MODE, key())
+        c.init(Cipher.ENCRYPT_MODE, key(make = true))
         val iv = c.iv
         return byteArrayOf(iv.size.toByte()) + iv + c.doFinal(plain)
     }
@@ -55,7 +57,7 @@ class KeystoreSealer : Sealer {
         val n = sealed[0].toInt()
         val iv = sealed.copyOfRange(1, 1 + n)
         val c = Cipher.getInstance("AES/GCM/NoPadding")
-        c.init(Cipher.DECRYPT_MODE, key(), GCMParameterSpec(128, iv))
+        c.init(Cipher.DECRYPT_MODE, key(make = false), GCMParameterSpec(128, iv))
         return c.doFinal(sealed, 1 + n, sealed.size - 1 - n)
     }
 }
@@ -102,6 +104,7 @@ class Store(private val file: File, private val sealer: Sealer?) {
     /** True when the last change could not be written to storage (it is kept in memory and goes into the next write). */
     val writeFailed: StateFlow<Boolean> = _writeFailed.asStateFlow()
     @Volatile private var lastWriteOk = true
+    private val order = Any()
 
     init { load() }
 
@@ -183,10 +186,10 @@ class Store(private val file: File, private val sealer: Sealer?) {
     /** Everything except what belongs to this phone alone: its lock, its home-screen icon and its backup key. */
     fun export(): JSONObject = JSONObject(String(snapshot(), Charsets.UTF_8)).apply { getJSONObject("settings").apply { listOf("lockEnabled", "lockBiometric", "pinHash", "pinSalt", "pinLength", "launcherIcon", "launcherName", "backup", "rough").forEach { remove(it) } } }
 
-    /** Puts a backup in place of what's here. This phone keeps its own lock, icon and backup key. True once it's safely written. */
+    /** Puts a backup in place of what's here. This phone keeps its own lock, name, icon, language and backup key. True once it's safely written. */
     fun restore(o: JSONObject): Boolean {
         val now = _settings.value
-        val ok = runCatching { loadFrom(o) { it.copy(onboarded = true, lockEnabled = now.lockEnabled, lockBiometric = now.lockBiometric, pinHash = now.pinHash, pinSalt = now.pinSalt, pinLength = now.pinLength, launcherIcon = now.launcherIcon, launcherName = now.launcherName, backup = now.backup, rough = false) } }.isSuccess
+        val ok = runCatching { loadFrom(o) { it.copy(onboarded = true, lockEnabled = now.lockEnabled, lockBiometric = now.lockBiometric, pinHash = now.pinHash, pinSalt = now.pinSalt, pinLength = now.pinLength, launcherIcon = now.launcherIcon, launcherName = now.launcherName, appTitle = now.appTitle, language = now.language, backup = now.backup, rough = false) } }.isSuccess
         if (ok) { persist(); return flush() }
         return false
     }
@@ -194,8 +197,8 @@ class Store(private val file: File, private val sealer: Sealer?) {
     private fun persist() {
         // A diary that could not be opened is never written over.
         if (_openFailed.value) { lastWriteOk = false; _writeFailed.value = true; return }
-        val bytes = snapshot()
-        io.execute { val ok = writeNow(bytes); lastWriteOk = ok; _writeFailed.value = !ok }
+        // Taken and put in line in one go: a backup or the widget can be saving on another thread, and an older copy must never be written last.
+        synchronized(order) { val bytes = snapshot(); io.execute { val ok = writeNow(bytes); lastWriteOk = ok; _writeFailed.value = !ok } }
     }
 
     /**

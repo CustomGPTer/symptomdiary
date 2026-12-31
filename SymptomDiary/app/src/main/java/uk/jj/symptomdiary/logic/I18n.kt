@@ -23,7 +23,12 @@ object I18n {
     var locale: Locale by mutableStateOf(Locale.UK)
         private set
 
+    private var loaded: String? = null
+
+    /** Reads the words for a language. Turning the phone or changing its colours asks again, so the ones already in use are kept. */
     fun load(context: Context, tag: String) {
+        if (tag == loaded) return
+        loaded = tag
         locale = if (tag.startsWith("en")) Locale.UK else Locale.forLanguageTag(tag)
         table = if (tag.startsWith("en")) emptyMap() else runCatching {
             context.assets.open("lang/$tag.tsv").bufferedReader().useLines { l ->

@@ -94,7 +94,13 @@ internal class Draft(val id: String, from: Log?, areas: List<String>) {
     }
 }
 
-private val LASTED = listOf(5L, 15L, 30L, 60L, 120L, 240L, 480L)
+/** From one time to another, with the days as well when they aren't the same one. */
+private fun spell(from: Long, to: Long): String {
+    val day = { x: Long -> if (epochDay(from) == epochDay(to)) "" else Dates.short(localDate(x)) + ", " }
+    return t("From %s to %s", day(from) + Dates.time(from), day(to) + Dates.time(to))
+}
+
+private val LASTED = listOf(5L, 15L, 30L, 60L, 120L, 240L, 480L, 720L, 1440L)
 
 /** Rating one or more symptoms. The slider is all that's needed; everything else is there if wanted. */
 @Composable
@@ -164,13 +170,13 @@ fun RateScreen(store: Store, platform: Platform, nav: Nav, route: Route.Rate) {
             }
             SectionLabel(t("Is it still going?"))
             CalmCard(Modifier.fillMaxWidth()) {
-                ChipFlow { SelectChip(t("Still going"), state == 1, Modifier.testTag("still"), tint = p.accent) { state = if (state == 1) 0 else 1 }; SelectChip(t("It's over"), state == 2, Modifier.testTag("ended"), tint = p.accent) { state = if (state == 2) 0 else 2; if (lasted == 0L) lasted = LASTED.lastOrNull { it * 60_000 <= opened - start } ?: 5L } }
+                ChipFlow { SelectChip(t("Still going"), state == 1, Modifier.testTag("still"), tint = p.accent) { state = if (state == 1) 0 else 1 }; SelectChip(t("It's over"), state == 2, Modifier.testTag("ended"), tint = p.accent) { state = if (state == 2) 0 else 2; if (lasted == 0L) lasted = if (editing?.ongoing == true) ((opened - start) / 60_000).coerceAtLeast(1) else LASTED.lastOrNull { it * 60_000 <= opened - start } ?: 5L } }
                 if (state == 1) { Gap(10.dp); Text(t("It will stay on Today with a timer. Rate it again or end it from there."), style = Type.small, color = p.inkSoft) }
                 if (state == 2) {
                     Gap(14.dp); Text(t("How long did it last?"), style = Type.smallMedium, color = p.ink); Gap(8.dp)
                     // Choosing a length that would run past now moves the start back, so nothing ends in the future.
                     ChipFlow { (LASTED + listOfNotNull(lasted.takeIf { it > 0 && it !in LASTED })).sorted().forEach { m -> SelectChip(Dates.span(m * 60_000), lasted == m, tint = p.accent) { lasted = m; if (start + m * 60_000 > opened) moment.choose(opened - m * 60_000) } } }
-                    Gap(10.dp); Text(t("From %s to %s", Dates.time(start), Dates.time(minOf(start + lasted * 60_000, opened))), style = Type.small, color = p.inkSoft)
+                    Gap(10.dp); Text(spell(start, minOf(start + lasted * 60_000, opened)), style = Type.small, color = p.inkSoft)
                 }
             }
             Gap(24.dp)

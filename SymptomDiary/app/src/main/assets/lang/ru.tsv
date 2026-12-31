@@ -93,7 +93,6 @@ Lately	Недавно
 The app keeps a record of what you took. It never suggests a dose: follow the label, your doctor or your pharmacist.	Приложение хранит записи о том, что вы приняли. Оно не советует дозу: следуйте инструкции, врачу или фармацевту.
 Add a medicine	Добавить лекарство
 Remove %s?	Убрать «%s»?
-Remove this question?	Убрать этот вопрос?
 It leaves your list. What you've already logged stays in your diary.	Исчезнет из списка. Прежние записи останутся в дневнике.
 Remove	Убрать
 Didn't help	Не помогло
@@ -521,7 +520,6 @@ Close	Закрыть
 Delete photo	Удалить фото
 Delete this photo?	Удалить это фото?
 It's only kept in this app, so it can't be brought back.	Оно хранится только здесь, вернуть его нельзя.
-It's only kept in this app, so it can't be brought back.‖question	Он хранится только здесь, вернуть его нельзя.
 Flash on	Вспышка вкл.
 Flash off	Вспышка выкл.
 The camera couldn't be opened. Another app may be using it.	Камера не открылась. Возможно, её использует другое приложение.
@@ -2744,3 +2742,7 @@ to	–
 %d h	%d ч
 %s: %s	%s: %s
 Good‖day	Хороший
+There's no app here that can do that.	Здесь нет приложения, которое может это сделать.
+The PDF wasn't saved. Please try again.	PDF не сохранён. Попробуйте ещё раз.
+Remove this question?	Убрать этот вопрос?
+It's only kept in this app, so it can't be brought back.‖question	Он хранится только здесь, вернуть его нельзя.

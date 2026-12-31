@@ -70,8 +70,8 @@ fun Photo(store: Store, id: Long, wanted: Int, modifier: Modifier = Modifier, fi
     var done by remember(id) { mutableStateOf(false) }
     val img by produceState<ImageBitmap?>(null, id, wanted) { value = withContext(Dispatchers.IO) { store.photos.open(id)?.let { decode(it, wanted) } }; done = true }
     val i = img
-    if (i != null) Image(i, t("Photo"), modifier, contentScale = fit)
-    else Box(modifier.background(p.inset).then(if (done) Modifier else Modifier.semantics { contentDescription = t("Photo") }), contentAlignment = Alignment.Center) { if (done) Icon(Icons.Outlined.BrokenImage, t("This photo can't be opened"), tint = p.inkSoft) }
+    // One box from the start, so a tap that lands as the picture arrives still counts.
+    Box(modifier.then(if (i == null) Modifier.background(p.inset) else Modifier).then(if (i != null || done) Modifier else Modifier.semantics { contentDescription = t("Photo") }), contentAlignment = Alignment.Center) { if (i != null) Image(i, t("Photo"), Modifier.fillMaxSize(), contentScale = fit) else if (done) Icon(Icons.Outlined.BrokenImage, t("This photo can't be opened"), tint = p.inkSoft) }
 }
 
 /** Small pictures in a row. Tapping one opens it. */

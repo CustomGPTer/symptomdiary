@@ -3,7 +3,6 @@
 // Forks must keep the torusapps.com credit. See NOTICE.
 package uk.jj.symptomdiary
 
-import android.content.ActivityNotFoundException
 import android.content.Intent
 import android.net.Uri
 import android.os.Bundle
@@ -38,23 +37,33 @@ class MainActivity : FragmentActivity() {
     private var toSave: ((java.io.OutputStream) -> Unit)? = null
     private val savePlace = registerForActivityResult(androidx.activity.result.contract.ActivityResultContracts.CreateDocument("application/pdf")) { uri ->
         val write = toSave; toSave = null
-        if (uri != null && write != null) lifecycleScope.launch {
-            val ok = kotlinx.coroutines.withContext(kotlinx.coroutines.Dispatchers.IO) { runCatching { contentResolver.openOutputStream(uri, "w")!!.use(write) }.isSuccess }
-            platform.toast(if (ok) t("Saved") else t("The PDF couldn't be saved. Check there's free space."))
+        if (uri != null) lifecycleScope.launch {
+            // Android can close this screen while a place is being picked. The pages went with it, so no empty file is left behind.
+            val ok = kotlinx.coroutines.withContext(kotlinx.coroutines.Dispatchers.IO) { fill(uri, write) }
+            platform.toast(if (ok) t("Saved") else if (write == null) t("The PDF wasn't saved. Please try again.") else t("The PDF couldn't be saved. Check there's free space."))
         }
     }
 
     private var backupTo: Pair<(java.io.OutputStream) -> Unit, (Boolean?) -> Unit>? = null
     private val backupPlace = registerForActivityResult(androidx.activity.result.contract.ActivityResultContracts.CreateDocument("application/octet-stream")) { uri ->
         val x = backupTo; backupTo = null
-        if (uri == null || x == null) x?.second?.invoke(null)
+        if (uri == null) x?.second?.invoke(null)
         else lifecycleScope.launch {
-            val ok = kotlinx.coroutines.withContext(kotlinx.coroutines.Dispatchers.IO) { runCatching { contentResolver.openOutputStream(uri, "wt")!!.use(x.first) }.isSuccess.also { if (!it) runCatching { android.provider.DocumentsContract.deleteDocument(contentResolver, uri) } } }
-            x.second(ok)
+            // If this screen was closed while the place was being picked, the backup is made all the same.
+            val store = (application as SymptomApp).store; val mark = uk.jj.symptomdiary.logic.Backup.mark(store); val write = if (x != null) x.first else BackupFiles.writer(applicationContext, store)
+            val ok = kotlinx.coroutines.withContext(kotlinx.coroutines.Dispatchers.IO) { fill(uri, write) }
+            if (x != null) x.second(ok) else { if (ok) BackupFiles.saved(store, mark); platform.toast(if (ok) t("Backup saved") else t("The backup couldn't be saved. Check there's free space, or choose somewhere else.")) }
         }
     }
+    /** Writes a whole file in the place that was picked. One that can't be finished is taken away again rather than left empty or cut short. */
+    private fun fill(uri: Uri, write: ((java.io.OutputStream) -> Unit)?): Boolean {
+        // With nothing to write, only the empty file the picker made is taken away. Something already there is left as it was.
+        val ok = write != null && runCatching { contentResolver.openOutputStream(uri, "wt")!!.use(write) }.isSuccess
+        if (!ok && (write != null || runCatching { contentResolver.openFileDescriptor(uri, "r")!!.use { it.statSize } }.getOrDefault(-1L) == 0L)) runCatching { android.provider.DocumentsContract.deleteDocument(contentResolver, uri) }
+        return ok
+    }
     private var backupFrom: ((() -> java.io.InputStream) -> Unit)? = null
-    private val backupPick = registerForActivityResult(androidx.activity.result.contract.ActivityResultContracts.OpenDocument()) { uri -> val f = backupFrom; backupFrom = null; if (uri != null) f?.invoke { contentResolver.openInputStream(uri) ?: throw java.io.IOException() } }
+    private val backupPick = registerForActivityResult(androidx.activity.result.contract.ActivityResultContracts.OpenDocument()) { uri -> val f = backupFrom; backupFrom = null; if (uri != null) (f ?: { nav.restoring = it }).invoke { contentResolver.openInputStream(uri) ?: throw java.io.IOException() } }
     private var folderAnswer: ((String) -> Unit)? = null
     private val folderPick = registerForActivityResult(androidx.activity.result.contract.ActivityResultContracts.OpenDocumentTree()) { uri ->
         val f = folderAnswer; folderAnswer = null; if (uri == null) return@registerForActivityResult
@@ -63,7 +72,8 @@ class MainActivity : FragmentActivity() {
         if (runCatching { contentResolver.takePersistableUriPermission(uri, rights) }.isFailure) { platform.toast(t("That folder can't be used. Choose another.")); return@registerForActivityResult }
         // Only the folder in use is kept: access to an earlier one is given back.
         if (old.isNotEmpty() && old != uri.toString()) runCatching { contentResolver.releasePersistableUriPermission(Uri.parse(old), rights) }
-        f?.invoke(uri.toString())
+        if (f != null) f(uri.toString())
+        else if ((application as SymptomApp).store.settings.value.backup.ready) { (application as SymptomApp).store.updateSettings { it.copy(backup = it.backup.copy(folder = uri.toString(), auto = true, made = emptyList(), lastHash = "")) }; platform.backupToFolder { ok -> if (ok) platform.toast(t("Backup saved")) } }
     }
     private var notifyAnswer: ((Boolean) -> Unit)? = null
     private val notifyAsk = registerForActivityResult(androidx.activity.result.contract.ActivityResultContracts.RequestPermission()) { ok -> notifyAnswer?.invoke(ok && Reminders.allowed(this)); notifyAnswer = null }
@@ -138,15 +148,16 @@ class MainActivity : FragmentActivity() {
         override fun toast(text: String) = android.widget.Toast.makeText(this@MainActivity, text, android.widget.Toast.LENGTH_LONG).show()
         override fun country(): String = (application as SymptomApp).store.settings.value.country.ifEmpty { autoCountry() }
         override fun autoCountry(): String {
-            // The country the phone is in now, from the network; its own region setting when there's no signal.
-            val tm = getSystemService(android.telephony.TelephonyManager::class.java)
-            return runCatching { tm?.networkCountryIso }.getOrNull()?.takeIf { it.isNotBlank() } ?: resources.configuration.locales[0].country
+            // The country the phone is in now, from the network; then its SIM; then the phone's own region setting. Never the language chosen for the app.
+            val tm = getSystemService(android.telephony.TelephonyManager::class.java); val own = (application as SymptomApp).phoneLocales()
+            return listOf({ tm?.networkCountryIso }, { tm?.simCountryIso }).firstNotNullOfOrNull { ask -> runCatching { ask() }.getOrNull()?.takeIf { it.isNotBlank() } } ?: (0 until own.size()).map { own[it].country }.firstOrNull { it.length == 2 }.orEmpty()
         }
         override val versionName: String = BuildConfig.VERSION_NAME
     }
 
     private fun launch(i: Intent) {
-        try { startActivity(i) } catch (_: ActivityNotFoundException) { }
+        // A tablet may have nothing to ring with, or no browser. A button that does nothing would be worse than saying so.
+        runCatching { startActivity(i) }.onFailure { platform.toast(t("There's no app here that can do that.")) }
     }
 
     override fun onCreate(savedInstanceState: Bundle?) {
@@ -180,16 +191,19 @@ class MainActivity : FragmentActivity() {
     private fun arrive(i: Intent) {
         val store = (application as SymptomApp).store; val where = i.getStringExtra(Reminders.OPEN) ?: return; i.removeExtra(Reminders.OPEN)
         if (!store.settings.value.onboarded || store.openFailed.value) return
-        val now = System.currentTimeMillis()
+        val now = System.currentTimeMillis(); val visit = if (where == "visit") store.visits.value.filter { it.time != null && it.time > now }.minByOrNull { it.time!! } else null
         val to = when (where) {
             "day" -> uk.jj.symptomdiary.ui.Route.CheckIn(uk.jj.symptomdiary.logic.epochDay(now))
-            "visit" -> store.visits.value.filter { it.time != null && it.time > now }.minByOrNull { it.time!! }?.let { uk.jj.symptomdiary.ui.Route.VisitOf(it.id) }
+            "visit" -> visit?.let { uk.jj.symptomdiary.ui.Route.VisitOf(it.id) }
             "log" -> uk.jj.symptomdiary.ui.Route.Pick()
             else -> null
         } ?: return
         // Anything half written, on any screen, isn't thrown away: it stays open.
         if (nav.unsaved || nav.top == to) return
-        nav.home(0); nav.go(to)
+        nav.home(0)
+        // Someone else's appointment opens in their diary, so the page for the day and the PDF are about them.
+        if (visit != null && visit.person != store.me.id && store.people.value.any { it.id == visit.person }) store.updateSettings { it.copy(active = visit.person) }
+        nav.go(to)
     }
 
     override fun onConfigurationChanged(newConfig: android.content.res.Configuration) {

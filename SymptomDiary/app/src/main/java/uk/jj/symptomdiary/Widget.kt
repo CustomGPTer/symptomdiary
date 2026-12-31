@@ -27,25 +27,32 @@ import kotlin.math.sin
 
 /**
  * The home-screen widget: the last 14 days as a wave, a button to log, and one tap for a day with no symptoms. It never
- * names a symptom. With the app lock on, the wave is only a picture and says nothing about the person.
+ * names a symptom. With the app lock on, the wave is only a picture and the button for a good day is left off, so the
+ * widget says nothing about the person.
  */
 class DayWidget : AppWidgetProvider() {
-    override fun onUpdate(c: Context, m: AppWidgetManager, ids: IntArray) { ids.forEach { draw(c, m, it) } }
+    override fun onUpdate(c: Context, m: AppWidgetManager, ids: IntArray) { ids.forEach { draw(c, m, it) }; midnight(c) }
+    override fun onReceive(c: Context, i: Intent) { if (i.action == NEW_DAY) refresh(c) else super.onReceive(c, i) }
+    override fun onDisabled(c: Context) { c.getSystemService(android.app.AlarmManager::class.java)?.cancel(newDay(c)) }
     override fun onAppWidgetOptionsChanged(c: Context, m: AppWidgetManager, id: Int, o: Bundle) = draw(c, m, id)
 
     companion object {
-        fun refresh(c: Context) { val m = AppWidgetManager.getInstance(c) ?: return; m.getAppWidgetIds(ComponentName(c, DayWidget::class.java)).forEach { draw(c, m, it) } }
+        private const val NEW_DAY = "uk.jj.symptomdiary.NEW_DAY"
+        fun refresh(c: Context) { val m = AppWidgetManager.getInstance(c) ?: return; val ids = m.getAppWidgetIds(ComponentName(c, DayWidget::class.java)); ids.forEach { draw(c, m, it) }; if (ids.isNotEmpty()) midnight(c) }
+        private fun newDay(c: Context) = PendingIntent.getBroadcast(c, 83, Intent(c, DayWidget::class.java).setAction(NEW_DAY), PendingIntent.FLAG_UPDATE_CURRENT or PendingIntent.FLAG_IMMUTABLE)
+        /** Yesterday's wave and tick shouldn't still be there in the morning. This never wakes the phone: it's done the next time it's awake. */
+        private fun midnight(c: Context) { val z = java.time.ZoneId.systemDefault(); c.getSystemService(android.app.AlarmManager::class.java)?.set(android.app.AlarmManager.RTC, java.time.LocalDate.now(z).plusDays(1).atStartOfDay(z).toInstant().toEpochMilli() + 5_000, newDay(c)) }
 
         private fun draw(c: Context, m: AppWidgetManager, id: Int) { val o = m.getAppWidgetOptions(id); m.updateAppWidget(id, views(c, (c.applicationContext as SymptomApp).store, o.getInt(AppWidgetManager.OPTION_APPWIDGET_MIN_WIDTH, 250).coerceIn(110, 500), o.getInt(AppWidgetManager.OPTION_APPWIDGET_MAX_HEIGHT, 110).coerceIn(50, 300))) }
 
         fun views(c: Context, store: Store, w: Int, h: Int): RemoteViews {
             val v = RemoteViews(c.packageName, R.layout.widget_day); val today = epochDay(System.currentTimeMillis()); val me = store.me.id
-            val peaks = Stats.peaks(store.logs.value.filter { it.person == me }, store.goodDays.value.filter { it.person == me }); val clear = peaks[today] == 0; val sick = (peaks[today] ?: 0) > 0
+            val peaks = Stats.peaks(store.logs.value.filter { it.person == me }, store.goodDays.value.filter { it.person == me }); val clear = peaks[today] == 0 && !store.settings.value.lockEnabled; val sick = (peaks[today] ?: 0) > 0
             v.setImageViewBitmap(R.id.sky, sky(c, w, h, if (store.settings.value.lockEnabled) null else (13 downTo 0).map { peaks[today - it] }))
             v.setTextViewText(R.id.log, t("Log")); v.setContentDescription(R.id.log, t("Log a symptom")); v.setOnClickPendingIntent(R.id.log, PendingIntent.getActivity(c, 80, Reminders.open(c, "log"), PendingIntent.FLAG_UPDATE_CURRENT or PendingIntent.FLAG_IMMUTABLE))
             v.setOnClickPendingIntent(R.id.sky, PendingIntent.getActivity(c, 81, Reminders.open(c, ""), PendingIntent.FLAG_UPDATE_CURRENT or PendingIntent.FLAG_IMMUTABLE)); v.setContentDescription(R.id.sky, t("Open"))
-            // A good day can be marked without opening the app, and taken back the same way. It's hidden once something has been logged, or when there's no room.
-            v.setViewVisibility(R.id.good, if (sick || w < 200 || !store.settings.value.onboarded) android.view.View.GONE else android.view.View.VISIBLE); v.setTextViewText(R.id.good, if (clear) "✓ " + t("Good day") else t("Good day")); v.setContentDescription(R.id.good, if (clear) t("No symptoms today: saved. Tap to undo.") else t("Save that I've had no symptoms today"))
+            // A good day can be marked without opening the app, and taken back the same way. It's hidden once something has been logged, with the lock on, or when there's no room.
+            v.setViewVisibility(R.id.good, if (sick || store.settings.value.lockEnabled || w < 200 || !store.settings.value.onboarded) android.view.View.GONE else android.view.View.VISIBLE); v.setTextViewText(R.id.good, if (clear) "✓ " + t("Good day") else t("Good day")); v.setContentDescription(R.id.good, if (clear) t("No symptoms today: saved. Tap to undo.") else t("Save that I've had no symptoms today"))
             v.setOnClickPendingIntent(R.id.good, PendingIntent.getBroadcast(c, 82, Intent(c, GoodDayReceiver::class.java), PendingIntent.FLAG_UPDATE_CURRENT or PendingIntent.FLAG_IMMUTABLE))
             return v
         }

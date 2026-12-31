@@ -55,7 +55,7 @@ private fun SymptomChips(mine: Mine, custom: List<Custom>, chosen: String?, logs
 
 @Composable
 fun TogetherScreen(store: Store, platform: Platform, nav: Nav) {
-    val p = LocalPalette.current; val mine = rememberMine(store); val custom by store.custom.collectAsState(); val air by store.air.collectAsState(); val now = platform.now()
+    val p = LocalPalette.current; val mine = rememberMine(store); val custom by store.custom.collectAsState(); val air by store.air.collectAsState(); val now = seenNow(platform)
     var symptom by rememberSaveable { mutableStateOf<String?>(null) }
     val links = remember(mine, symptom, air) { Insight.links(Insight.outcome(mine.logs, mine.good, symptom, now), mine.checkIns, if (mine.me.cycle) mine.flow else emptyList(), if (mine.many) emptyList() else air) }
     val clear = links.filter { it.clear }; val even = links.filter { it.enough && !it.clear }; val few = links.filter { !it.enough }
@@ -79,7 +79,7 @@ fun TogetherScreen(store: Store, platform: Platform, nav: Nav) {
 
 @Composable
 fun YearScreen(store: Store, platform: Platform, nav: Nav) {
-    val p = LocalPalette.current; val mine = rememberMine(store); val custom by store.custom.collectAsState(); val s by store.settings.collectAsState(); val now = platform.now(); val today = localDate(now)
+    val p = LocalPalette.current; val mine = rememberMine(store); val custom by store.custom.collectAsState(); val s by store.settings.collectAsState(); val now = seenNow(platform); val today = localDate(now)
     var symptom by rememberSaveable { mutableStateOf<String?>(null) }; var year by rememberSaveable { mutableIntStateOf(today.year) }; var month by rememberSaveable { mutableIntStateOf(0) }; var day by rememberSaveable { mutableLongStateOf(Long.MIN_VALUE) }
     val days = remember(mine, symptom) { Insight.outcome(mine.logs, mine.good, symptom, now) }; val first = remember(days) { days.keys.minOrNull()?.let { LocalDate.ofEpochDay(it).year } ?: today.year }
     OnBack(month > 0) { month = 0 }
@@ -141,7 +141,7 @@ private fun YearKey() {
 
 @Composable
 fun FlaresScreen(store: Store, platform: Platform, nav: Nav) {
-    val p = LocalPalette.current; val mine = rememberMine(store); val custom by store.custom.collectAsState(); val s by store.settings.collectAsState(); val now = platform.now(); val today = epochDay(now)
+    val p = LocalPalette.current; val mine = rememberMine(store); val custom by store.custom.collectAsState(); val s by store.settings.collectAsState(); val now = seenNow(platform); val today = epochDay(now)
     var symptom by rememberSaveable { mutableStateOf<String?>(null) }
     val days = remember(mine, symptom) { Insight.outcome(mine.logs, mine.good, symptom, now) }; val list = remember(days, s.flareLevel) { Insight.flares(days, s.flareLevel) }
     Column(Modifier.fillMaxSize()) {

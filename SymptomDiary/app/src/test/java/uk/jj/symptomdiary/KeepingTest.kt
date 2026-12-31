@@ -69,7 +69,7 @@ class KeepingTest {
         val f = Backup.read(ByteArrayInputStream(b), key); assertEquals(2, f.entries); assertEquals(3, f.photos); assertEquals(now, f.made)
         val s = Store(file(), TestSealer()); s.updateSettings { it.copy(onboarded = true, lockEnabled = true, pinHash = "h", pinSalt = "s", launcherIcon = "sage", backup = BackupPlan(key = "k", salt = "s")) }; s.save(Log(9, "rash", "Rash", now, 2, photos = listOf(99))); s.photos.save(99, byteArrayOf(1))
         assertTrue(Backup.restore(s, { ByteArrayInputStream(b) }, key)); assertEquals(a.logs.value, s.logs.value); assertEquals(a.visits.value, s.visits.value); assertArrayEquals(a.photos.open(51), s.photos.open(51)); assertNull("a picture from the old diary doesn't linger", s.photos.open(99))
-        val x = s.settings.value; assertTrue(x.lockEnabled); assertEquals("h", x.pinHash); assertEquals("sage", x.launcherIcon); assertEquals("k", x.backup.key); assertFalse(x.rough); assertEquals("Notes & things", x.appTitle)
+        val x = s.settings.value; assertTrue(x.lockEnabled); assertEquals("h", x.pinHash); assertEquals("sage", x.launcherIcon); assertEquals("k", x.backup.key); assertFalse(x.rough); assertEquals("this phone keeps its own name for the app", "Symptom Diary", x.appTitle)
     }
     @Test fun nothingPrivateToThePhoneIsInABackup() { val s = full(); s.updateSettings { it.copy(pinHash = "PINHASH", backup = BackupPlan(key = "SECRETKEY")) }; val j = s.export().toString(); assertFalse("PINHASH" in j); assertFalse("SECRETKEY" in j) }
 
@@ -116,9 +116,9 @@ class KeepingTest {
         val z = ZoneId.of("Europe/London"); val eve = java.time.ZonedDateTime.of(2026, 3, 28, 21, 0, 0, 0, z).toInstant().toEpochMilli(); val at = java.time.Instant.ofEpochMilli(Reminders.next(1200, eve, z)).atZone(z); assertEquals("right through a clock change", 20, at.hour); assertEquals(29, at.dayOfMonth)
     }
     @Test fun remindersAreQuietAndOffUntilAsked() {
-        val s = full(); s.delete(1); s.delete(2); val am = shadowOf(c.getSystemService(AlarmManager::class.java)); val nm = shadowOf(c.getSystemService(NotificationManager::class.java)); val t0 = System.currentTimeMillis(); shadowOf(c).grantPermissions(android.Manifest.permission.POST_NOTIFICATIONS)
+        val s = full(); s.delete(1); s.delete(2); val am = shadowOf(c.getSystemService(AlarmManager::class.java)); val nm = shadowOf(c.getSystemService(NotificationManager::class.java)); val t0 = LocalDate.now().atTime(19, 0).atZone(zone).toInstant().toEpochMilli(); shadowOf(c).grantPermissions(android.Manifest.permission.POST_NOTIFICATIONS)
         val had = am.scheduledAlarms.size; Reminders.schedule(c, s, t0); assertEquals(had, am.scheduledAlarms.size); assertFalse(Reminders.fire(c, s, Reminders.Kind.DAY, t0)); assertEquals(0, nm.size())
-        s.updateSettings { it.copy(remind = true, remindVisits = true) }; s.saveVisit(Visit(4, "GP", t0 + 20 * 3_600_000L)); Reminders.schedule(c, s, t0); assertEquals(had + 2, am.scheduledAlarms.size); Reminders.schedule(c, s, t0); assertEquals("never doubled", had + 2, am.scheduledAlarms.size)
+        s.updateSettings { it.copy(remind = true, remindVisits = true) }; s.saveVisit(Visit(4, "GP", t0 + 14 * 3_600_000L)); Reminders.schedule(c, s, t0); assertEquals(had + 2, am.scheduledAlarms.size); Reminders.schedule(c, s, t0); assertEquals("never doubled", had + 2, am.scheduledAlarms.size)
         assertTrue(Reminders.fire(c, s, Reminders.Kind.DAY, t0)); assertTrue(Reminders.fire(c, s, Reminders.Kind.VISIT, t0)); assertEquals(2, nm.size())
         nm.allNotifications.forEach { n -> val w = (n.extras.getCharSequence("android.title").toString() + " " + n.extras.getCharSequence("android.text")).lowercase(); listOf("symptom", "health", "pain", "doctor", "gp", "appointment").forEach { assertFalse("$w says $it", it in w.replace("symptom diary", "")) } }
         s.save(Log(88, "cough", "Cough", t0, 2)); assertFalse("already logged today", Reminders.fire(c, s, Reminders.Kind.DAY, t0)); s.updateSettings { it.copy(remind = false, remindVisits = false) }; Reminders.schedule(c, s, t0); assertEquals(had, am.scheduledAlarms.size)

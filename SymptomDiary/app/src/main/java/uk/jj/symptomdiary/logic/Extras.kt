@@ -70,8 +70,8 @@ object Readings {
         }
     }
 
-    /** A typed number, with a comma or a dot. Null when it isn't one. */
-    fun number(typed: String): Double? = typed.trim().replace(',', '.').toDoubleOrNull()?.takeIf { it.isFinite() }
+    /** A typed number, with a comma or a dot, in the digits of any keyboard. Null when it isn't one. */
+    fun number(typed: String): Double? = typed.trim().map { c -> Character.digit(c, 10).let { if (it >= 0) '0' + it else c } }.joinToString("").replace(',', '.').toDoubleOrNull()?.takeIf { it.isFinite() }
     /** True when a typed value could be real for this kind of reading. */
     fun plausible(k: ReadingKind, kept: Double) = kept in k.low..k.high
 }

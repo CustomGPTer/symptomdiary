@@ -44,8 +44,18 @@ import kotlinx.coroutines.withContext
 import uk.jj.symptomdiary.R
 import uk.jj.symptomdiary.report.*
 
-/** The next appointment, or the newest one without a date. One that's more than a day past is done with. */
-fun nextVisit(l: List<Visit>, person: Long, now: Long): Visit? = l.filter { it.person == person && (it.time == null || it.time > now - DAY_MS) }.minByOrNull { it.time ?: Long.MAX_VALUE }
+/** How long after it starts an appointment is taken to be over. */
+private const val OVER = 3 * HOUR_MS
+
+/** The next appointment, or the newest one without a date. */
+fun nextVisit(l: List<Visit>, person: Long, now: Long): Visit? = l.filter { it.person == person && (it.time == null || it.time > now - OVER) }.minWithOrNull(compareBy<Visit> { it.time ?: Long.MAX_VALUE }.thenByDescending { it.id })
+
+/** The one to show on Today: anything today or tomorrow, then one from the last day so what was said can still be written down, then the rest of the week. */
+fun visitForToday(l: List<Visit>, person: Long, now: Long): Visit? {
+    val mine = l.filter { it.person == person && it.time != null }; val next = mine.filter { it.time!! > now - OVER }.minByOrNull { it.time!! }
+    if (next != null && epochDay(next.time!!) <= epochDay(now) + 1) return next
+    return mine.filter { it.time!! in now - DAY_MS..now - OVER }.maxByOrNull { it.time!! } ?: next?.takeIf { it.time!! - now < 7 * DAY_MS }
+}
 
 /** Puts a question with the next appointment, starting one if there isn't any. The same question isn't added twice. */
 fun addQuestion(store: Store, now: Long, text: String) {
@@ -79,11 +89,17 @@ private val asks = listOf("What could be causing this?", "What tests might help?
 fun VisitScreen(store: Store, platform: Platform, nav: Nav, id: Long) {
     val p = LocalPalette.current; val all by store.visits.collectAsState(); val v = all.firstOrNull { it.id == id }; if (v == null) { LaunchedEffect(Unit) { nav.backFrom(Route.VisitOf(id)) }; return }
     val now = platform.now(); var who by rememberDraft("who") { mutableStateOf(v.who) }; var concern by rememberDraft("concern") { mutableStateOf(v.concern) }; var notes by rememberDraft("notes") { mutableStateOf(v.notes) }; var extra by rememberDraft("extra") { mutableStateOf("") }; var drop by remember { mutableStateOf<ToAsk?>(null) }; var picking by remember { mutableStateOf("") }; var ask by remember { mutableStateOf(false) }
-    fun keep(f: (Visit) -> Visit = { it }) { val n = f(v).copy(who = who.trim(), concern = concern.trim(), notes = notes.trim()); if (n != v) store.saveVisit(n) }
+    fun keep(f: (Visit) -> Visit = { it }) { val old = store.visits.value.firstOrNull { it.id == id } ?: return; val n = f(old).copy(who = who.trim(), concern = concern.trim(), notes = notes.trim()); if (n != old) store.saveVisit(n) }
+    // What's been written is looked at once, on the way out of this page, however it was saved.
+    val kept = LocalDraft.current; var looked by rememberDraft("looked") { mutableStateOf("${v.concern} ${v.notes}") }
+    fun worrying(): Boolean { val said = "$concern $notes"; val w = said != looked && CrisisPhrases.matches(said); looked = said; return w }
     // A question typed but not added goes in with the rest.
     fun keepAll() { val x = extra.trim(); extra = ""; keep { if (x.isEmpty()) it else it.copy(questions = it.questions + ToAsk(x)) } }
     Unsaved(who.trim() != v.who || concern.trim() != v.concern || notes.trim() != v.notes || extra.isNotBlank())
-    fun leave() { val worry = (concern + notes) != (v.concern + v.notes) && CrisisPhrases.matches("$concern $notes"); val blank = who.isBlank() && concern.isBlank() && notes.isBlank() && extra.isBlank() && v.questions.isEmpty() && v.time == null; if (blank) store.deleteVisit(id) else keepAll(); nav.back(); if (worry) nav.support = true }
+    // The next page can change what's kept here, such as what was said, so this one reads it afresh on the way back.
+    fun go(r: Route) { keepAll(); val worry = worrying(); kept?.forget(""); nav.go(r); if (worry) nav.support = true }
+    KeepTyped { keep() }
+    fun leave() { val worry = worrying(); val blank = who.isBlank() && concern.isBlank() && notes.isBlank() && extra.isBlank() && v.questions.isEmpty() && v.time == null; if (blank) store.deleteVisit(id) else keepAll(); nav.back(); if (worry) nav.support = true }
     OnBack(!nav.support && nav.urgent == null) { leave() }
     Column(Modifier.fillMaxSize().imePadding()) {
         TopBar(v.title(), onBack = { leave() })
@@ -101,9 +117,9 @@ fun VisitScreen(store: Store, platform: Platform, nav: Nav, id: Long) {
                 val more = asks.filter { a -> v.questions.none { it.text == t(a) } }; if (more.isNotEmpty()) { Gap(14.dp); Text(t("Often useful"), style = Type.small, color = p.inkSoft); Gap(8.dp); ChipFlow { more.forEach { a -> SelectChip(t(a), false, Modifier.testTag("ask_${asks.indexOf(a)}")) { keep { it.copy(questions = it.questions + ToAsk(t(a))) } } } } }
             }
             if (v.time != null && v.time < now || notes.isNotBlank()) { SectionLabel(t("What was said")); Field(notes, { notes = it.take(4000) }, t("Advice, results and what happens next"), minHeight = 96.dp, tag = "visit_notes") }
-            Gap(18.dp); SecondaryButton(t("Make a PDF for them"), Modifier.fillMaxWidth().testTag("visit_pdf"), icon = Icons.Outlined.Description) { keepAll(); nav.go(Route.ReportFor(id)) }; Gap(6.dp); TextButtonCalm(t("Delete this appointment"), color = p.danger) { ask = true }; Gap(20.dp)
+            Gap(18.dp); SecondaryButton(t("Make a PDF for them"), Modifier.fillMaxWidth().testTag("visit_pdf"), icon = Icons.Outlined.Description) { go(Route.ReportFor(id)) }; Gap(6.dp); TextButtonCalm(t("Delete this appointment"), color = p.danger) { ask = true }; Gap(20.dp)
         }
-        Box(Modifier.navigationBarsPadding().padding(horizontal = 20.dp, vertical = 12.dp)) { PrimaryButton(t("Open for the appointment"), Modifier.fillMaxWidth().testTag("visit_open"), icon = Icons.Outlined.OpenInFull) { keepAll(); nav.go(Route.Room(id)) } }
+        Box(Modifier.navigationBarsPadding().padding(horizontal = 20.dp, vertical = 12.dp)) { PrimaryButton(t("Open for the appointment"), Modifier.fillMaxWidth().testTag("visit_open"), icon = Icons.Outlined.OpenInFull) { go(Route.Room(id)) } }
     }
     if (picking.isNotEmpty() && !LocalLocked.current) WhenDialog(picking == "day", v.time ?: java.time.LocalDate.now().atTime(9, 0).atZone(java.time.ZoneId.systemDefault()).toInstant().toEpochMilli(), now, { picking = "" }, ahead = true) { x -> keep { it.copy(time = x) }; picking = if (picking == "day" && v.time == null) "time" else "" }
     drop?.let { q -> Ask(t("Remove this question?"), t("It's only kept in this app, so it can't be brought back.‖question"), t("Remove"), t("Keep it"), danger = true, onNo = { drop = null }) { drop = null; keep { x -> x.copy(questions = x.questions - q) } } }
@@ -116,7 +132,10 @@ fun RoomScreen(store: Store, platform: Platform, nav: Nav, id: Long) {
     val p = LocalPalette.current; val all by store.visits.collectAsState(); val v = all.firstOrNull { it.id == id }; if (v == null) { LaunchedEffect(Unit) { nav.backFrom(Route.Room(id)) }; return }
     val mine = rememberMine(store); val custom by store.custom.collectAsState(); val now = platform.now(); val to = epochDay(now); val from = to - 27; var notes by rememberDraft("notes") { mutableStateOf(v.notes) }; Unsaved(notes.trim() != v.notes)
     DisposableEffect(Unit) { platform.awake(true); onDispose { platform.awake(false) } }
-    fun leave() { if (notes.trim() != v.notes) store.saveVisit(v.copy(notes = notes.trim())); nav.back() }
+    val first by rememberDraft("first") { mutableStateOf(v.notes) }
+    fun keep() { val old = store.visits.value.firstOrNull { it.id == id } ?: return; if (notes.trim() != old.notes) store.saveVisit(old.copy(notes = notes.trim())) }
+    fun leave() { keep(); nav.back(); if (notes.trim() != first && CrisisPhrases.matches(notes)) nav.support = true }
+    KeepTyped { keep() }
     OnBack(!nav.support && nav.urgent == null) { leave() }
     val logs = remember(mine) { mine.logs.filter { epochDay(it.time) in from..to } }; val big = Type.title.copy(lineHeight = Type.title.lineHeight * 1.08f)
     Column(Modifier.fillMaxSize().imePadding()) {
@@ -136,6 +155,9 @@ fun RoomScreen(store: Store, platform: Platform, nav: Nav, id: Long) {
 
 /* ---------------- The PDF ---------------- */
 
+/** The pages, with what they were made from. */
+private class Made(val choice: ReportChoice, val named: Boolean, val mine: Mine, val report: Report)
+
 @Composable
 fun ReportScreen(store: Store, platform: Platform, nav: Nav, visit: Long?) {
     val p = LocalPalette.current; val mine = rememberMine(store); val s by store.settings.collectAsState(); val custom by store.custom.collectAsState(); val visits by store.visits.collectAsState(); val now = remember { platform.now() }; val to = epochDay(now)
@@ -150,9 +172,13 @@ fun ReportScreen(store: Store, platform: Platform, nav: Nav, visit: Long?) {
         Fonts(g(R.font.newsreader_medium), g(R.font.dmsans_regular), g(R.font.dmsans_medium), g(R.font.dmsans_semibold)) }
     val choice = ReportChoice(from, to, out.toSet(), v?.concern ?: "", v?.questions?.map { it.text } ?: emptyList(), detail, notes, meds, reads, days, cycle && mine.me.cycle, photos)
     val logs = remember(mine, from) { mine.logs.filter { epochDay(it.time) <= to && Stats.lastDay(it, now) >= from } }
-    val report by produceState<Report?>(null, choice, named, mine) { value = withContext(Dispatchers.Default) { Report(fonts, ReportData(if (named) mine.me.name else "", mine.logs, mine.good, mine.meds, mine.doses, mine.readings, mine.checkIns, if (mine.me.cycle) mine.flow else emptyList(), custom, s, now) { store.photos.open(it) }, choice) } }
+    val made by produceState<Made?>(null, choice, named, mine) { value = withContext(Dispatchers.Default) { Made(choice, named, mine, Report(fonts, ReportData(if (named) mine.me.name else "", mine.logs, mine.good, mine.meds, mine.doses, mine.readings, mine.checkIns, if (mine.me.cycle) mine.flow else emptyList(), custom, s, now) { store.photos.open(it) }, choice)) } }
+    val report = made?.report
     val file = t("Symptom summary") + " " + localDate(now)
-    fun send(w: PdfWay) { report?.let { r -> platform.pdf(w, file) { o -> r.write(o) } } }
+    // The pages on show can be a moment behind what's ticked. Nothing goes out until they match, so something just unticked is never sent.
+    var wanted by remember { mutableStateOf<PdfWay?>(null) }; val ready = made?.takeIf { it.choice == choice && it.named == named && it.mine === mine }?.report
+    LaunchedEffect(ready, wanted) { val r = ready; val w = wanted; if (r != null && w != null) { wanted = null; platform.pdf(w, file) { o -> r.write(o) } } }
+    fun send(w: PdfWay) { wanted = w }
     Column(Modifier.fillMaxSize()) {
         TopBar(t("PDF for a doctor"), onBack = { nav.back() })
         Column(Modifier.weight(1f).verticalScroll(rememberScrollState())) {

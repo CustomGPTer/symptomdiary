@@ -14,7 +14,6 @@ import android.content.Intent
 import android.os.Build
 import uk.jj.symptomdiary.data.Store
 import uk.jj.symptomdiary.data.Visit
-import uk.jj.symptomdiary.logic.DAY_MS
 import uk.jj.symptomdiary.logic.epochDay
 import uk.jj.symptomdiary.logic.t
 import java.time.Instant
@@ -40,7 +39,17 @@ object Reminders {
     }
 
     /** Six the evening before an appointment, or two hours before one added later than that. Null when there's nothing left to say. */
-    fun forVisit(v: Visit, now: Long, zone: ZoneId = ZoneId.systemDefault()): Long? { val at = v.time ?: return null; val eve = Instant.ofEpochMilli(at).atZone(zone).toLocalDate().minusDays(1).atTime(18, 0).atZone(zone).toInstant().toEpochMilli(); return listOf(eve, at - 2 * 3_600_000L).firstOrNull { it > now } }
+    fun forVisit(v: Visit, now: Long, zone: ZoneId = ZoneId.systemDefault()): Long? { val at = v.time ?: return null; return listOf(evening(at, zone), at - 2 * 3_600_000L).firstOrNull { it > now } }
+    private fun evening(at: Long, zone: ZoneId = ZoneId.systemDefault()) = Instant.ofEpochMilli(at).atZone(zone).toLocalDate().minusDays(1).atTime(18, 0).atZone(zone).toInstant().toEpochMilli()
+
+    /**
+     * Which appointments have been mentioned, so each is only mentioned once. They're kept as codes that say nothing about
+     * the appointment, change if it's moved, and are forgotten when it's deleted.
+     */
+    private fun told(c: Context) = c.getSharedPreferences("symptomdiary_told", Context.MODE_PRIVATE)
+    private fun code(v: Visit) = (v.id.toString() + "/" + v.time).hashCode().toString()
+    private fun untold(c: Context, store: Store): List<Visit> { val had = told(c).getStringSet("visits", null) ?: emptySet(); return store.visits.value.filter { it.time != null && code(it) !in had } }
+    private fun tell(c: Context, store: Store, l: List<Visit>) { val all = store.visits.value.map { code(it) }.toSet(); val had = told(c).getStringSet("visits", null) ?: emptySet(); told(c).edit().putStringSet("visits", (had + l.map { code(it) }).filter { it in all }.toSet()).apply() }
 
     /** A day with something already in it doesn't need a reminder. */
     fun needed(store: Store, now: Long): Boolean { val d = epochDay(now); return store.logs.value.none { epochDay(it.time) == d } && store.goodDays.value.none { it.day == d } && store.checkIns.value.none { it.day == d } }
@@ -49,18 +58,19 @@ object Reminders {
 
     fun schedule(c: Context, store: Store, now: Long = System.currentTimeMillis()) {
         val am = c.getSystemService(AlarmManager::class.java) ?: return; if (store.openFailed.value) return; val s = store.settings.value
-        val at = mapOf(Kind.DAY to if (s.remind) next(s.remindAt.coerceIn(0, 1439), now) else null, Kind.VISIT to if (s.remindVisits) store.visits.value.mapNotNull { forVisit(it, now) }.minOrNull() else null)
+        val at = mapOf(Kind.DAY to if (s.remind) next(s.remindAt.coerceIn(0, 1439), now) else null, Kind.VISIT to if (s.remindVisits) untold(c, store).mapNotNull { forVisit(it, now) }.minOrNull() else null)
         at.forEach { (k, x) -> if (x == null) am.cancel(token(c, k)) else am.setAndAllowWhileIdle(AlarmManager.RTC_WAKEUP, x, token(c, k)) }
     }
 
     fun fire(c: Context, store: Store, k: Kind, now: Long = System.currentTimeMillis()): Boolean {
-        val s = store.settings.value
-        val on = when (k) { Kind.DAY -> s.remind && needed(store, now); Kind.VISIT -> s.remindVisits && store.visits.value.any { v -> v.time != null && v.time > now && v.time - now < 2 * DAY_MS } }
+        val s = store.settings.value; val soon = untold(c, store).filter { v -> v.time!! > now && evening(v.time) <= now }
+        val on = when (k) { Kind.DAY -> s.remind && needed(store, now); Kind.VISIT -> s.remindVisits && soon.isNotEmpty() }
         if (!on || !allowed(c)) return false
         val nm = c.getSystemService(NotificationManager::class.java); val ch = if (k == Kind.DAY) "daily" else "planned"
         nm.createNotificationChannel(NotificationChannel(ch, if (k == Kind.DAY) t("Daily moment") else t("Something planned"), NotificationManager.IMPORTANCE_DEFAULT))
         val open = PendingIntent.getActivity(c, 60 + k.ordinal, open(c, if (k == Kind.DAY) "day" else "visit"), PendingIntent.FLAG_UPDATE_CURRENT or PendingIntent.FLAG_IMMUTABLE)
         nm.notify(70 + k.ordinal, Notification.Builder(c, ch).setSmallIcon(R.drawable.ic_notify).setColor(0xFF8A4470.toInt()).setContentTitle(s.appTitle).setContentText(if (k == Kind.DAY) t("A moment for you. How was today?") else t("You have something planned soon. Tap to get ready.")).setContentIntent(open).setAutoCancel(true).setVisibility(Notification.VISIBILITY_PRIVATE).build())
+        if (k == Kind.VISIT) tell(c, store, soon)
         return true
     }
 
@@ -73,7 +83,7 @@ class ReminderReceiver : BroadcastReceiver() {
     override fun onReceive(c: Context, i: Intent) { val store = (c.applicationContext as SymptomApp).store; Reminders.kind(i)?.let { Reminders.fire(c, store, it) }; Reminders.schedule(c, store) }
 }
 
-/** Alarms are lost when a phone restarts, the app updates or the clock changes, so they're set again. */
+/** Alarms are lost when a phone restarts, the app updates or the clock changes, so they're set again. The widget follows the date and the phone's language too. */
 class RestartReceiver : BroadcastReceiver() {
-    override fun onReceive(c: Context, i: Intent) { if (i.action in setOf(Intent.ACTION_BOOT_COMPLETED, Intent.ACTION_MY_PACKAGE_REPLACED, Intent.ACTION_TIME_CHANGED, Intent.ACTION_TIMEZONE_CHANGED)) Reminders.schedule(c, (c.applicationContext as SymptomApp).store) }
+    override fun onReceive(c: Context, i: Intent) { if (i.action in setOf(Intent.ACTION_BOOT_COMPLETED, Intent.ACTION_MY_PACKAGE_REPLACED, Intent.ACTION_TIME_CHANGED, Intent.ACTION_TIMEZONE_CHANGED, Intent.ACTION_LOCALE_CHANGED)) { val app = c.applicationContext as SymptomApp; app.loadWords(); Reminders.schedule(c, app.store); DayWidget.refresh(c) } }
 }

@@ -36,6 +36,14 @@ object BackupFiles {
         return ok
     }
 
+    /** Writes one backup to a place the person picked. Null when no password is set, or the diary can't be read. */
+    fun writer(c: Context, store: Store): ((java.io.OutputStream) -> Unit)? {
+        val b = store.settings.value.backup; if (!b.ready || store.openFailed.value) return null
+        return { out -> Backup.proved(store, c.cacheDir, { out }, Vault.bytes(b.key), Vault.bytes(b.salt), System.currentTimeMillis()) }
+    }
+    /** Notes that one has been made. [mark] is what the diary looked like when it was. */
+    fun saved(store: Store, mark: String) = store.updateSettings { it.copy(backup = it.backup.copy(lastAt = System.currentTimeMillis(), lastHash = mark, problem = false)) }
+
     /** True at most once a day, and only when the diary has changed since the last one. */
     fun due(store: Store, now: Long = System.currentTimeMillis()): Boolean { val b = store.settings.value.backup; return b.auto && b.ready && b.folder.isNotEmpty() && !store.openFailed.value && now - b.lastAt > 20 * 3_600_000L && Backup.mark(store) != b.lastHash }
 

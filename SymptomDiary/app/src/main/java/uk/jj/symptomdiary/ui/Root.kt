@@ -3,6 +3,7 @@
 // Forks must keep the torusapps.com credit. See NOTICE.
 package uk.jj.symptomdiary.ui
 
+import androidx.compose.foundation.selection.selectable
 import androidx.compose.animation.*
 import androidx.compose.animation.core.*
 import androidx.compose.foundation.*
@@ -155,6 +156,8 @@ private fun routeOf(w: org.json.JSONArray): Route? = runCatching {
 }.getOrNull()
 
 open class Nav {
+    /** A backup picked after Android had closed the screen that asked for it. */
+    var restoring by mutableStateOf<(() -> java.io.InputStream)?>(null)
     val stack = mutableStateListOf<Route>(Route.Tabs)
     private val drafts = mutableMapOf<Route, Kept>()
     fun draft(route: Route): Kept? = if (route in stack) drafts.getOrPut(route) { Kept() } else null
@@ -203,6 +206,10 @@ open class Nav {
     fun home(tab: Int = 0) { if (stack.size > 1) Taps.moved(); drafts.clear(); while (stack.size > 1) stack.removeAt(stack.lastIndex); this.tab = tab }
 }
 
+/** For the pages that save by themselves: what's been typed is saved when the app is put away too, so closing it from the recent apps loses nothing. */
+@Composable
+internal fun KeepTyped(keep: () -> Unit) { val latest by rememberUpdatedState(keep); androidx.lifecycle.compose.LifecycleEventEffect(androidx.lifecycle.Lifecycle.Event.ON_STOP) { latest() } }
+
 class LockGate { var locked by mutableStateOf(false) }
 
 /** True while the app lock covers the diary. Dialogs check it so nothing pops up over the lock screen. */
@@ -222,12 +229,14 @@ fun SymptomRoot(store: Store, platform: Platform, gate: LockGate = remember { Lo
         // replacing it, so a half-written entry is still there afterwards.
         var opened by remember { mutableStateOf(false) }
         if (!locked && !splash && settings.onboarded) opened = true
-        StatusIcons(light = splash || (!locked && settings.onboarded && nav.top == Route.Breathe && !nav.support && nav.urgent == null) || (!locked && settings.onboarded && nav.stack.size == 1 && nav.tab == 0 && skyAt(hourOf(platform.now()), p.dark).night && !nav.support && nav.urgent == null) || p.dark || settings.rough)
+        StatusIcons(light = splash || (!locked && settings.onboarded && nav.top == Route.Breathe && !nav.support && nav.urgent == null) || (!locked && settings.onboarded && nav.stack.size == 1 && nav.tab == 0 && nav.restoring == null && skyAt(hourOf(platform.now()), p.dark).night && !nav.support && nav.urgent == null) || p.dark || settings.rough)
         androidx.lifecycle.compose.LifecycleResumeEffect(settings.onboarded, settings.air) { if (settings.onboarded && settings.air && platform.hasPressure()) platform.pressure { store.addAir(platform.now(), it) }; onPauseOrDispose { } }
         Box(Modifier.fillMaxSize().then(Taps.guard).background(p.bg)) {
+            val picked = nav.restoring
             when {
                 openFailed -> OpenFailedScreen(store)
                 splash -> OpeningScreen(settings.appTitle) { splash = false }
+                picked != null && !locked -> RestoreScreen(store, platform, picked, onClose = { nav.restoring = null }) { nav.restoring = null; nav.home(0) }
                 !settings.onboarded -> Onboarding(store, platform)
                 else -> {
                     if (opened) Box(Modifier.fillMaxSize().then(if (locked) Modifier.alpha(0f).clearAndSetSemantics { } else Modifier)) {
@@ -353,7 +362,7 @@ private fun TabsHost(store: Store, platform: Platform, nav: Nav) {
 @Composable
 private fun RowScope.NavItem(label: String, icon: ImageVector, selectedIcon: ImageVector, selected: Boolean, onClick: () -> Unit) {
     val p = LocalPalette.current
-    Column(Modifier.weight(1f).testTag("tab_$label").clip(RoundedCornerShape(20.dp)).clickable(role = Role.Tab, onClick = onClick).padding(vertical = 6.dp), horizontalAlignment = Alignment.CenterHorizontally) {
+    Column(Modifier.weight(1f).testTag("tab_$label").clip(RoundedCornerShape(20.dp)).selectable(selected, role = Role.Tab, onClick = onClick).padding(vertical = 6.dp), horizontalAlignment = Alignment.CenterHorizontally) {
         Box(Modifier.clip(CircleShape).background(if (selected) p.accentSoft else p.surface).padding(horizontal = 16.dp, vertical = 4.dp)) {
             Icon(if (selected) selectedIcon else icon, null, tint = if (selected) p.accent else p.inkSoft, modifier = Modifier.size(24.dp))
         }

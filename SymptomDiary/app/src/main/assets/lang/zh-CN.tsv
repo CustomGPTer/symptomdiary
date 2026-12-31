@@ -93,7 +93,6 @@ Lately	最近
 The app keeps a record of what you took. It never suggests a dose: follow the label, your doctor or your pharmacist.	应用只记录你用了什么，从不建议剂量：请遵照标签、医生或药师的说明。
 Add a medicine	添加药物
 Remove %s?	移除 %s？
-Remove this question?	移除这个问题？
 It leaves your list. What you've already logged stays in your diary.	它会从列表中消失。已记录的内容仍留在日记里。
 Remove	移除
 Didn't help	没有帮助
@@ -521,7 +520,6 @@ Close	关闭
 Delete photo	删除照片
 Delete this photo?	删除这张照片？
 It's only kept in this app, so it can't be brought back.	它只保存在此应用中，删除后无法恢复。
-It's only kept in this app, so it can't be brought back.‖question	它只保存在此应用中，删除后无法恢复。
 Flash on	打开闪光灯
 Flash off	关闭闪光灯
 The camera couldn't be opened. Another app may be using it.	无法打开相机。可能有其他应用在使用。
@@ -2744,3 +2742,7 @@ to	至
 %d h	%d 小时
 %s: %s	%s：%s
 Good‖day	好
+There's no app here that can do that.	这部设备上没有可以执行此操作的应用。
+The PDF wasn't saved. Please try again.	PDF 未保存。请重试。
+Remove this question?	移除这个问题？
+It's only kept in this app, so it can't be brought back.‖question	它只保存在此应用中，删除后无法恢复。

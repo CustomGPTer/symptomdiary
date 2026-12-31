@@ -41,7 +41,7 @@ class FakePlatform(var clock: Long, private val where: String = "GB") : Platform
     override fun toast(text: String) {}
     override fun now() = clock
     override fun country() = where
-    override val versionName = "1.0.0"
+    override val versionName = "1.0.2"
     override fun autoCountry() = where
     var backupFile: File? = null; var folders = 0; var may = true; var tongue = ""
     override fun saveBackup(name: String, write: (java.io.OutputStream) -> Unit, done: (Boolean?) -> Unit) { val f = File(Files.createTempDirectory("bk").toFile(), name); f.outputStream().use(write); backupFile = f; done(true) }

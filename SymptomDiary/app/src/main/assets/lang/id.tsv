@@ -93,7 +93,6 @@ Lately	Belakangan
 The app keeps a record of what you took. It never suggests a dose: follow the label, your doctor or your pharmacist.	Aplikasi hanya mencatat apa yang Anda minum. Tak pernah menyarankan dosis: ikuti label, dokter, atau apoteker.
 Add a medicine	Tambah obat
 Remove %s?	Hapus %s?
-Remove this question?	Hapus pertanyaan ini?
 It leaves your list. What you've already logged stays in your diary.	Hilang dari daftar. Yang sudah dicatat tetap di buku harian.
 Remove	Hapus
 Didn't help	Tidak membantu
@@ -521,7 +520,6 @@ Close	Tutup
 Delete photo	Hapus foto
 Delete this photo?	Hapus foto ini?
 It's only kept in this app, so it can't be brought back.	Hanya ada di aplikasi ini, jadi tak bisa dikembalikan.
-It's only kept in this app, so it can't be brought back.‖question	Hanya ada di aplikasi ini, jadi tak bisa dikembalikan.
 Flash on	Lampu kilat nyala
 Flash off	Lampu kilat mati
 The camera couldn't be opened. Another app may be using it.	Kamera tak dapat dibuka. Mungkin sedang dipakai aplikasi lain.
@@ -2744,3 +2742,7 @@ to	sampai
 %d h	%d jam
 %s: %s	%s: %s
 Good‖day	Baik
+There's no app here that can do that.	Tidak ada aplikasi yang bisa melakukannya.
+The PDF wasn't saved. Please try again.	PDF belum tersimpan. Coba lagi.
+Remove this question?	Hapus pertanyaan ini?
+It's only kept in this app, so it can't be brought back.‖question	Hanya ada di aplikasi ini, jadi tak bisa dikembalikan.

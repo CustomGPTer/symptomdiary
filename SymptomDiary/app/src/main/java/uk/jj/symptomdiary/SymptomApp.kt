@@ -40,8 +40,12 @@ class SymptomApp : Application() {
         else store.updateSettings { it.copy(language = tag) }
         I18n.load(this, tag.ifEmpty { phones() }); DayWidget.refresh(this)
     }
-    /** The first of the phone's own languages that the app has. */
-    private fun phones(): String = I18n.best(android.content.res.Resources.getSystem().configuration.locales)
+    /** The phone's own languages, whatever has been chosen for this app. */
+    fun phoneLocales(): LocaleList = (if (Build.VERSION.SDK_INT >= 33) runCatching { getSystemService(android.app.LocaleManager::class.java).systemLocales }.getOrNull()?.takeIf { !it.isEmpty } else null) ?: android.content.res.Resources.getSystem().configuration.locales
+    /** The first of them that the app has. */
+    private fun phones(): String = I18n.best(phoneLocales())
+    /** The phone's language can change while only the widget and the reminders are in use. */
+    override fun onConfigurationChanged(newConfig: android.content.res.Configuration) { super.onConfigurationChanged(newConfig); val was = I18n.locale; loadWords(); if (I18n.locale != was) DayWidget.refresh(this) }
     fun loadWords() { I18n.load(this, language().ifEmpty { phones() }) }
 }
 

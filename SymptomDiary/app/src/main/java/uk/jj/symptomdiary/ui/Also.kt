@@ -318,17 +318,21 @@ fun CheckInScreen(store: Store, platform: Platform, nav: Nav, start: Long) {
     var day by rememberDraft("day") { mutableLongStateOf(start) }
     val had = mine.checkIns.firstOrNull { it.day == day }
     var overall by rememberDraft("overall$day") { mutableIntStateOf(had?.overall ?: 0) }; val f = rememberDraft("factors$day") { mutableStateMapOf<String, Int>().apply { had?.factors?.let { putAll(it) } } }; var note by rememberDraft("note$day") { mutableStateOf(had?.note ?: "") }
-    val none = mine.logs.none { epochDay(it.time) == day } && !(day == today && mine.logs.any { it.ongoing }); val clear = mine.good.any { it.day == day }
+    val none = !(day == today && mine.logs.any { it.ongoing }) && remember(mine.logs, day) { day !in Stats.peaks(mine.logs, emptyList(), platform.now()) }; val clear = mine.good.any { it.day == day }
     fun filled() = CheckIn(day, overall, f.toMap(), note.trim(), mine.me.id).takeIf { it != (had ?: CheckIn(day, person = mine.me.id)) }
     fun keep() { filled()?.let { store.saveCheckIn(it) } }
     Unsaved(filled() != null)
     // Leaving keeps what's been filled in, however it's done.
-    fun leave() { val worry = note != (had?.note ?: "") && CrisisPhrases.matches(note); keep(); nav.back(); if (worry) nav.support = true }
+    // The note is looked at once, on the way out, however it was saved.
+    var looked by rememberDraft("looked$day") { mutableStateOf(had?.note ?: "") }
+    fun worrying(): Boolean { val w = note != looked && CrisisPhrases.matches(note); looked = note; return w }
+    fun leave() { val worry = worrying(); keep(); nav.back(); if (worry) nav.support = true }
+    KeepTyped { keep() }
     OnBack(!nav.support && nav.urgent == null) { leave() }
     Column(Modifier.fillMaxSize().imePadding()) {
         TopBar(t("How was the day?"), onBack = { leave() })
         Column(Modifier.weight(1f).verticalScroll(rememberScrollState()).padding(horizontal = 20.dp)) {
-            Segmented(listOf(t("Yesterday"), t("Today")), if (day == today) 1 else 0) { i -> keep(); day = today - 1 + i }; Gap(18.dp)
+            Segmented(listOf(t("Yesterday"), t("Today")), if (day == today) 1 else 0) { i -> val worry = worrying(); keep(); day = today - 1 + i; if (worry) nav.support = true }; Gap(18.dp)
             CalmCard(Modifier.fillMaxWidth()) {
                 Text(t("Overall"), style = Type.heading, color = p.ink); Gap(12.dp)
                 Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(6.dp)) {
@@ -343,7 +347,7 @@ fun CheckInScreen(store: Store, platform: Platform, nav: Nav, start: Long) {
                 CalmCard(Modifier.fillMaxWidth()) { Factors.all.filter { it.id in s.factors }.forEachIndexed { i, x -> if (i > 0) Gap(18.dp); Text(t(x.ask), style = Type.bodyMedium, color = p.ink); Gap(8.dp); Choice3(x.answers.map { t(it) }, (f[x.id] ?: 0) - 1, x.id) { v -> if (f[x.id] == v + 1) f.remove(x.id) else f[x.id] = v + 1 } } }
             }
             SectionLabel(t("Anything to remember?")); Field(note, { note = it.take(2000) }, t("Your own words"), minHeight = 96.dp, tag = "checkin_note")
-            Gap(10.dp); TextButtonCalm(t("Choose what this asks"), color = p.accent) { keep(); nav.go(Route.Factors) }; Gap(20.dp)
+            Gap(10.dp); TextButtonCalm(t("Choose what this asks"), color = p.accent) { val worry = worrying(); keep(); nav.go(Route.Factors); if (worry) nav.support = true }; Gap(20.dp)
         }
         Box(Modifier.navigationBarsPadding().padding(horizontal = 20.dp, vertical = 12.dp)) { PrimaryButton(t("Save"), Modifier.fillMaxWidth().testTag("checkin_save")) { leave() } }
     }
@@ -384,7 +388,7 @@ fun FactorsScreen(store: Store, nav: Nav) {
 @Composable
 fun CycleScreen(store: Store, platform: Platform, nav: Nav) {
     val p = LocalPalette.current
-    val mine = rememberMine(store); val today = localDate(platform.now())
+    val mine = rememberMine(store); val today = localDate(seenNow(platform))
     var month by remember { mutableStateOf(today.withDayOfMonth(1)) }; var chosen by remember { mutableStateOf(today) }
     val flow = mine.flow.associate { it.day to it.amount }
     Column(Modifier.fillMaxSize()) {

@@ -51,6 +51,7 @@ fun TodayScreen(store: Store, platform: Platform, nav: Nav) {
     val todays = logs.filter { epochDay(it.time) == day }
     val going = logs.filter { it.ongoing }
     val isGood = good.any { it.day == day }
+    val lasting = remember(logs, day) { day in Stats.peaks(logs, emptyList(), now) }
     val hour = hourOf(now); val sky = skyAt(hour, p.dark)
     Column(Modifier.fillMaxSize().verticalScroll(rememberScrollState())) {
         Box(Modifier.fillMaxWidth().heightIn(min = 268.dp).clip(RoundedCornerShape(bottomStart = 34.dp, bottomEnd = 34.dp))) {
@@ -77,8 +78,8 @@ fun TodayScreen(store: Store, platform: Platform, nav: Nav) {
         Column(Modifier.padding(horizontal = 20.dp)) {
             Gap(18.dp)
             PrimaryButton(t("Log a symptom"), Modifier.fillMaxWidth().testTag("log_big"), icon = Icons.Outlined.Add, color = p.accent) { nav.go(Route.Pick()) }
-            // Only offered when it could be true: nothing logged today and nothing still going.
-            if (todays.isEmpty() && going.isEmpty()) {
+            // Only offered when it could be true: nothing logged today, nothing still going, and nothing from yesterday that lasted into today.
+            if (todays.isEmpty() && going.isEmpty() && !lasting) {
                 Gap(10.dp)
                 SecondaryButton(if (isGood) t("No symptoms today") else t("I've had no symptoms today"), Modifier.fillMaxWidth().testTag("good"), icon = if (isGood) Icons.Filled.CheckCircle else Icons.Outlined.WbSunny) { store.setGoodDay(day, !isGood, me.id) }
                 if (isGood) Text(t("Tap again to undo. Logging a symptom later will clear it."), style = Type.small, color = p.inkSoft, textAlign = TextAlign.Center, modifier = Modifier.fillMaxWidth().padding(top = 8.dp))
@@ -89,7 +90,7 @@ fun TodayScreen(store: Store, platform: Platform, nav: Nav) {
                 going.forEach { l -> GoingCard(l, Library.get(l.symptom, custom, l.name).name, now, s.simpleScale, onRate = { v -> store.rate(l.id, v, platform.now()); now = platform.now() }, onOver = { store.finish(l.id, platform.now()) }) { nav.go(Route.Detail(l.id)) }; Gap(10.dp) }
             }
 
-            nextVisit(store.visits.collectAsState().value, me.id, now)?.takeIf { v -> v.time != null && v.time - now < 7 * DAY_MS }?.let { v -> val soon = epochDay(v.time!!) <= day
+            visitForToday(store.visits.collectAsState().value, me.id, now)?.let { v -> val soon = epochDay(v.time!!) <= day
                 Gap(16.dp); CalmCard(Modifier.fillMaxWidth().testTag("visit_card"), onClick = { nav.go(if (soon) Route.Room(v.id) else Route.VisitOf(v.id)) }, border = if (soon) p.accent.copy(alpha = 0.45f) else null) { Row(verticalAlignment = Alignment.CenterVertically) { IconBubble(Icons.AutoMirrored.Outlined.EventNote, tint = p.accent, bg = p.accentSoft); Spacer(Modifier.width(14.dp)); Column(Modifier.weight(1f)) { Text(v.title(), style = Type.bodyMedium, color = p.ink); Text(whenSaid(v, now) + " · " + if (soon) t("Open it in large print") else t("Get ready"), style = Type.small, color = p.inkSoft) }; Icon(Icons.Outlined.ChevronRight, null, tint = p.inkFaint) } }
             }
             // Asked once, an hour or more after a medicine was taken, while it can still be remembered.

@@ -93,7 +93,6 @@ Lately	Di recente
 The app keeps a record of what you took. It never suggests a dose: follow the label, your doctor or your pharmacist.	L'app registra cosa hai preso. Non suggerisce mai dosi: segui il foglietto, il medico o il farmacista.
 Add a medicine	Aggiungi un medicinale
 Remove %s?	Rimuovere %s?
-Remove this question?	Rimuovere questa domanda?
 It leaves your list. What you've already logged stays in your diary.	Esce dalla lista. Ciò che hai già annotato resta nel diario.
 Remove	Rimuovi
 Didn't help	Non ha aiutato
@@ -521,7 +520,6 @@ Close	Chiudi
 Delete photo	Elimina foto
 Delete this photo?	Eliminare questa foto?
 It's only kept in this app, so it can't be brought back.	È solo in quest'app, quindi non si può recuperare.
-It's only kept in this app, so it can't be brought back.‖question	È solo in quest'app, quindi non si può recuperare.
 Flash on	Flash attivo
 Flash off	Flash spento
 The camera couldn't be opened. Another app may be using it.	Impossibile aprire la fotocamera. Forse la usa un'altra app.
@@ -2744,3 +2742,7 @@ to	al
 %d h	%d h
 %s: %s	%s: %s
 Good‖day	Buona
+There's no app here that can do that.	Qui non c'è un'app che possa farlo.
+The PDF wasn't saved. Please try again.	Il PDF non è stato salvato. Riprova.
+Remove this question?	Rimuovere questa domanda?
+It's only kept in this app, so it can't be brought back.‖question	È solo in quest'app, quindi non si può recuperare.
