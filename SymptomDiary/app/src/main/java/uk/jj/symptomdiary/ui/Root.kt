@@ -133,8 +133,55 @@ sealed interface Route {
     data object Licences : Route
 }
 
+/** Pages that can be opened again after Android closed the app, as words. */
+private fun Route.words(): org.json.JSONArray? {
+    fun a(vararg v: Any?) = org.json.JSONArray().apply { v.forEach { put(if (it is List<*>) org.json.JSONArray(it) else it ?: org.json.JSONObject.NULL) } }
+    return when (this) {
+        Route.Tabs -> a("tabs"); is Route.Pick -> a("pick", toFavourites); is Route.Rate -> a("rate", symptoms, editId, areas); is Route.Detail -> a("detail", id); Route.QuickList -> a("quick")
+        Route.Medicines -> a("medicines"); Route.Readings -> a("readings"); is Route.ReadingOf -> a("reading", kind); is Route.CheckIn -> a("checkin", day); Route.People -> a("people")
+        Route.Visits -> a("visits"); is Route.VisitOf -> a("visit", id); is Route.Room -> a("room", id); Route.OwnSymptoms -> a("own"); Route.Settings -> a("settings"); Route.AppIcon -> a("icon")
+        else -> null
+    }
+}
+
+private fun routeOf(w: org.json.JSONArray): Route? = runCatching {
+    fun list(i: Int) = w.getJSONArray(i).let { a -> (0 until a.length()).map { a.getString(it) } }
+    when (w.getString(0)) {
+        "tabs" -> Route.Tabs; "pick" -> Route.Pick(w.getBoolean(1)); "rate" -> Route.Rate(list(1), if (w.isNull(2)) null else w.getLong(2), list(3)); "detail" -> Route.Detail(w.getLong(1)); "quick" -> Route.QuickList
+        "medicines" -> Route.Medicines; "readings" -> Route.Readings; "reading" -> Route.ReadingOf(w.getString(1)); "checkin" -> Route.CheckIn(w.getLong(1)); "people" -> Route.People
+        "visits" -> Route.Visits; "visit" -> Route.VisitOf(w.getLong(1)); "room" -> Route.Room(w.getLong(1)); "own" -> Route.OwnSymptoms; "settings" -> Route.Settings; "icon" -> Route.AppIcon
+        else -> null
+    }
+}.getOrNull()
+
 open class Nav {
     val stack = mutableStateListOf<Route>(Route.Tabs)
+    private val drafts = mutableMapOf<Route, Kept>()
+    fun draft(route: Route): Kept? = if (route in stack) drafts.getOrPut(route) { Kept() } else null
+    private fun discard(route: Route) { drafts.remove(route)?.clear() }
+
+    /** True while any open page holds something that hasn't been saved. */
+    val unsaved: Boolean get() = stack.any { drafts[it]?.unsaved == true }
+
+    /** The open pages and what's half-finished on them, or null when there's nothing to lose. */
+    fun pack(): String? {
+        if (!unsaved) return null
+        val a = org.json.JSONArray()
+        stack.forEach { r -> r.words()?.let { w -> a.put(org.json.JSONObject().put("at", w).put("kept", drafts[r]?.pack()).put("unsaved", drafts[r]?.unsaved == true)) } }
+        return org.json.JSONObject().put("version", uk.jj.symptomdiary.BuildConfig.VERSION_CODE).put("tab", tab).put("screens", a).toString()
+    }
+
+    /** Opens again what [pack] put away. What an older version wrote is let go. */
+    fun unpack(text: String) {
+        val o = runCatching { org.json.JSONObject(text) }.getOrNull() ?: return
+        if (o.optInt("version") != uk.jj.symptomdiary.BuildConfig.VERSION_CODE) return
+        val a = o.optJSONArray("screens") ?: return
+        val back = (0 until a.length()).mapNotNull { i -> a.optJSONObject(i)?.let { x -> x.optJSONArray("at")?.let(::routeOf)?.let { it to Kept(x.optJSONObject("kept"), x.optBoolean("unsaved")) } } }
+        if (back.none { it.second.unsaved }) return
+        drafts.clear(); stack.clear(); stack.add(Route.Tabs); tab = o.optInt("tab").coerceIn(0, 3)
+        back.forEach { (r, k) -> if (r != Route.Tabs && r !in stack) { stack.add(r); drafts[r] = k } }
+    }
+
     var tab by mutableIntStateOf(0)
     var diaryFilter by mutableStateOf<String?>(null)
     var diaryQuery by mutableStateOf("")
@@ -149,11 +196,11 @@ open class Nav {
     val top get() = stack.last()
     /** Opens a screen. A second quick tap on the same thing doesn't open it twice. */
     fun go(r: Route) { if (top != r) { Taps.moved(); stack.add(r) } }
-    fun replace(r: Route) { Taps.moved(); stack.removeAt(stack.lastIndex); stack.add(r) }
-    fun back(): Boolean = if (stack.size > 1) { Taps.moved(); stack.removeAt(stack.lastIndex); true } else if (tab != 0) { tab = 0; true } else false
+    fun replace(r: Route) { Taps.moved(); discard(top); stack.removeAt(stack.lastIndex); stack.add(r) }
+    fun back(): Boolean = if (stack.size > 1) { Taps.moved(); discard(top); stack.removeAt(stack.lastIndex); true } else if (tab != 0) { tab = 0; true } else false
     /** Goes back only if this screen is still the one showing. */
     fun backFrom(r: Route) { if (top == r) back() }
-    fun home(tab: Int = 0) { if (stack.size > 1) Taps.moved(); while (stack.size > 1) stack.removeAt(stack.lastIndex); this.tab = tab }
+    fun home(tab: Int = 0) { if (stack.size > 1) Taps.moved(); drafts.clear(); while (stack.size > 1) stack.removeAt(stack.lastIndex); this.tab = tab }
 }
 
 class LockGate { var locked by mutableStateOf(false) }
@@ -190,7 +237,7 @@ fun SymptomRoot(store: Store, platform: Platform, gate: LockGate = remember { Lo
                             else AnimatedContent(nav.top, transitionSpec = {
                                 if (settings.reduceMotion) fadeIn(tween(120)) togetherWith fadeOut(tween(80))
                                 else (fadeIn(tween(260)) + slideInVertically(tween(320, easing = FastOutSlowInEasing)) { it / 18 }) togetherWith fadeOut(tween(160))
-                            }, label = "route") { RouteContent(it, store, platform, nav) }
+                            }, label = "route") { route -> val draft = remember(nav, route) { nav.draft(route) }; CompositionLocalProvider(LocalDraft provides draft) { RouteContent(route, store, platform, nav) } }
                         }
                     }
                     if (locked) LockScreen(settings, platform) { gate.locked = false }

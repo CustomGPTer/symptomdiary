@@ -61,12 +61,14 @@ fun PickScreen(store: Store, nav: Nav, toFavourites: Boolean) {
     val p = LocalPalette.current
     val mine = rememberMine(store); val s = mine.me; val logs = mine.logs
     val custom by store.custom.collectAsState()
-    var q by rememberSaveable { mutableStateOf("") }
-    var way by rememberSaveable { mutableIntStateOf(if (toFavourites || s.favourites.isEmpty() && logs.isEmpty()) 1 else 0) }
-    var chosen by rememberSaveable { mutableStateOf(listOf<String>()) }
-    var areas by rememberSaveable { mutableStateOf(listOf<String>()) }
-    var category by rememberSaveable { mutableIntStateOf(-1) }
-    var adding by rememberSaveable { mutableStateOf(false) }
+    val kept = LocalDraft.current
+    var q by rememberDraft("q") { mutableStateOf("") }
+    var way by rememberDraft("way") { mutableIntStateOf(if (toFavourites || s.favourites.isEmpty() && logs.isEmpty()) 1 else 0) }
+    var chosen by rememberDraft("chosen") { mutableStateOf(listOf<String>()) }
+    var areas by rememberDraft("areas") { mutableStateOf(listOf<String>()) }
+    var category by rememberDraft("category") { mutableIntStateOf(-1) }
+    var adding by rememberDraft("adding") { mutableStateOf(false) }
+    Unsaved(chosen.isNotEmpty() || adding)
     val toggle = { id: String -> chosen = if (id in chosen) chosen - id else chosen + id }
     val hits = remember(q, custom, I18n.locale) { Library.search(q, custom) }
     OnBack(!nav.support && nav.urgent == null && (q.isNotEmpty() || category >= 0 && way == 2)) { if (q.isNotEmpty()) q = "" else category = -1 }
@@ -134,7 +136,7 @@ fun PickScreen(store: Store, nav: Nav, toFavourites: Boolean) {
             }
         }
     }
-    if (adding) OwnForm(q.trim(), onClose = { adding = false }) { name, kind -> val c = store.addCustom(name, kind, Body.parts(areas)); if (c.id !in chosen) chosen = chosen + c.id; adding = false; q = "" }
+    if (adding) OwnForm(q.trim(), onClose = { adding = false; kept?.forget("own_") }) { name, kind -> val c = store.addCustom(name, kind, Body.parts(areas)); if (c.id !in chosen) chosen = chosen + c.id; adding = false; kept?.forget("own_"); q = "" }
 }
 
 /** Which everyday word matched, when it isn't in the name itself. */
@@ -202,11 +204,12 @@ fun BodyChooser(areas: List<String>, onAreas: (List<String>) -> Unit) {
 @Composable
 fun OwnForm(start: String, onClose: () -> Unit, onAdd: (String, String) -> Unit) {
     val p = LocalPalette.current
-    var name by rememberSaveable { mutableStateOf(start.replaceFirstChar { it.uppercase() }.take(60)) }
-    var kind by rememberSaveable { mutableStateOf("general") }
-    OnBack { onClose() }
+    val given = start.replaceFirstChar { it.uppercase() }.take(60)
+    var name by rememberDraft("own_name") { mutableStateOf(given) }
+    var kind by rememberDraft("own_kind") { mutableStateOf("general") }
+    val close = leaving(name != given || kind != "general", onClose)
     Column(Modifier.fillMaxSize().background(p.bg).imePadding()) {
-        TopBar(t("Your own symptom"), onBack = onClose)
+        TopBar(t("Your own symptom"), onBack = close)
         Column(Modifier.weight(1f).verticalScroll(rememberScrollState()).padding(horizontal = 20.dp)) {
             Gap(8.dp); Text(t("What do you call it?"), style = Type.bodyMedium, color = p.ink); Gap(8.dp)
             Field(name, { name = it.take(60) }, t("Your own words"), single = true, tag = "own_name"); Gap(22.dp)

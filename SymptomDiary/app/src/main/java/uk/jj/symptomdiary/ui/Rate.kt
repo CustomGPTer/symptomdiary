@@ -71,7 +71,7 @@ fun LevelPicker(level: Int, simple: Boolean, onChange: (Int) -> Unit) {
 }
 
 /** What is being filled in for one symptom before it's saved. */
-private class Draft(val id: String, from: Log?, areas: List<String>) {
+internal class Draft(val id: String, from: Log?, areas: List<String>) {
     var level by mutableIntStateOf(from?.level ?: 5)
     val areas = mutableStateListOf<String>().apply { addAll(from?.areas ?: areas) }
     val answers = mutableStateMapOf<String, List<String>>().apply { from?.answers?.let { putAll(it) } }
@@ -81,6 +81,17 @@ private class Draft(val id: String, from: Log?, areas: List<String>) {
     val photos = mutableStateListOf<Long>().apply { addAll(from?.photos ?: emptyList()) }
     var open by mutableStateOf(from != null)
     var touched by mutableStateOf(from != null)
+    /** Typed in "Something else" and not added yet. It's kept with the entry when that's saved. */
+    var trigger by mutableStateOf(""); var trying by mutableStateOf("")
+    val typing get() = trigger.isNotBlank() || trying.isNotBlank()
+
+    fun words() = Words.say(mapOf("level" to level, "areas" to areas.toList(), "answers" to answers.toMap(), "note" to note, "triggers" to triggers.toList(), "tried" to tried.toMap(), "photos" to photos.toList(), "open" to open, "touched" to touched, "trigger" to trigger, "trying" to trying))
+    @Suppress("UNCHECKED_CAST")
+    fun read(m: Map<String, Any?>) {
+        level = m["level"] as Int; areas.clear(); areas.addAll(m["areas"] as List<String>); answers.clear(); answers.putAll(m["answers"] as Map<String, List<String>>); note = m["note"] as String
+        triggers.clear(); triggers.addAll(m["triggers"] as List<String>); tried.clear(); tried.putAll(m["tried"] as Map<String, Int>); photos.clear(); photos.addAll(m["photos"] as List<Long>)
+        open = m["open"] as Boolean; touched = m["touched"] as Boolean; trigger = m["trigger"] as String; trying = m["trying"] as String
+    }
 }
 
 private val LASTED = listOf(5L, 15L, 30L, 60L, 120L, 240L, 480L)
@@ -92,20 +103,22 @@ fun RateScreen(store: Store, platform: Platform, nav: Nav, route: Route.Rate) {
     val s by store.settings.collectAsState()
     val custom by store.custom.collectAsState()
     val editing = remember { route.editId?.let { id -> store.logs.value.firstOrNull { it.id == id } } }
-    val drafts = remember { route.symptoms.map { id ->
+    val drafts = route.symptoms.mapIndexed { i, id -> rememberDraft("entry$i") {
         // Places pointed at on the body go only with symptoms that can be felt there.
         val sy = Library.get(id, store.custom.value); Draft(id, editing, route.areas.filter { a -> sy.parts.any { it in (Body.area(a)?.parts ?: emptyList()) } })
     } }
-    val opened = remember { platform.now() }
-    var start by remember { mutableLongStateOf(editing?.time ?: opened) }
+    val moment = rememberMoment(platform, "", editing?.time); val opened = moment.opened; val start = moment.at
     // 0 not said, 1 still going, 2 over
-    var state by remember { mutableIntStateOf(when { editing == null -> 0; editing.ongoing -> 1; editing.end != null -> 2; else -> 0 }) }
-    var lasted by remember { mutableLongStateOf(editing?.end?.let { (it - editing.time) / 60_000 } ?: 0L) }
+    val was = when { editing == null -> 0; editing.ongoing -> 1; editing.end != null -> 2; else -> 0 }; val ran = editing?.end?.let { (it - editing.time) / 60_000 } ?: 0L
+    var state by rememberDraft("state") { mutableIntStateOf(was) }
+    var lasted by rememberDraft("lasted") { mutableLongStateOf(ran) }
+    var warned by rememberDraft("warned") { mutableStateOf(editing != null) }
     var picking by remember { mutableStateOf("") }
     var leaving by remember { mutableStateOf(false) }
     // The camera and a photo open over this page, so nothing filled in here is lost.
     var shooting by remember { mutableStateOf<Draft?>(null) }; var viewing by remember { mutableStateOf<Pair<Draft, Long>?>(null) }
-    val dirty = drafts.any { it.touched && editing == null || it.note.isNotBlank() && it.note != (editing?.note ?: "") } || editing != null && (start != editing.time || drafts[0].let { it.level != editing.level || it.areas.toList() != editing.areas || it.answers.filterValues { v -> v.isNotEmpty() } != editing.answers || it.triggers.toList() != editing.triggers || it.tried.toMap() != editing.tried || it.photos.toList() != editing.photos })
+    val dirty = moment.chosen && editing == null || state != was || state == 2 && lasted != ran || drafts.any { it.typing || it.touched && editing == null || it.note.isNotBlank() && it.note != (editing?.note ?: "") } || editing != null && (start != editing.time || drafts[0].let { it.level != editing.level || it.areas.toList() != editing.areas || it.answers.filterValues { v -> v.isNotEmpty() } != editing.answers || it.triggers.toList() != editing.triggers || it.tried.toMap() != editing.tried || it.photos.toList() != editing.photos })
+    moment.Follow(platform, dirty); Unsaved(dirty || editing == null && drafts.size > 1)
     // Photos taken for an entry that isn't kept go with it.
     fun drop() { val kept = editing?.photos ?: emptyList(); drafts.flatMap { it.photos }.filter { it !in kept }.forEach { store.photos.delete(it) }; nav.back() }
     val leave: () -> Unit = { if (dirty) leaving = true else drop() }
@@ -113,13 +126,15 @@ fun RateScreen(store: Store, platform: Platform, nav: Nav, route: Route.Rate) {
 
     // Safety first: the matching card opens in full once, then stays as a line under the symptom.
     LaunchedEffect(Unit) {
-        if (editing == null) {
+        if (!warned) {
+            warned = true
             if (route.symptoms.any { it in UrgentCards.support }) nav.support = true
             else route.symptoms.firstNotNullOfOrNull { UrgentCards.forSymptom(it)?.takeIf { u -> u.id !in store.settings.value.urgentSeen } }?.let { u -> nav.urgent = u; store.updateSettings { it.copy(urgentSeen = it.urgentSeen + u.id) } }
         }
     }
     fun save() {
-        val now = platform.now()
+        val now = platform.now(); val start = moment.last(now)
+        drafts.forEach { it.addTyped(store) }
         val end = if (state == 2) minOf(start + lasted * 60_000, now).coerceAtLeast(start) else null
         val group = if (editing != null) editing.group else if (drafts.size > 1) store.nextId() else 0L
         val made = drafts.map { d ->
@@ -143,7 +158,7 @@ fun RateScreen(store: Store, platform: Platform, nav: Nav, route: Route.Rate) {
             CalmCard(Modifier.fillMaxWidth()) {
                 Text(Dates.relative(localDate(start), localDate(opened)) + ", " + Dates.time(start), style = Type.heading, color = p.ink); Gap(12.dp)
                 ChipFlow {
-                    if (editing == null) listOf(0L to "Now", 15L to "15 min ago", 60L to "1 hour ago", 180L to "3 hours ago").forEach { (m, w) -> SelectChip(t(w), start == opened - m * 60_000, tint = p.accent) { start = opened - m * 60_000 } }
+                    if (editing == null) listOf(0L to "Now", 15L to "15 min ago", 60L to "1 hour ago", 180L to "3 hours ago").forEach { (m, w) -> SelectChip(t(w), start == opened - m * 60_000, tint = p.accent) { moment.choose(opened - m * 60_000) } }
                     SelectChip(t("Choose the day"), false) { picking = "day" }; SelectChip(t("Choose the time"), false, Modifier.testTag("pick_time")) { picking = "time" }
                 }
             }
@@ -154,7 +169,7 @@ fun RateScreen(store: Store, platform: Platform, nav: Nav, route: Route.Rate) {
                 if (state == 2) {
                     Gap(14.dp); Text(t("How long did it last?"), style = Type.smallMedium, color = p.ink); Gap(8.dp)
                     // Choosing a length that would run past now moves the start back, so nothing ends in the future.
-                    ChipFlow { (LASTED + listOfNotNull(lasted.takeIf { it > 0 && it !in LASTED })).sorted().forEach { m -> SelectChip(Dates.span(m * 60_000), lasted == m, tint = p.accent) { lasted = m; if (start + m * 60_000 > opened) start = opened - m * 60_000 } } }
+                    ChipFlow { (LASTED + listOfNotNull(lasted.takeIf { it > 0 && it !in LASTED })).sorted().forEach { m -> SelectChip(Dates.span(m * 60_000), lasted == m, tint = p.accent) { lasted = m; if (start + m * 60_000 > opened) moment.choose(opened - m * 60_000) } } }
                     Gap(10.dp); Text(t("From %s to %s", Dates.time(start), Dates.time(minOf(start + lasted * 60_000, opened))), style = Type.small, color = p.inkSoft)
                 }
             }
@@ -165,7 +180,7 @@ fun RateScreen(store: Store, platform: Platform, nav: Nav, route: Route.Rate) {
     shooting?.let { d -> platform.Camera({ jpeg -> val id = store.nextId(); if (store.photos.save(id, jpeg)) { d.photos.add(id); d.touched = true } else platform.toast(t("The photo couldn't be saved. Check there's free space.")); shooting = null }, { shooting = null }) }
     viewing?.let { (d, id) -> PhotoViewer(store, id, { viewing = null }) { d.photos.remove(id); d.touched = true; if (editing?.photos?.contains(id) != true) store.photos.delete(id); viewing = null } }
     }
-    if (picking.isNotEmpty() && !LocalLocked.current) WhenDialog(picking == "day", start, opened, { picking = "" }) { start = it; picking = "" }
+    if (picking.isNotEmpty() && !LocalLocked.current) WhenDialog(picking == "day", start, opened, { picking = "" }) { moment.choose(it); picking = "" }
     if (leaving) Ask(t("Leave without saving?"), t("What you've filled in here will be lost."), t("Leave"), t("Keep editing"), danger = true, onNo = { leaving = false }) { leaving = false; drop() }
 }
 
@@ -202,13 +217,13 @@ private fun DraftCard(store: Store, d: Draft, sy: Symptom, s: Settings, nav: Nav
                     Icon(if (where) Icons.Outlined.ExpandLess else Icons.Outlined.AccessibilityNew, null, tint = p.accent)
                 }
                 AnimatedVisibility(where) { BodyChooser(d.areas.toList()) { d.areas.clear(); d.areas.addAll(it); d.touched = true } }
-                Fold(t("What might have set it off?"), if (d.triggers.isEmpty()) t("Choose anything that came before") else d.triggers.joinToString { t(it) }, "triggers_${sy.id}") {
+                Fold(t("What might have set it off?"), if (d.triggers.isEmpty()) t("Choose anything that came before") else d.triggers.joinToString { t(it) }, "triggers_${sy.id}", d.trigger.isNotBlank()) {
                     (Choices.triggers + ("Your own" to s.ownTriggers)).forEach { (g, l) -> if (l.isNotEmpty()) { Text(t(g), style = Type.small, color = p.inkSoft); Gap(6.dp); ChipFlow { l.forEach { x -> SelectChip(t(x), x in d.triggers, tint = p.accent) { d.touched = true; if (x in d.triggers) d.triggers.remove(x) else d.triggers.add(x) } } }; Gap(12.dp) } }
-                    AddOwn(t("Something else"), "own_trigger") { x -> val k = known(x, Choices.triggers.flatMap { it.second } + s.ownTriggers); if (k == null) store.updateSettings { it.copy(ownTriggers = it.ownTriggers + x) }; (k ?: x).let { if (it !in d.triggers) d.triggers.add(it) }; d.touched = true }
+                    AddOwn(t("Something else"), "own_trigger", d.trigger, { d.trigger = it }) { d.addTyped(store) }
                 }
-                Fold(t("What did you try?"), if (d.tried.isEmpty()) t("And did it help?") else d.tried.keys.joinToString { t(it) }, "tried_${sy.id}") {
+                Fold(t("What did you try?"), if (d.tried.isEmpty()) t("And did it help?") else d.tried.keys.joinToString { t(it) }, "tried_${sy.id}", d.trying.isNotBlank()) {
                     ChipFlow { (Choices.tried + s.ownTried).forEach { x -> SelectChip(t(x), x in d.tried, tint = p.accent) { d.touched = true; if (x in d.tried) d.tried.remove(x) else d.tried[x] = 0 } } }; Gap(12.dp)
-                    AddOwn(t("Something else"), "own_tried") { x -> val k = known(x, Choices.tried + s.ownTried); if (k == null) store.updateSettings { it.copy(ownTried = it.ownTried + x) }; d.tried.putIfAbsent(k ?: x, 0); d.touched = true }
+                    AddOwn(t("Something else"), "own_tried", d.trying, { d.trying = it }) { d.addTyped(store) }
                     if (d.tried.isNotEmpty()) { Gap(16.dp); Text(t("Did it help?"), style = Type.bodyMedium, color = p.ink); d.tried.toSortedMap().forEach { (x, v) -> Gap(10.dp); Text(t(x), style = Type.small, color = p.inkSoft); Gap(6.dp); ChipFlow { Choices.helped.forEachIndexed { i, w -> SelectChip(t(w), v == i + 1, Modifier.testTag("help_${x}_${i + 1}"), tint = p.accent) { d.touched = true; d.tried[x] = if (v == i + 1) 0 else i + 1 } } } } }
                 }
                 if (onPhoto != null || d.photos.isNotEmpty()) { Gap(14.dp); Text(t("Photos"), style = Type.bodyMedium, color = p.ink); Gap(8.dp); PhotoRow(store, d.photos.toList(), onView, if (d.photos.size < 6) onPhoto else null) }
@@ -222,8 +237,8 @@ private fun DraftCard(store: Store, d: Draft, sy: Symptom, s: Settings, nav: Nav
 
 /** A heading that opens to show more. */
 @Composable
-private fun Fold(title: String, sub: String, tag: String, content: @Composable () -> Unit) {
-    val p = LocalPalette.current; var open by remember { mutableStateOf(false) }
+private fun Fold(title: String, sub: String, tag: String, typing: Boolean, content: @Composable () -> Unit) {
+    val p = LocalPalette.current; var open by remember { mutableStateOf(typing) }
     Row(Modifier.fillMaxWidth().clip(RoundedCornerShape(16.dp)).testTag(tag).clickable(role = Role.Button) { open = !open }.padding(vertical = 8.dp), verticalAlignment = Alignment.CenterVertically) {
         Column(Modifier.weight(1f)) { Text(title, style = Type.bodyMedium, color = p.ink); Text(sub, style = Type.small, color = p.inkSoft) }
         Icon(if (open) Icons.Outlined.ExpandLess else Icons.Outlined.ExpandMore, null, tint = p.accent)
@@ -234,12 +249,20 @@ private fun Fold(title: String, sub: String, tag: String, content: @Composable (
 /** The way an existing choice is written, if what was typed is really that one. */
 private fun known(x: String, all: List<String>) = all.firstOrNull { it.equals(x, ignoreCase = true) || t(it).equals(x, ignoreCase = true) }
 
+/** Adds what was typed in "Something else" to the entry, and to the person's own choices if it's new. */
+private fun Draft.addTyped(store: Store) {
+    fun tidy(x: String) = x.trim().replaceFirstChar { it.uppercase() }
+    val s = store.settings.value
+    if (trigger.isNotBlank()) { val x = tidy(trigger); val k = known(x, Choices.triggers.flatMap { it.second } + s.ownTriggers); if (k == null) store.updateSettings { it.copy(ownTriggers = it.ownTriggers + x) }; (k ?: x).let { if (it !in triggers) triggers.add(it) }; trigger = ""; touched = true }
+    if (trying.isNotBlank()) { val x = tidy(trying); val k = known(x, Choices.tried + s.ownTried); if (k == null) store.updateSettings { it.copy(ownTried = it.ownTried + x) }; tried.putIfAbsent(k ?: x, 0); trying = ""; touched = true }
+}
+
 @Composable
-private fun AddOwn(hint: String, tag: String, onAdd: (String) -> Unit) {
-    val p = LocalPalette.current; var x by remember { mutableStateOf("") }
+private fun AddOwn(hint: String, tag: String, x: String, onType: (String) -> Unit, onAdd: () -> Unit) {
+    val p = LocalPalette.current
     Row(verticalAlignment = Alignment.CenterVertically) {
-        Field(x, { x = it.take(40) }, hint, Modifier.weight(1f), single = true, tag = tag); Spacer(Modifier.width(8.dp))
-        val on = x.isNotBlank(); Box(Modifier.size(52.dp).clip(CircleShape).background(if (on) p.accent else p.inset).testTag("${tag}_add").clickable(enabled = on, role = Role.Button) { onAdd(x.trim().replaceFirstChar { it.uppercase() }); x = "" }, contentAlignment = Alignment.Center) { Icon(Icons.Outlined.Add, t("Add"), tint = if (on) readableOn(p.accent) else p.inkFaint) }
+        Field(x, { onType(it.take(40)) }, hint, Modifier.weight(1f), single = true, tag = tag); Spacer(Modifier.width(8.dp))
+        val on = x.isNotBlank(); Box(Modifier.size(52.dp).clip(CircleShape).background(if (on) p.accent else p.inset).testTag("${tag}_add").clickable(enabled = on, role = Role.Button) { onAdd() }, contentAlignment = Alignment.Center) { Icon(Icons.Outlined.Add, t("Add"), tint = if (on) readableOn(p.accent) else p.inkFaint) }
     }
 }
 

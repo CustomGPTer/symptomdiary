@@ -93,6 +93,7 @@ Lately	Son zamanlarda
 The app keeps a record of what you took. It never suggests a dose: follow the label, your doctor or your pharmacist.	Uygulama aldıklarınızı kaydeder. Asla doz önermez: etikete, doktorunuza veya eczacınıza uyun.
 Add a medicine	İlaç ekle
 Remove %s?	%s kaldırılsın mı?
+Remove this question?	Bu soru kaldırılsın mı?
 It leaves your list. What you've already logged stays in your diary.	Listenizden çıkar. Kaydettikleriniz günlükte kalır.
 Remove	Kaldır
 Didn't help	İyi gelmedi
@@ -520,6 +521,7 @@ Close	Kapat
 Delete photo	Fotoğrafı sil
 Delete this photo?	Bu fotoğraf silinsin mi?
 It's only kept in this app, so it can't be brought back.	Yalnız bu uygulamada durur, geri getirilemez.
+It's only kept in this app, so it can't be brought back.‖question	Yalnız bu uygulamada durur, geri getirilemez.
 Flash on	Flaş açık
 Flash off	Flaş kapalı
 The camera couldn't be opened. Another app may be using it.	Kamera açılamadı. Başka bir uygulama kullanıyor olabilir.

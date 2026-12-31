@@ -93,6 +93,7 @@ Lately	हाल में
 The app keeps a record of what you took. It never suggests a dose: follow the label, your doctor or your pharmacist.	ऐप केवल यह रखता है कि आपने क्या लिया। यह कभी खुराक नहीं सुझाता: लेबल, डॉक्टर या फ़ार्मासिस्ट की मानें।
 Add a medicine	दवा जोड़ें
 Remove %s?	%s हटाएँ?
+Remove this question?	यह सवाल हटाएँ?
 It leaves your list. What you've already logged stays in your diary.	यह सूची से हट जाएगी। जो लिखा है वह डायरी में रहेगा।
 Remove	हटाएँ
 Didn't help	मदद नहीं मिली
@@ -520,6 +521,7 @@ Close	बंद करें
 Delete photo	फ़ोटो मिटाएँ
 Delete this photo?	यह फ़ोटो मिटाएँ?
 It's only kept in this app, so it can't be brought back.	यह केवल इसी ऐप में है, इसलिए वापस नहीं आएगी।
+It's only kept in this app, so it can't be brought back.‖question	यह केवल इसी ऐप में है, इसलिए वापस नहीं आएगा।
 Flash on	फ़्लैश चालू
 Flash off	फ़्लैश बंद
 The camera couldn't be opened. Another app may be using it.	कैमरा नहीं खुला। शायद कोई और ऐप इस्तेमाल कर रहा है।

@@ -115,7 +115,7 @@ private fun Mini(icon: ImageVector, label: String, on: Boolean, onClick: () -> U
 fun OwnSymptomsScreen(store: Store, nav: Nav) {
     val p = LocalPalette.current
     val custom by store.custom.collectAsState()
-    var adding by remember { mutableStateOf(false) }
+    val kept = LocalDraft.current; var adding by rememberDraft("adding") { mutableStateOf(false) }; Unsaved(adding)
     var gone by remember { mutableStateOf<Custom?>(null) }
     Column(Modifier.fillMaxSize()) {
         TopBar(t("Your own symptoms"), onBack = { nav.back() })
@@ -125,7 +125,7 @@ fun OwnSymptomsScreen(store: Store, nav: Nav) {
         }
         Box(Modifier.navigationBarsPadding().padding(20.dp)) { PrimaryButton(t("Add your own"), Modifier.fillMaxWidth(), icon = Icons.Outlined.Add, color = p.accent) { adding = true } }
     }
-    if (adding) OwnForm("", { adding = false }) { n, k -> store.addCustom(n, k, listOf("whole")); adding = false }
+    if (adding) OwnForm("", { adding = false; kept?.forget("own_") }) { n, k -> store.addCustom(n, k, listOf("whole")); adding = false; kept?.forget("own_") }
     gone?.let { c -> Ask(t("Remove %s?", c.name), t("It leaves your list. Entries you've already made with it stay in your diary."), t("Remove"), danger = true, onNo = { gone = null }) { store.deleteCustom(c.id); gone = null } }
 }
 

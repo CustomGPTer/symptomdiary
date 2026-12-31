@@ -79,12 +79,16 @@ fun WhenRow(at: Long, opened: Long, onAt: (Long) -> Unit) {
 fun MedicinesScreen(store: Store, platform: Platform, nav: Nav) {
     val p = LocalPalette.current
     val mine = rememberMine(store); val meds = mine.meds.filter { !it.gone }
-    var adding by rememberSaveable { mutableStateOf(false) }
-    var dose by remember { mutableStateOf<Dose?>(null) }
+    val kept = LocalDraft.current
+    var adding by rememberDraft("adding") { mutableStateOf(false) }
+    var dose by rememberDraft("dose") { mutableStateOf<Dose?>(null) }
     var gone by remember { mutableStateOf<Med?>(null) }
-    val now = platform.now()
-    if (adding) { MedForm({ adding = false }) { n, u -> val m = store.addMed(n, u); adding = false; dose = Dose(0, m.id, platform.now(), m.usual, person = mine.me.id) }; return }
-    dose?.let { d -> DoseForm(d, store.meds.value.firstOrNull { it.id == d.med }?.name ?: "", platform, onClose = { dose = null }, onDelete = if (d.id != 0L) ({ store.deleteDose(d.id); dose = null }) else null) { x -> store.saveDose(if (x.id == 0L) x.copy(id = store.nextId()) else x); dose = null; platform.toast(t("Saved")) }; return }
+    val now = seenNow(platform)
+    // A form that's been closed or saved starts empty the next time.
+    fun shut() { adding = false; dose = null; kept?.forget("med_"); kept?.forget("dose_") }
+    if (adding) { MedForm({ shut() }) { n, u -> val m = store.addMed(n, u); shut(); dose = Dose(0, m.id, platform.now(), m.usual, person = mine.me.id) }; return }
+    dose?.let { d -> DoseForm(d, store.meds.value.firstOrNull { it.id == d.med }?.name ?: "", platform, onClose = { shut() }, onDelete = if (d.id != 0L) ({ store.deleteDose(d.id); shut() }) else null) { x -> store.saveDose(if (x.id == 0L) x.copy(id = store.nextId()) else x); shut(); platform.toast(t("Saved")) }; return }
+    Unsaved(false)
     Column(Modifier.fillMaxSize()) {
         TopBar(t("Medicines"), onBack = { nav.back() })
         Column(Modifier.weight(1f).verticalScroll(rememberScrollState()).padding(horizontal = 20.dp)) {
@@ -131,10 +135,10 @@ fun DoseRow(d: Dose, name: String, now: Long, day: Boolean = true, onClick: () -
 @Composable
 private fun MedForm(onClose: () -> Unit, onAdd: (String, String) -> Unit) {
     val p = LocalPalette.current
-    var name by rememberSaveable { mutableStateOf("") }; var usual by rememberSaveable { mutableStateOf("") }
-    OnBack { onClose() }
+    var name by rememberDraft("med_name") { mutableStateOf("") }; var usual by rememberDraft("med_usual") { mutableStateOf("") }
+    val dirty = name.isNotBlank() || usual.isNotBlank(); Unsaved(dirty); val close = leaving(dirty, onClose)
     Column(Modifier.fillMaxSize().imePadding()) {
-        TopBar(t("Add a medicine"), onBack = onClose)
+        TopBar(t("Add a medicine"), onBack = close)
         Column(Modifier.weight(1f).verticalScroll(rememberScrollState()).padding(horizontal = 20.dp)) {
             Gap(8.dp); Text(t("Name"), style = Type.bodyMedium, color = p.ink); Gap(8.dp); Field(name, { name = it.take(60) }, t("As you'd say it"), single = true, tag = "med_name"); Gap(20.dp)
             Text(t("What you usually take"), style = Type.bodyMedium, color = p.ink); Gap(8.dp); Field(usual, { usual = it.take(60) }, t("Optional, such as 2 tablets"), single = true, tag = "med_usual"); Gap(8.dp)
@@ -148,20 +152,21 @@ private fun MedForm(onClose: () -> Unit, onAdd: (String, String) -> Unit) {
 @Composable
 fun DoseForm(d: Dose, name: String, platform: Platform, onClose: () -> Unit, onDelete: (() -> Unit)?, onSave: (Dose) -> Unit) {
     val p = LocalPalette.current
-    val opened = remember { platform.now() }
-    var at by remember { mutableLongStateOf(d.time) }; var amount by remember { mutableStateOf(d.amount) }; var helped by remember { mutableIntStateOf(d.helped) }
-    OnBack { onClose() }
+    val moment = rememberMoment(platform, "dose_", d.time.takeIf { d.id != 0L })
+    var amount by rememberDraft("dose_amount") { mutableStateOf(d.amount) }; var helped by rememberDraft("dose_helped") { mutableIntStateOf(d.helped) }; var ask by remember { mutableStateOf(false) }
+    val dirty = moment.chosen || amount != d.amount || helped != d.helped; moment.Follow(platform, dirty); Unsaved(dirty); val close = leaving(dirty, onClose)
     Column(Modifier.fillMaxSize().background(p.bg).imePadding()) {
-        TopBar(name, onBack = onClose)
+        TopBar(name, onBack = close)
         Column(Modifier.weight(1f).verticalScroll(rememberScrollState()).padding(horizontal = 20.dp)) {
-            SectionLabel(t("When did you take it?")); CalmCard(Modifier.fillMaxWidth()) { WhenRow(at, opened) { at = it } }
+            SectionLabel(t("When did you take it?")); CalmCard(Modifier.fillMaxWidth()) { WhenRow(moment.at, moment.opened) { moment.choose(it) } }
             SectionLabel(t("How much?")); Field(amount, { amount = it.take(60) }, t("Optional, such as 2 tablets"), single = true, tag = "dose_amount")
             SectionLabel(t("Did it help?")); CalmCard(Modifier.fillMaxWidth()) { HelpChips(helped) { helped = if (helped == it) 0 else it }; Gap(10.dp); Text(t("Too early to say? Leave it. Today will ask you later."), style = Type.small, color = p.inkSoft) }
-            if (onDelete != null) { Gap(20.dp); SecondaryButton(t("Delete"), Modifier.fillMaxWidth(), icon = Icons.Outlined.DeleteOutline, onClick = onDelete) }
+            if (onDelete != null) { Gap(20.dp); SecondaryButton(t("Delete"), Modifier.fillMaxWidth(), icon = Icons.Outlined.DeleteOutline) { ask = true } }
             Gap(24.dp)
         }
-        Box(Modifier.navigationBarsPadding().padding(horizontal = 20.dp, vertical = 12.dp)) { PrimaryButton(t("Save"), Modifier.fillMaxWidth().testTag("dose_save")) { onSave(d.copy(time = at, amount = amount.trim(), helped = helped)) } }
+        Box(Modifier.navigationBarsPadding().padding(horizontal = 20.dp, vertical = 12.dp)) { PrimaryButton(t("Save"), Modifier.fillMaxWidth().testTag("dose_save")) { onSave(d.copy(time = moment.last(platform.now()), amount = amount.trim(), helped = helped)) } }
     }
+    if (ask && onDelete != null) Ask(t("Delete this entry?"), t("It will be removed from your diary for good."), t("Delete"), t("Keep it"), danger = true, onNo = { ask = false }) { ask = false; onDelete() }
 }
 
 @Composable
@@ -174,7 +179,7 @@ private fun readingIcon(id: String): ImageVector = when (id) { "temp" -> Icons.O
 @Composable
 fun ReadingsScreen(store: Store, platform: Platform, nav: Nav) {
     val p = LocalPalette.current
-    val s by store.settings.collectAsState(); val mine = rememberMine(store); val now = platform.now()
+    val s by store.settings.collectAsState(); val mine = rememberMine(store); val now = seenNow(platform)
     Column(Modifier.fillMaxSize()) {
         TopBar(t("Readings"), onBack = { nav.back() })
         Column(Modifier.weight(1f).verticalScroll(rememberScrollState()).padding(horizontal = 20.dp)) {
@@ -259,8 +264,9 @@ private fun NumberField(value: String, onChange: (String) -> Unit, label: String
 fun ReadingScreen(store: Store, platform: Platform, nav: Nav, kind: String) {
     val p = LocalPalette.current
     val s by store.settings.collectAsState(); val mine = rememberMine(store); val k = Readings.find(kind)
-    var opened by remember { mutableLongStateOf(platform.now()) }
-    var a by rememberSaveable { mutableStateOf("") }; var b by rememberSaveable { mutableStateOf("") }; var at by rememberSaveable { mutableLongStateOf(opened) }
+    val moment = rememberMoment(platform, "", null); val opened = moment.opened
+    var a by rememberDraft("a") { mutableStateOf("") }; var b by rememberDraft("b") { mutableStateOf("") }
+    val dirty = a.isNotBlank() || b.isNotBlank(); moment.Follow(platform, dirty); Unsaved(dirty); val close = leaving(dirty) { nav.back() }
     var bad by remember { mutableStateOf<String?>(null) }; var gone by remember { mutableStateOf<Reading?>(null) }
     val list = mine.readings.filter { it.kind == kind }; val stones = k.id == "weight" && s.stones
     fun save() {
@@ -272,11 +278,11 @@ fun ReadingScreen(store: Store, platform: Platform, nav: Nav, kind: String) {
             !Readings.plausible(k, kept) || k.id == "bp" && !Readings.plausible(k, y!!) -> t("That doesn't look right. Please check it.")
             k.id == "bp" && y!! >= x!! -> t("The first number should be the higher one.")
             stones && (y ?: 0.0) >= 14 -> t("Pounds should be under 14.")
-            else -> { store.saveReading(Reading(store.nextId(), kind, at, kept, if (k.id == "bp") y else null, person = mine.me.id)); a = ""; b = ""; opened = platform.now(); at = opened; platform.toast(t("Saved")); null }
+            else -> { store.saveReading(Reading(store.nextId(), kind, moment.last(platform.now()), kept, if (k.id == "bp") y else null, person = mine.me.id)); a = ""; b = ""; moment.again(platform.now()); platform.toast(t("Saved")); null }
         }
     }
     Column(Modifier.fillMaxSize().imePadding()) {
-        TopBar(t(k.english), onBack = { nav.back() })
+        TopBar(t(k.english), onBack = close)
         Column(Modifier.weight(1f).verticalScroll(rememberScrollState()).padding(horizontal = 20.dp)) {
             CalmCard(Modifier.fillMaxWidth()) {
                 Row(horizontalArrangement = Arrangement.spacedBy(12.dp)) {
@@ -289,7 +295,7 @@ fun ReadingScreen(store: Store, platform: Platform, nav: Nav, kind: String) {
                 bad?.let { Gap(8.dp); Text(it, style = Type.small, color = p.danger) }
                 val units = when (k.id) { "temp" -> listOf("°C", "°F"); "glucose" -> listOf("mmol/L", "mg/dL"); "weight" -> listOf("kg", "st lb"); else -> null }
                 if (units != null) { Gap(12.dp); Segmented(units, if (when (k.id) { "temp" -> s.fahrenheit; "glucose" -> s.mgdl; else -> s.stones }) 1 else 0) { i -> a = ""; b = ""; store.updateSettings { st -> when (k.id) { "temp" -> st.copy(fahrenheit = i == 1); "glucose" -> st.copy(mgdl = i == 1); else -> st.copy(stones = i == 1) } } } }
-                Gap(16.dp); WhenRow(at, opened) { at = it }; Gap(16.dp)
+                Gap(16.dp); WhenRow(moment.at, opened) { moment.choose(it) }; Gap(16.dp)
                 PrimaryButton(t("Save"), Modifier.fillMaxWidth().testTag("read_save")) { save() }
             }
             if (list.size > 1) { SectionLabel(t("So far")); CalmCard(Modifier.fillMaxWidth()) { val l = list.take(60); Trail(l.map { it.time to Readings.show(k, it.a, s) }, l.last().time, l.first().time, Modifier.fillMaxWidth().height(130.dp), if (k.id == "bp") l.mapNotNull { r -> r.b?.let { r.time to it } } else emptyList()) { v -> Readings.label(k, v, s) } } }
@@ -308,12 +314,14 @@ fun ReadingScreen(store: Store, platform: Platform, nav: Nav, kind: String) {
 @Composable
 fun CheckInScreen(store: Store, platform: Platform, nav: Nav, start: Long) {
     val p = LocalPalette.current
-    val s by store.settings.collectAsState(); val mine = rememberMine(store); val today = epochDay(platform.now())
-    var day by rememberSaveable { mutableLongStateOf(start) }
+    val s by store.settings.collectAsState(); val mine = rememberMine(store); val today = epochDay(seenNow(platform))
+    var day by rememberDraft("day") { mutableLongStateOf(start) }
     val had = mine.checkIns.firstOrNull { it.day == day }
-    var overall by remember(day) { mutableIntStateOf(had?.overall ?: 0) }; val f = remember(day) { mutableStateMapOf<String, Int>().apply { had?.factors?.let { putAll(it) } } }; var note by remember(day) { mutableStateOf(had?.note ?: "") }
+    var overall by rememberDraft("overall$day") { mutableIntStateOf(had?.overall ?: 0) }; val f = rememberDraft("factors$day") { mutableStateMapOf<String, Int>().apply { had?.factors?.let { putAll(it) } } }; var note by rememberDraft("note$day") { mutableStateOf(had?.note ?: "") }
     val none = mine.logs.none { epochDay(it.time) == day } && !(day == today && mine.logs.any { it.ongoing }); val clear = mine.good.any { it.day == day }
-    fun keep() { val c = CheckIn(day, overall, f.toMap(), note.trim(), mine.me.id); if (c != (had ?: CheckIn(day, person = mine.me.id))) store.saveCheckIn(c) }
+    fun filled() = CheckIn(day, overall, f.toMap(), note.trim(), mine.me.id).takeIf { it != (had ?: CheckIn(day, person = mine.me.id)) }
+    fun keep() { filled()?.let { store.saveCheckIn(it) } }
+    Unsaved(filled() != null)
     // Leaving keeps what's been filled in, however it's done.
     fun leave() { val worry = note != (had?.note ?: "") && CrisisPhrases.matches(note); keep(); nav.back(); if (worry) nav.support = true }
     OnBack(!nav.support && nav.urgent == null) { leave() }
@@ -425,29 +433,32 @@ fun Person.shown(): String = name.ifBlank { if (id == 1L) t("Me") else t("No nam
 fun PeopleScreen(store: Store, nav: Nav) {
     val p = LocalPalette.current
     val people by store.people.collectAsState(); val s by store.settings.collectAsState()
-    var edit by remember { mutableStateOf<Person?>(null) }; var gone by remember { mutableStateOf<Person?>(null) }
-    edit?.let { e -> PersonForm(e, { edit = null }, if (e.id > 1 && people.any { it.id == e.id }) ({ gone = e }) else null) { x -> val made = if (x.id == 0L) x.copy(id = store.nextId()) else x; store.savePerson(made); if (made.id == 1L) store.updateSettings { it.copy(name = made.name) }; if (x.id == 0L) { store.updateSettings { it.copy(active = made.id) }; edit = null; nav.home() } else edit = null }
-        gone?.let { g -> Ask(t("Remove %s?", g.shown()), t("Everything kept for them will be deleted from this phone: entries, photos, medicines and readings. This can't be undone."), t("Remove"), danger = true, onNo = { gone = null }) { store.deletePerson(g.id); gone = null; edit = null } }; return }
+    // Whose page is open: null for none, 0 for someone new.
+    val kept = LocalDraft.current; var editing by rememberDraft("editing") { mutableStateOf<Long?>(null) }; var gone by remember { mutableStateOf<Person?>(null) }
+    fun shut() { editing = null; kept?.forget("person_") }
+    editing?.let { id -> if (id == 0L) Person(0, colour = people.size % FaceColours.size) else people.firstOrNull { it.id == id } }?.let { e -> PersonForm(e, { shut() }, if (e.id > 1 && people.any { it.id == e.id }) ({ gone = e }) else null) { x -> val made = if (x.id == 0L) x.copy(id = store.nextId()) else x; store.savePerson(made); if (made.id == 1L) store.updateSettings { it.copy(name = made.name) }; if (x.id == 0L) { store.updateSettings { it.copy(active = made.id) }; shut(); nav.home() } else shut() }
+        gone?.let { g -> Ask(t("Remove %s?", g.shown()), t("Everything kept for them will be deleted from this phone: entries, photos, medicines and readings. This can't be undone."), t("Remove"), danger = true, onNo = { gone = null }) { store.deletePerson(g.id); gone = null; shut() } }; return }
+    Unsaved(false)
     Column(Modifier.fillMaxSize()) {
         TopBar(t("People"), onBack = { nav.back() })
         Column(Modifier.weight(1f).verticalScroll(rememberScrollState()).padding(horizontal = 20.dp)) {
             Text(t("Keep a separate diary for a child, a parent or anyone you look after."), style = Type.body, color = p.inkSoft); Gap(14.dp)
             people.forEach { x -> val on = x.id == s.active
                 CalmCard(Modifier.fillMaxWidth().padding(bottom = 10.dp).testTag("person_${x.name}"), onClick = { store.updateSettings { it.copy(active = x.id) }; nav.home() }, border = if (on) p.accent else null, padding = PaddingValues(start = 14.dp, top = 12.dp, bottom = 12.dp, end = 4.dp)) {
-                    Row(verticalAlignment = Alignment.CenterVertically) { Face(x); Spacer(Modifier.width(14.dp)); Column(Modifier.weight(1f)) { Text(x.shown(), style = Type.bodyMedium, color = p.ink); if (on) Text(t("On screen now"), style = Type.small, color = p.accent) }; Box(Modifier.size(48.dp).clip(CircleShape).clickable(role = Role.Button) { edit = x }, contentAlignment = Alignment.Center) { Icon(Icons.Outlined.Edit, t("Change %s", x.shown()), tint = p.inkSoft, modifier = Modifier.size(20.dp)) } }
+                    Row(verticalAlignment = Alignment.CenterVertically) { Face(x); Spacer(Modifier.width(14.dp)); Column(Modifier.weight(1f)) { Text(x.shown(), style = Type.bodyMedium, color = p.ink); if (on) Text(t("On screen now"), style = Type.small, color = p.accent) }; Box(Modifier.size(48.dp).clip(CircleShape).clickable(role = Role.Button) { editing = x.id }, contentAlignment = Alignment.Center) { Icon(Icons.Outlined.Edit, t("Change %s", x.shown()), tint = p.inkSoft, modifier = Modifier.size(20.dp)) } }
                 } }
             Gap(10.dp); Text(t("Anyone who can open the app can see every diary in it."), style = Type.small, color = p.inkSoft); Gap(20.dp)
         }
-        Box(Modifier.navigationBarsPadding().padding(20.dp)) { PrimaryButton(t("Add someone"), Modifier.fillMaxWidth().testTag("add_person"), icon = Icons.Outlined.PersonAdd) { edit = Person(0, colour = people.size % FaceColours.size) } }
+        Box(Modifier.navigationBarsPadding().padding(20.dp)) { PrimaryButton(t("Add someone"), Modifier.fillMaxWidth().testTag("add_person"), icon = Icons.Outlined.PersonAdd) { editing = 0L } }
     }
 }
 
 @Composable
 private fun PersonForm(e: Person, onClose: () -> Unit, onDelete: (() -> Unit)?, onSave: (Person) -> Unit) {
-    val p = LocalPalette.current; var name by remember { mutableStateOf(e.name) }; var c by remember { mutableIntStateOf(e.colour) }
-    OnBack { onClose() }
+    val p = LocalPalette.current; var name by rememberDraft("person_name") { mutableStateOf(e.name) }; var c by rememberDraft("person_colour") { mutableIntStateOf(e.colour) }
+    val dirty = name != e.name || c != e.colour; Unsaved(dirty); val close = leaving(dirty, onClose)
     Column(Modifier.fillMaxSize().imePadding()) {
-        TopBar(if (e.id == 0L) t("Add someone") else t("Change"), onBack = onClose)
+        TopBar(if (e.id == 0L) t("Add someone") else t("Change"), onBack = close)
         Column(Modifier.weight(1f).verticalScroll(rememberScrollState()).padding(horizontal = 20.dp), horizontalAlignment = Alignment.CenterHorizontally) {
             Gap(10.dp); Face(e.copy(name = name, colour = c), 88.dp); Gap(20.dp); Field(name, { name = it.take(24) }, t("Name"), single = true, tag = "person_name"); Gap(20.dp)
             Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween) { FaceColours.forEachIndexed { i, x -> Box(Modifier.size(48.dp).clip(CircleShape).background(x).border(3.dp, if (i == c) p.ink else Color.Transparent, CircleShape).selectable(i == c, role = Role.RadioButton) { c = i }.semantics { contentDescription = t("Colour %d", i + 1) }, contentAlignment = Alignment.Center) { if (i == c) Icon(Icons.Outlined.Check, null, tint = readableOn(x)) } } }

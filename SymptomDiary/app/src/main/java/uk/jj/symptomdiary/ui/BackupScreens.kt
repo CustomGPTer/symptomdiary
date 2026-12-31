@@ -142,6 +142,7 @@ private fun PasswordScreen(change: Boolean, onBack: () -> Unit, onRestore: (() -
     var shown by remember { mutableStateOf(false) }; var working by remember { mutableStateOf(false) }
     val short = one.length < Vault.MIN_PASSWORD
     OnBack(change) { onBack() }
+    Unsaved(one.isNotEmpty() || two.isNotEmpty())
     Column(Modifier.fillMaxSize().imePadding()) {
         TopBar(if (change) t("Change the password") else t("Backup"), onBack = onBack)
         Column(Modifier.weight(1f).verticalScroll(rememberScrollState()).padding(horizontal = 24.dp)) {
@@ -176,6 +177,7 @@ fun RestoreScreen(store: Store, platform: Platform, file: () -> InputStream, onC
     var found by remember { mutableStateOf<Pair<ByteArray, Backup.Found>?>(null) }
     val empty = !store.settings.value.onboarded || (store.logs.value.isEmpty() && store.goodDays.value.isEmpty() && store.checkIns.value.isEmpty())
     OnBack { if (!working) onClose() }
+    Unsaved(word.isNotEmpty() || found != null)
     Column(Modifier.fillMaxSize().background(p.bg).imePadding()) {
         TopBar(t("Restore a backup"), onBack = { if (!working) onClose() })
         Column(Modifier.weight(1f).verticalScroll(rememberScrollState()).padding(horizontal = 24.dp)) {

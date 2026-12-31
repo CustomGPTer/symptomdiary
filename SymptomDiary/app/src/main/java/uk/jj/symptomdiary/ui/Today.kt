@@ -46,6 +46,7 @@ fun TodayScreen(store: Store, platform: Platform, nav: Nav) {
     val custom by store.custom.collectAsState()
     var now by remember { mutableLongStateOf(platform.now()) }
     LaunchedEffect(Unit) { while (true) { kotlinx.coroutines.delay(30_000); now = platform.now() } }
+    androidx.lifecycle.compose.LifecycleResumeEffect(platform) { now = platform.now(); onPauseOrDispose {} }
     val today = localDate(now); val day = today.toEpochDay()
     val todays = logs.filter { epochDay(it.time) == day }
     val going = logs.filter { it.ongoing }

@@ -132,13 +132,13 @@ fun LauncherIconPreview(icon: String, size: Dp) {
 fun AppIconScreen(store: Store, platform: Platform, nav: Nav) {
     val p = LocalPalette.current
     val s by store.settings.collectAsState()
-    var icon by remember { mutableStateOf(s.launcherIcon) }
-    var name by remember { mutableStateOf(s.launcherName) }
-    var title by remember { mutableStateOf(s.appTitle) }
+    var icon by rememberDraft("icon") { mutableStateOf(s.launcherIcon) }
+    var name by rememberDraft("name") { mutableStateOf(s.launcherName) }
+    var title by rememberDraft("title") { mutableStateOf(s.appTitle) }
     var confirm by remember { mutableStateOf(false) }
-    val changed = icon != s.launcherIcon || name != s.launcherName
+    val changed = icon != s.launcherIcon || name != s.launcherName; val dirty = changed || title != s.appTitle; Unsaved(dirty); val close = leaving(dirty) { nav.back() }
     Column(Modifier.fillMaxSize()) {
-        TopBar(t("Name and icon"), onBack = { nav.back() })
+        TopBar(t("Name and icon"), onBack = close)
         Column(Modifier.weight(1f).verticalScroll(rememberScrollState()).padding(horizontal = 20.dp)) {
             Column(Modifier.fillMaxWidth(), horizontalAlignment = Alignment.CenterHorizontally) {
                 Gap(8.dp)

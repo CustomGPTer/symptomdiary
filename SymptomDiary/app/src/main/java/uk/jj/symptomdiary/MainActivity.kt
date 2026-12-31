@@ -11,6 +11,7 @@ import android.os.SystemClock
 import android.view.WindowManager
 import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
+import androidx.activity.viewModels
 import androidx.biometric.BiometricManager
 import androidx.biometric.BiometricPrompt
 import androidx.core.content.ContextCompat
@@ -25,9 +26,11 @@ import uk.jj.symptomdiary.ui.Platform
 
 class MainActivity : FragmentActivity() {
 
-    private val gate = LockGate()
-    private val nav = Nav()
-    private var stoppedAt = 0L
+    /** What has to outlast this screen being built again, which Android does when the text size changes. */
+    class Held : androidx.lifecycle.ViewModel() { val gate = LockGate(); val nav = Nav(); var begun = false; var stoppedAt = 0L }
+    private val held: Held by viewModels()
+    private val gate get() = held.gate
+    private val nav get() = held.nav
 
     private var cameraAnswer: ((Boolean) -> Unit)? = null
     private val cameraAsk = registerForActivityResult(androidx.activity.result.contract.ActivityResultContracts.RequestPermission()) { ok -> cameraAnswer?.invoke(ok); cameraAnswer = null }
@@ -150,7 +153,13 @@ class MainActivity : FragmentActivity() {
         enableEdgeToEdge()
         super.onCreate(savedInstanceState)
         val store = (application as SymptomApp).store
-        gate.locked = store.settings.value.lockEnabled
+        if (!held.begun) {
+            held.begun = true
+            gate.locked = store.settings.value.lockEnabled
+            // Closed by Android while it was out of sight: what was half-written is opened again. Closed by the person, it's let go.
+            val draft = store.takeDraft()
+            if (savedInstanceState != null && store.settings.value.onboarded) draft?.let { nav.unpack(it) }
+        }
         // Screen privacy: hides the app in the recent-apps view and blocks screenshots, unless the person turns it off.
         lifecycleScope.launch {
             store.settings.collect { s ->
@@ -178,8 +187,8 @@ class MainActivity : FragmentActivity() {
             "log" -> uk.jj.symptomdiary.ui.Route.Pick()
             else -> null
         } ?: return
-        // An entry half written on another screen isn't thrown away.
-        if (nav.top is uk.jj.symptomdiary.ui.Route.Rate || nav.top == to) return
+        // Anything half written, on any screen, isn't thrown away: it stays open.
+        if (nav.unsaved || nav.top == to) return
         nav.home(0); nav.go(to)
     }
 
@@ -190,15 +199,15 @@ class MainActivity : FragmentActivity() {
 
     override fun onStop() {
         super.onStop()
-        stoppedAt = SystemClock.elapsedRealtime()
-        val store = (application as SymptomApp).store; store.flush()
+        held.stoppedAt = SystemClock.elapsedRealtime()
+        val store = (application as SymptomApp).store; store.flush(); store.keepDraft(if (isFinishing) null else runCatching { nav.pack() }.getOrNull())
         Thread { if (BackupFiles.due(store)) BackupFiles.soon(applicationContext) }.start()
     }
 
     override fun onStart() {
         super.onStart()
         val store = (application as SymptomApp).store
-        if (store.settings.value.lockEnabled && stoppedAt > 0 && SystemClock.elapsedRealtime() - stoppedAt > 30_000) gate.locked = true
+        if (store.settings.value.lockEnabled && held.stoppedAt > 0 && SystemClock.elapsedRealtime() - held.stoppedAt > 30_000) gate.locked = true
     }
 }
 

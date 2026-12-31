@@ -58,7 +58,7 @@ internal fun whenSaid(v: Visit, now: Long): String = v.time?.let { x -> val d = 
 
 @Composable
 fun VisitsScreen(store: Store, platform: Platform, nav: Nav) {
-    val p = LocalPalette.current; val all by store.visits.collectAsState(); val mine = rememberMine(store); val now = platform.now(); val list = all.filter { it.person == mine.me.id }
+    val p = LocalPalette.current; val all by store.visits.collectAsState(); val mine = rememberMine(store); val now = seenNow(platform); val list = all.filter { it.person == mine.me.id }
     val (past, ahead) = list.partition { it.time != null && it.time < now - DAY_MS }
     fun new() { val v = Visit(store.nextId(), person = mine.me.id); store.saveVisit(v); nav.go(Route.VisitOf(v.id)) }
     Column(Modifier.fillMaxSize()) {
@@ -78,9 +78,12 @@ private val asks = listOf("What could be causing this?", "What tests might help?
 @Composable
 fun VisitScreen(store: Store, platform: Platform, nav: Nav, id: Long) {
     val p = LocalPalette.current; val all by store.visits.collectAsState(); val v = all.firstOrNull { it.id == id }; if (v == null) { LaunchedEffect(Unit) { nav.backFrom(Route.VisitOf(id)) }; return }
-    val now = platform.now(); var who by remember { mutableStateOf(v.who) }; var concern by remember { mutableStateOf(v.concern) }; var notes by remember { mutableStateOf(v.notes) }; var extra by remember { mutableStateOf("") }; var picking by remember { mutableStateOf("") }; var ask by remember { mutableStateOf(false) }
+    val now = platform.now(); var who by rememberDraft("who") { mutableStateOf(v.who) }; var concern by rememberDraft("concern") { mutableStateOf(v.concern) }; var notes by rememberDraft("notes") { mutableStateOf(v.notes) }; var extra by rememberDraft("extra") { mutableStateOf("") }; var drop by remember { mutableStateOf<ToAsk?>(null) }; var picking by remember { mutableStateOf("") }; var ask by remember { mutableStateOf(false) }
     fun keep(f: (Visit) -> Visit = { it }) { val n = f(v).copy(who = who.trim(), concern = concern.trim(), notes = notes.trim()); if (n != v) store.saveVisit(n) }
-    fun leave() { val worry = (concern + notes) != (v.concern + v.notes) && CrisisPhrases.matches("$concern $notes"); val blank = who.isBlank() && concern.isBlank() && notes.isBlank() && v.questions.isEmpty() && v.time == null; if (blank) store.deleteVisit(id) else keep(); nav.back(); if (worry) nav.support = true }
+    // A question typed but not added goes in with the rest.
+    fun keepAll() { val x = extra.trim(); extra = ""; keep { if (x.isEmpty()) it else it.copy(questions = it.questions + ToAsk(x)) } }
+    Unsaved(who.trim() != v.who || concern.trim() != v.concern || notes.trim() != v.notes || extra.isNotBlank())
+    fun leave() { val worry = (concern + notes) != (v.concern + v.notes) && CrisisPhrases.matches("$concern $notes"); val blank = who.isBlank() && concern.isBlank() && notes.isBlank() && extra.isBlank() && v.questions.isEmpty() && v.time == null; if (blank) store.deleteVisit(id) else keepAll(); nav.back(); if (worry) nav.support = true }
     OnBack(!nav.support && nav.urgent == null) { leave() }
     Column(Modifier.fillMaxSize().imePadding()) {
         TopBar(v.title(), onBack = { leave() })
@@ -93,16 +96,17 @@ fun VisitScreen(store: Store, platform: Platform, nav: Nav, id: Long) {
             SectionLabel(t("What I'd like help with")); Field(concern, { concern = it.take(600) }, t("The one thing you most want to get across"), minHeight = 96.dp, tag = "visit_concern")
             SectionLabel(t("Questions to ask"))
             CalmCard(Modifier.fillMaxWidth()) {
-                v.questions.forEachIndexed { i, q -> Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) { Text(q.text, style = Type.bodyMedium, color = p.ink, modifier = Modifier.weight(1f)); Box(Modifier.size(48.dp).clip(CircleShape).clickable(role = Role.Button) { keep { x -> x.copy(questions = x.questions.filterIndexed { n, _ -> n != i }) } }, contentAlignment = Alignment.Center) { Icon(Icons.Outlined.Close, t("Remove"), tint = p.inkSoft, modifier = Modifier.size(20.dp)) } } }
+                v.questions.forEachIndexed { i, q -> Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) { Text(q.text, style = Type.bodyMedium, color = p.ink, modifier = Modifier.weight(1f)); Box(Modifier.size(48.dp).clip(CircleShape).clickable(role = Role.Button) { if (asks.any { q.text == t(it) }) keep { x -> x.copy(questions = x.questions - q) } else drop = q }, contentAlignment = Alignment.Center) { Icon(Icons.Outlined.Close, t("Remove"), tint = p.inkSoft, modifier = Modifier.size(20.dp)) } } }
                 Row(verticalAlignment = Alignment.CenterVertically) { Field(extra, { extra = it.take(160) }, t("Your own question"), Modifier.weight(1f), single = true, tag = "visit_ask"); Spacer(Modifier.width(8.dp)); val on = extra.isNotBlank(); Box(Modifier.size(52.dp).clip(CircleShape).background(if (on) p.accent else p.inset).testTag("visit_ask_add").clickable(enabled = on, role = Role.Button) { keep { it.copy(questions = it.questions + ToAsk(extra.trim())) }; extra = "" }, contentAlignment = Alignment.Center) { Icon(Icons.Outlined.Add, t("Add"), tint = if (on) readableOn(p.accent) else p.inkFaint) } }
                 val more = asks.filter { a -> v.questions.none { it.text == t(a) } }; if (more.isNotEmpty()) { Gap(14.dp); Text(t("Often useful"), style = Type.small, color = p.inkSoft); Gap(8.dp); ChipFlow { more.forEach { a -> SelectChip(t(a), false, Modifier.testTag("ask_${asks.indexOf(a)}")) { keep { it.copy(questions = it.questions + ToAsk(t(a))) } } } } }
             }
             if (v.time != null && v.time < now || notes.isNotBlank()) { SectionLabel(t("What was said")); Field(notes, { notes = it.take(4000) }, t("Advice, results and what happens next"), minHeight = 96.dp, tag = "visit_notes") }
-            Gap(18.dp); SecondaryButton(t("Make a PDF for them"), Modifier.fillMaxWidth().testTag("visit_pdf"), icon = Icons.Outlined.Description) { keep(); nav.go(Route.ReportFor(id)) }; Gap(6.dp); TextButtonCalm(t("Delete this appointment"), color = p.danger) { ask = true }; Gap(20.dp)
+            Gap(18.dp); SecondaryButton(t("Make a PDF for them"), Modifier.fillMaxWidth().testTag("visit_pdf"), icon = Icons.Outlined.Description) { keepAll(); nav.go(Route.ReportFor(id)) }; Gap(6.dp); TextButtonCalm(t("Delete this appointment"), color = p.danger) { ask = true }; Gap(20.dp)
         }
-        Box(Modifier.navigationBarsPadding().padding(horizontal = 20.dp, vertical = 12.dp)) { PrimaryButton(t("Open for the appointment"), Modifier.fillMaxWidth().testTag("visit_open"), icon = Icons.Outlined.OpenInFull) { keep(); nav.go(Route.Room(id)) } }
+        Box(Modifier.navigationBarsPadding().padding(horizontal = 20.dp, vertical = 12.dp)) { PrimaryButton(t("Open for the appointment"), Modifier.fillMaxWidth().testTag("visit_open"), icon = Icons.Outlined.OpenInFull) { keepAll(); nav.go(Route.Room(id)) } }
     }
     if (picking.isNotEmpty() && !LocalLocked.current) WhenDialog(picking == "day", v.time ?: java.time.LocalDate.now().atTime(9, 0).atZone(java.time.ZoneId.systemDefault()).toInstant().toEpochMilli(), now, { picking = "" }, ahead = true) { x -> keep { it.copy(time = x) }; picking = if (picking == "day" && v.time == null) "time" else "" }
+    drop?.let { q -> Ask(t("Remove this question?"), t("It's only kept in this app, so it can't be brought back.‖question"), t("Remove"), t("Keep it"), danger = true, onNo = { drop = null }) { drop = null; keep { x -> x.copy(questions = x.questions - q) } } }
     if (ask) Ask(t("Delete this appointment?"), t("Your questions and notes for it will go too."), t("Delete"), t("Keep it"), danger = true, onNo = { ask = false }) { ask = false; store.deleteVisit(id); nav.backFrom(Route.VisitOf(id)) }
 }
 
@@ -110,7 +114,7 @@ fun VisitScreen(store: Store, platform: Platform, nav: Nav, id: Long) {
 @Composable
 fun RoomScreen(store: Store, platform: Platform, nav: Nav, id: Long) {
     val p = LocalPalette.current; val all by store.visits.collectAsState(); val v = all.firstOrNull { it.id == id }; if (v == null) { LaunchedEffect(Unit) { nav.backFrom(Route.Room(id)) }; return }
-    val mine = rememberMine(store); val custom by store.custom.collectAsState(); val now = platform.now(); val to = epochDay(now); val from = to - 27; var notes by remember { mutableStateOf(v.notes) }
+    val mine = rememberMine(store); val custom by store.custom.collectAsState(); val now = platform.now(); val to = epochDay(now); val from = to - 27; var notes by rememberDraft("notes") { mutableStateOf(v.notes) }; Unsaved(notes.trim() != v.notes)
     DisposableEffect(Unit) { platform.awake(true); onDispose { platform.awake(false) } }
     fun leave() { if (notes.trim() != v.notes) store.saveVisit(v.copy(notes = notes.trim())); nav.back() }
     OnBack(!nav.support && nav.urgent == null) { leave() }

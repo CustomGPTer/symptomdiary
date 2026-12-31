@@ -81,7 +81,7 @@ fun DiaryScreen(store: Store, platform: Platform, nav: Nav) {
     val p = LocalPalette.current
     val s by store.settings.collectAsState()
     val mine = rememberMine(store); val custom by store.custom.collectAsState()
-    val now = platform.now(); val today = localDate(now)
+    val now = seenNow(platform); val today = localDate(now)
     val top = remember(mine.logs) { Stats.top(mine.logs).take(8) }
     // A filter left over from someone else, or from a symptom since deleted, is dropped.
     val filter = nav.diaryFilter?.takeIf { f -> f.startsWith("#") || mine.logs.any { it.symptom == f } }
@@ -199,7 +199,7 @@ fun PatternsScreen(store: Store, platform: Platform, nav: Nav) {
     val mine = rememberMine(store); val all = mine.logs; val good = mine.good
     val custom by store.custom.collectAsState()
     var range by rememberSaveable { mutableIntStateOf(1) }
-    val to = epochDay(platform.now())
+    val to = epochDay(seenNow(platform))
     val first = (all.map { epochDay(it.time) } + good.map { it.day }).minOrNull() ?: to
     val from = when (range) { 0 -> to - 6; 1 -> to - 29; 2 -> to - 89; else -> first }.coerceAtLeast(first).coerceAtMost(to)
     val logs = all.filter { epochDay(it.time) in from..to }
